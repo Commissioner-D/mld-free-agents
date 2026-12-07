@@ -366,71 +366,36 @@
           "location": "Jacksonville",
           "name": "Jaguars"
          },
+         "awayResult": "LOSE",
+         "awayScore": 9,
          "home": {
           "abbreviation": "CHI",
           "location": "Chicago",
           "name": "Bears"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8039,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "14.68",
-         "value": 14.679998
+        "pointsActual": {
+         "formatted": "12.06",
+         "value": 12.059999
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 3,
-            "namePlural": "Passing Yards",
-            "nameSingular": "Passing Yard"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "241.4",
-             "value": 241.36363
-            },
-            "rank": 19
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 5,
-            "namePlural": "Passing TDs",
-            "nameSingular": "Passing TD"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "1.4",
-             "value": 1.3636364
-            },
-            "rank": 11
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "21.3",
-           "value": 21.35
-          },
-          "rank": 25,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "QB"
+        "pointsProjected": {
+         "formatted": "14.7",
+         "value": 14.699999
         },
         "stats": [
          {
@@ -440,6 +405,10 @@
            "namePlural": "Completion Percentage",
            "nameSingular": "Completion Percentage",
            "summaryLabelIfDiffersFromAbbreviation": " "
+          },
+          "value": {
+           "formatted": "18/38",
+           "value": 47.36842
           }
          },
          {
@@ -448,6 +417,10 @@
            "id": 3,
            "namePlural": "Passing Yards",
            "nameSingular": "Passing Yard"
+          },
+          "value": {
+           "formatted": "149",
+           "value": 149.0
           }
          },
          {
@@ -456,6 +429,9 @@
            "id": 5,
            "namePlural": "Passing TDs",
            "nameSingular": "Passing TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -465,6 +441,10 @@
            "lowerIsBetter": true,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          }
         ],
@@ -478,8 +458,8 @@
            "summaryLabelIfDiffersFromAbbreviation": " "
           },
           "value": {
-           "formatted": "19/30",
-           "value": 63.333332
+           "formatted": "19/31",
+           "value": 61.29032
           }
          },
          {
@@ -490,8 +470,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "246.6",
-           "value": 246.61
+           "formatted": "248",
+           "value": 248.02
           }
          },
          {
@@ -516,7 +496,7 @@
           },
           "value": {
            "formatted": "0.7",
-           "value": 0.73
+           "value": 0.74
           }
          }
         ]
@@ -544,6 +524,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "12.06",
+       "value": 12.059999
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -552,6 +536,10 @@
          "namePlural": "Completion Percentage",
          "nameSingular": "Completion Percentage",
          "summaryLabelIfDiffersFromAbbreviation": " "
+        },
+        "value": {
+         "formatted": "18/38",
+         "value": 47.36842
         }
        },
        {
@@ -560,6 +548,10 @@
          "id": 3,
          "namePlural": "Passing Yards",
          "nameSingular": "Passing Yard"
+        },
+        "value": {
+         "formatted": "149",
+         "value": 149.0
         }
        },
        {
@@ -568,6 +560,9 @@
          "id": 5,
          "namePlural": "Passing TDs",
          "nameSingular": "Passing TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -577,13 +572,17 @@
          "lowerIsBetter": true,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "14.68",
-       "value": 14.679998
+       "formatted": "14.7",
+       "value": 14.699999
       },
       "viewingProjectedStats": [
        {
@@ -594,8 +593,8 @@
          "nameSingular": "Completion Percentage"
         },
         "value": {
-         "formatted": "63.3",
-         "value": 63.333332
+         "formatted": "61.3",
+         "value": 61.29032
         }
        },
        {
@@ -606,8 +605,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "246.6",
-         "value": 246.61
+         "formatted": "248",
+         "value": 248.02
         }
        },
        {
@@ -632,7 +631,7 @@
         },
         "value": {
          "formatted": "0.7",
-         "value": 0.73
+         "value": 0.74
         }
        }
       ],
@@ -697,10 +696,10 @@
        "nameShort": "D. Swift",
        "news": [
         {
-         "contents": "Chicago Bears running back D'Andre Swift retains his RB1 status for a Week 13 home tilt with the Jacksonville Jaguars. Swift was under 50% of the team's snaps for the second straight game and tied his season-low carry total in a win against the Lions last Thursday. However, he was still superb for fantasy, boasting heavy usage in the passing game, while recording his 11th rushing score of the campaign. More impressively, he averaged 7.22 yards per clip against a sound rush defense. The ...",
-         "timeEpochMilli": "1796484012000",
-         "title": "D'Andre Swift's Versatility Keeps Him Firmly in RB1 Territory",
-         "url": "https://www.rotoballer.com/player-news/dandre-swifts-versatility-keeps-him-firmly-in-rb1-territory/2013320"
+         "contents": "Adam Pfeifer identified the winners and losers for fantasy football from Week 13.",
+         "timeEpochMilli": "1796617808000",
+         "title": "Fantasy Football Week 13 Winners & Losers: Rome Odunze Doubles Up Success",
+         "url": "https://www.fantasylife.com/articles/fantasy/fantasy-football-week-13-winners-losers"
         }
        ],
        "nflByeWeek": 10,
@@ -745,18 +744,23 @@
           "location": "Jacksonville",
           "name": "Jaguars"
          },
+         "awayResult": "LOSE",
+         "awayScore": 9,
          "home": {
           "abbreviation": "CHI",
           "location": "Chicago",
           "name": "Bears"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8039,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -764,55 +768,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "11.62",
-         "value": 11.620001
+        "pointsActual": {
+         "formatted": "3.5",
+         "value": 3.5
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "98.8",
-             "value": 98.818184
-            },
-            "rank": 2,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.5",
-             "value": 0.45454547
-            },
-            "rank": 2,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "8.9",
-           "value": 8.945455
-          },
-          "rank": 2,
-          "rating": "RATING_BAD"
-         },
-         "position": "RB"
+        "pointsProjected": {
+         "formatted": "11.51",
+         "value": 11.510001
         },
         "stats": [
          {
@@ -821,6 +783,10 @@
            "id": 22,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "35",
+           "value": 35.0
           }
          },
          {
@@ -829,6 +795,9 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "0/1"
           }
          },
          {
@@ -837,6 +806,9 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -845,6 +817,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -857,8 +832,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "53.4",
-           "value": 53.44
+           "formatted": "52.7",
+           "value": 52.73
           }
          },
          {
@@ -881,8 +856,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "21.4",
-           "value": 21.4
+           "formatted": "21.6",
+           "value": 21.56
           }
          },
          {
@@ -894,7 +869,7 @@
           },
           "value": {
            "formatted": "0.7",
-           "value": 0.68
+           "value": 0.67
           }
          }
         ]
@@ -921,6 +896,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "3.5",
+       "value": 3.5
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -928,6 +907,10 @@
          "id": 22,
          "namePlural": "Rushing Yards",
          "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "35",
+         "value": 35.0
         }
        },
        {
@@ -936,6 +919,9 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "0/1"
         }
        },
        {
@@ -944,6 +930,9 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -952,13 +941,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "11.62",
-       "value": 11.620001
+       "formatted": "11.51",
+       "value": 11.510001
       },
       "viewingProjectedStats": [
        {
@@ -969,8 +961,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "53.4",
-         "value": 53.44
+         "formatted": "52.7",
+         "value": 52.73
         }
        },
        {
@@ -993,8 +985,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "21.4",
-         "value": 21.4
+         "formatted": "21.6",
+         "value": 21.56
         }
        },
        {
@@ -1006,7 +998,7 @@
         },
         "value": {
          "formatted": "0.7",
-         "value": 0.68
+         "value": 0.67
         }
        }
       ],
@@ -1071,7 +1063,7 @@
        "news": [
         {
          "contents": "This Key Starters and Tough Calls feature for Week 13 of the 2026 season helps you make challenging running back and wide receiver lineup decisions. Scott Engel's Week 13 Lineup Spotlights focus on a quartet of players that may be stirring some fantasy uncertainty.The NFL players included in this Week 13 article from \"The King\" are based on Scott's Premium Weekly Lineup Rankings. Enter the referral code KING to get a discount on the RotoBaller NFL Premium Pass.To make the best Week 13 lineup ...",
-         "timeEpochMilli": "1796524027000",
+         "timeEpochMilli": "1796566087000",
          "title": "Key Starters and Tough Calls - Lineup Spotlights for Fantasy Football Week 13 Include Zach Charbonnet, DJ Moore, Luther Burden III",
          "url": "https://www.rotoballer.com/key-fantasy-football-starts-and-sits-for-week-13-2026/2013733"
         }
@@ -1138,8 +1130,8 @@
          "startEpochMilli": "1796122800000"
         },
         "pointsProjected": {
-         "formatted": "14.18",
-         "value": 14.18
+         "formatted": "14.33",
+         "value": 14.33
         },
         "ranks": {
          "categories": [
@@ -1229,8 +1221,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "82",
-           "value": 81.96
+           "formatted": "82.4",
+           "value": 82.44
           }
          },
          {
@@ -1253,8 +1245,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "13.9",
-           "value": 13.87
+           "formatted": "13.8",
+           "value": 13.85
           }
          },
          {
@@ -1266,7 +1258,7 @@
           },
           "value": {
            "formatted": "0.8",
-           "value": 0.76
+           "value": 0.78
           }
          }
         ]
@@ -1330,8 +1322,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "14.18",
-       "value": 14.18
+       "formatted": "14.33",
+       "value": 14.33
       },
       "viewingProjectedStats": [
        {
@@ -1342,8 +1334,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "82",
-         "value": 81.96
+         "formatted": "82.4",
+         "value": 82.44
         }
        },
        {
@@ -1366,8 +1358,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "13.9",
-         "value": 13.87
+         "formatted": "13.8",
+         "value": 13.85
         }
        },
        {
@@ -1379,7 +1371,7 @@
         },
         "value": {
          "formatted": "0.8",
-         "value": 0.76
+         "value": 0.78
         }
        }
       ],
@@ -1511,8 +1503,8 @@
          "startEpochMilli": "1796122800000"
         },
         "pointsProjected": {
-         "formatted": "15.42",
-         "value": 15.419999
+         "formatted": "15.41",
+         "value": 15.409999
         },
         "ranks": {
          "categories": [
@@ -1615,8 +1607,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "87.4",
-           "value": 87.43
+           "formatted": "87.3",
+           "value": 87.32
           }
          },
          {
@@ -1705,8 +1697,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "15.42",
-       "value": 15.419999
+       "formatted": "15.41",
+       "value": 15.409999
       },
       "viewingProjectedStats": [
        {
@@ -1729,8 +1721,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "87.4",
-         "value": 87.43
+         "formatted": "87.3",
+         "value": 87.32
         }
        },
        {
@@ -1820,10 +1812,16 @@
        "nameShort": "A. St. Brown",
        "news": [
         {
-         "contents": "Across 11 games in 2026, Detroit Lions wide receiver Amon-Ra St. Brown has hauled in 77 catches for 938 yards and eight touchdowns on 107 targets. After being held under 100 receiving yards in four straight games, St. Brown broke out in Week 12 against the Chicago Bears, logging seven catches for 146 yards. In Week 13, St. Brown will take on an Atlanta Falcons defense that currently ranks 18th in the NFL in yards per pass attempt allowed (7.1) and 25th in passing touchdowns allowed (20). While...",
-         "timeEpochMilli": "1796487798000",
-         "title": "Amon-Ra St. Brown a Must-Start Wide Receiver in Favorable Matchup",
-         "url": "https://www.rotoballer.com/player-news/amon-ra-st-brown-a-must-start-wide-receiver-in-favorable-week-13-matchup/2013447"
+         "analysis": "St. Brown continues an impactful stretch in the Detroit passing attack, recording five or more receptions in seven of his last eight games. The dynamic wideout remains a reliable WR1 option heading into a favorable Week 14 matchup against the Tennessee Titans.",
+         "contents": "Amon-Ra St. Brown hauled in six of his team-leading nine targets for 61 yards in the Lions' 20-12 Week 13 win over the Falcons.",
+         "timeEpochMilli": "1796599653000",
+         "title": "Amon-Ra St. Brown hauls in six passes in Week 13 win over Falcons"
+        },
+        {
+         "contents": "Detroit Lions wide receiver Amon-Ra St. Brown was expected to come back down to Earth after posting a huge 146-yard performance against the Chicago Bears on Thanksgiving. It's difficult to replicate that kind of performance, but if anyone can do it, it's St. Brown. Unfortunately, St. Brown wasn't able to find the same level of success against the Atlanta Falcons on Sunday. He hauled in six of his nine targets for 61 yards in the victory. It wasn't a bad game from St. Brown, but fantasy ...",
+         "timeEpochMilli": "1796600052000",
+         "title": "Amon-Ra St. Brown is Held in Check on Sunday",
+         "url": "https://www.rotoballer.com/player-news/amon-ra-st-brown-is-held-in-check-on-sunday/2014494"
         }
        ],
        "nflByeWeek": 6,
@@ -1868,71 +1866,36 @@
           "location": "Detroit",
           "name": "Lions"
          },
+         "awayResult": "WIN",
+         "awayScore": 20,
          "home": {
           "abbreviation": "ATL",
           "location": "Atlanta",
           "name": "Falcons"
          },
+         "homeResult": "LOSE",
+         "homeScore": 12,
          "id": 8041,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "15.27",
-         "value": 15.2699995
+        "pointsActual": {
+         "formatted": "6.7",
+         "value": 6.7
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "157.5",
-             "value": 157.54546
-            },
-            "rank": 24,
-            "rating": "RATING_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "1",
-             "value": 1.0
-            },
-            "rank": 22,
-            "rating": "RATING_GOOD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "8.9",
-           "value": 8.918181
-          },
-          "rank": 16
-         },
-         "position": "WR"
+        "pointsProjected": {
+         "formatted": "15.32",
+         "value": 15.320001
         },
         "stats": [
          {
@@ -1941,6 +1904,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "6/9",
+           "value": 66.666664
           }
          },
          {
@@ -1949,6 +1916,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "61",
+           "value": 61.0
           }
          },
          {
@@ -1958,6 +1929,9 @@
            "lowerIsBetter": true,
            "namePlural": "Fumbles",
            "nameSingular": "Fumble"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -1966,6 +1940,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -1978,7 +1955,7 @@
            "nameSingular": "Target % Caught"
           },
           "value": {
-           "formatted": "6/6",
+           "formatted": "7/7",
            "value": 100.0
           }
          },
@@ -1990,8 +1967,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "85.2",
-           "value": 85.2
+           "formatted": "85.9",
+           "value": 85.88
           }
          },
          {
@@ -2004,7 +1981,7 @@
           },
           "value": {
            "formatted": "0",
-           "value": 0.02
+           "value": 0.03
           }
          },
          {
@@ -2044,6 +2021,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "6.7",
+       "value": 6.7
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -2051,6 +2032,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "6/9",
+         "value": 66.666664
         }
        },
        {
@@ -2059,6 +2044,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "61",
+         "value": 61.0
         }
        },
        {
@@ -2068,6 +2057,9 @@
          "lowerIsBetter": true,
          "namePlural": "Fumbles",
          "nameSingular": "Fumble"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -2076,13 +2068,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "15.27",
-       "value": 15.2699995
+       "formatted": "15.32",
+       "value": 15.320001
       },
       "viewingProjectedStats": [
        {
@@ -2093,7 +2088,7 @@
          "nameSingular": "Target % Caught"
         },
         "value": {
-         "formatted": "6/6",
+         "formatted": "7/7",
          "value": 100.0
         }
        },
@@ -2105,8 +2100,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "85.2",
-         "value": 85.2
+         "formatted": "85.9",
+         "value": 85.88
         }
        },
        {
@@ -2119,7 +2114,7 @@
         },
         "value": {
          "formatted": "0",
-         "value": 0.02
+         "value": 0.03
         }
        },
        {
@@ -2195,10 +2190,16 @@
        "nameShort": "C. Olave",
        "news": [
         {
-         "contents": "Hey RotoBallers! The remainder of the Week 13 slate kicks off in just a few hours, which means there is no better time to drop some bold predictions!In this roundtable edition of bold predictions, see what RotoBaller writers have to say about Chris Olave, Makai Lemon, George Pickens, and more.Below, check out these five fantasy football bold predictions from RotoBaller staff writers John Johnson and Aidin Ebrahimi. Chris Olave Scores 30 PPR Fantasy Points Against PackersThe New Orleans ...",
-         "timeEpochMilli": "1796517983000",
-         "title": "5 Fantasy Football Bold Predictions for Week 13: RotoBaller Staff Roundtable",
-         "url": "https://www.rotoballer.com/5-fantasy-football-bold-predictions-for-week-13-rotoballer-staff-picks/2012946"
+         "analysis": "Olave and Spencer Rattler could not get on the same page in the latter's first start of the season. The Saints also went very run-heavy in the loss, which didn't help matters much. With Tyler Shough looking at a multi-week absence, expectations for Olave in fantasy need to be tempered moving forward. He will take on the Panthers in Week 14.",
+         "contents": "Chris Olave caught one of his seven targets for a nine-yard gain in a 33-20 loss to the Packers in Week 13.",
+         "timeEpochMilli": "1796637638000",
+         "title": "Chris Olave catches one pass in Week 13"
+        },
+        {
+         "contents": "Week 13 of the 2026 NFL season delivered a little bit of everything, ranging from thrilling upsets by the New England Patriots and Tennessee Titans to dominating victories by the Minnesota Vikings. We continued to see several big performances from top players, as well as some huge bounce-back showings from players who disappointed last week.However, there are certainly some players who would like to forget Week 13. A common trend this week was that many notable NFL players drastically ...",
+         "timeEpochMilli": "1796642450000",
+         "title": "Biggest Fantasy Football Busts of the Week - Fantasy Outlooks for Kyren Williams, Chris Olave, Malik Nabers, Sam LaPorta",
+         "url": "https://www.rotoballer.com/biggest-busts-fantasy-football-week-13-disappointments-2026/2012992"
         }
        ],
        "nflByeWeek": 8,
@@ -2243,18 +2244,23 @@
           "location": "Green Bay",
           "name": "Packers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NO",
           "location": "New Orleans",
           "name": "Saints"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8037,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -2262,52 +2268,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "9.66",
-         "value": 9.659999
+        "pointsActual": {
+         "formatted": "2.5",
+         "value": 2.5
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "148.4",
-             "value": 148.36363
-            },
-            "rank": 17
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.9",
-             "value": 0.90909094
-            },
-            "rank": 13
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "9.1",
-           "value": 9.145454
-          },
-          "rank": 18
-         },
-         "position": "WR"
+        "pointsProjected": {
+         "formatted": "9.8",
+         "value": 9.799999
         },
         "stats": [
          {
@@ -2316,6 +2283,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "1/7",
+           "value": 14.285714
           }
          },
          {
@@ -2324,6 +2295,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "9",
+           "value": 9.0
           }
          },
          {
@@ -2333,6 +2308,9 @@
            "lowerIsBetter": true,
            "namePlural": "Fumbles",
            "nameSingular": "Fumble"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -2341,6 +2319,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -2365,8 +2346,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "74.7",
-           "value": 74.65
+           "formatted": "75.5",
+           "value": 75.48
           }
          },
          {
@@ -2391,7 +2372,7 @@
           },
           "value": {
            "formatted": "0.3",
-           "value": 0.27
+           "value": 0.28
           }
          }
         ]
@@ -2419,6 +2400,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "2.5",
+       "value": 2.5
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -2426,6 +2411,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "1/7",
+         "value": 14.285714
         }
        },
        {
@@ -2434,6 +2423,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "9",
+         "value": 9.0
         }
        },
        {
@@ -2443,6 +2436,9 @@
          "lowerIsBetter": true,
          "namePlural": "Fumbles",
          "nameSingular": "Fumble"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -2451,13 +2447,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "9.66",
-       "value": 9.659999
+       "formatted": "9.8",
+       "value": 9.799999
       },
       "viewingProjectedStats": [
        {
@@ -2480,8 +2479,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "74.7",
-         "value": 74.65
+         "formatted": "75.5",
+         "value": 75.48
         }
        },
        {
@@ -2506,7 +2505,7 @@
         },
         "value": {
          "formatted": "0.3",
-         "value": 0.27
+         "value": 0.28
         }
        }
       ],
@@ -2579,7 +2578,7 @@
         }
        ],
        "nflByeWeek": 7,
-       "percentOwnedRatio": 0.12,
+       "percentOwnedRatio": 0.13,
        "position": "TE",
        "positionEligibility": [
         "TE"
@@ -2620,69 +2619,36 @@
           "location": "Jacksonville",
           "name": "Jaguars"
          },
+         "awayResult": "LOSE",
+         "awayScore": 9,
          "home": {
           "abbreviation": "CHI",
           "location": "Chicago",
           "name": "Bears"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8039,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "4.34",
-         "value": 4.3399997
+        "pointsActual": {
+         "formatted": "1.2",
+         "value": 1.2
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "47.5",
-             "value": 47.454544
-            },
-            "rank": 12
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.4",
-             "value": 0.36363637
-            },
-            "rank": 15
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "5.5",
-           "value": 5.5454545
-          },
-          "rank": 13
-         },
-         "position": "TE"
+        "pointsProjected": {
+         "formatted": "4.36",
+         "value": 4.3599997
         },
         "stats": [
          {
@@ -2691,6 +2657,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "2/3",
+           "value": 66.666664
           }
          },
          {
@@ -2699,6 +2669,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "10",
+           "value": 10.0
           }
          },
          {
@@ -2708,6 +2682,9 @@
            "lowerIsBetter": true,
            "namePlural": "Fumbles",
            "nameSingular": "Fumble"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -2716,6 +2693,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -2740,8 +2720,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "30.3",
-           "value": 30.32
+           "formatted": "30.5",
+           "value": 30.49
           }
          },
          {
@@ -2794,6 +2774,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "1.2",
+       "value": 1.2
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -2801,6 +2785,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "2/3",
+         "value": 66.666664
         }
        },
        {
@@ -2809,6 +2797,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "10",
+         "value": 10.0
         }
        },
        {
@@ -2818,6 +2810,9 @@
          "lowerIsBetter": true,
          "namePlural": "Fumbles",
          "nameSingular": "Fumble"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -2826,13 +2821,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.34",
-       "value": 4.3399997
+       "formatted": "4.36",
+       "value": 4.3599997
       },
       "viewingProjectedStats": [
        {
@@ -2855,8 +2853,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "30.3",
-         "value": 30.32
+         "formatted": "30.5",
+         "value": 30.49
         }
        },
        {
@@ -2945,7 +2943,7 @@
        "nameLast": "McLaughlin",
        "nameShort": "C. McLaughlin",
        "nflByeWeek": 10,
-       "percentOwnedRatio": 0.77,
+       "percentOwnedRatio": 0.78,
        "position": "K",
        "positionEligibility": [
         "K"
@@ -2986,18 +2984,23 @@
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 12,
          "home": {
           "abbreviation": "TB",
           "location": "Tampa Bay",
           "name": "Buccaneers"
          },
+         "homeResult": "WIN",
+         "homeScore": 20,
          "id": 8040,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -3005,55 +3008,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "10",
+         "value": 10.0
+        },
         "pointsProjected": {
          "formatted": "10.71",
          "value": 10.71
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "FG",
-            "id": 101,
-            "namePlural": "Field Goals Made",
-            "nameSingular": "Field Goal Made"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "1.9",
-             "value": 1.9090909
-            },
-            "rank": 19
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "XP",
-            "id": 104,
-            "namePlural": "XPs",
-            "nameSingular": "XP"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "2.9",
-             "value": 2.909091
-            },
-            "rank": 26,
-            "rating": "RATING_VERY_GOOD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "10.1",
-           "value": 10.090909
-          },
-          "rank": 21,
-          "rating": "RATING_GOOD"
-         },
-         "position": "K"
         },
         "stats": [
          {
@@ -3062,6 +3023,10 @@
            "id": 101,
            "namePlural": "Field Goals Made",
            "nameSingular": "Field Goal Made"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -3070,6 +3035,10 @@
            "id": 107,
            "namePlural": "Field Goal Attempts",
            "nameSingular": "Field Goal Attempt"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -3078,6 +3047,10 @@
            "id": 104,
            "namePlural": "XPs",
            "nameSingular": "XP"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -3086,6 +3059,10 @@
            "id": 108,
            "namePlural": "Extra Point Attempts",
            "nameSingular": "Extra Point Attempt"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          }
         ],
@@ -3111,7 +3088,7 @@
           },
           "value": {
            "formatted": "2.3",
-           "value": 2.29
+           "value": 2.27
           }
          },
          {
@@ -3162,6 +3139,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "10",
+       "value": 10.0
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -3169,6 +3150,10 @@
          "id": 101,
          "namePlural": "Field Goals Made",
          "nameSingular": "Field Goal Made"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -3177,6 +3162,10 @@
          "id": 107,
          "namePlural": "Field Goal Attempts",
          "nameSingular": "Field Goal Attempt"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -3185,6 +3174,10 @@
          "id": 104,
          "namePlural": "XPs",
          "nameSingular": "XP"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -3193,6 +3186,10 @@
          "id": 108,
          "namePlural": "Extra Point Attempts",
          "nameSingular": "Extra Point Attempt"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        }
       ],
@@ -3223,7 +3220,7 @@
         },
         "value": {
          "formatted": "2.3",
-         "value": 2.29
+         "value": 2.27
         }
        },
        {
@@ -3350,88 +3347,36 @@
           "location": "Green Bay",
           "name": "Packers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NO",
           "location": "New Orleans",
           "name": "Saints"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8037,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "7.51",
-         "value": 7.5099998
+        "pointsActual": {
+         "formatted": "13.75",
+         "value": 13.75
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.3",
-             "value": 0.27272728
-            },
-            "rank": 20
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.2",
-             "value": 0.22727273
-            },
-            "rank": 28,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3.1",
-           "value": 3.108108
-          },
-          "rank": 26,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "S"
+        "pointsProjected": {
+         "formatted": "7.56",
+         "value": 7.56
         },
         "stats": [
          {
@@ -3440,6 +3385,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "5",
+           "value": 5.0
           }
          },
          {
@@ -3448,6 +3397,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "6",
+           "value": 6.0
           }
          },
          {
@@ -3456,6 +3409,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -3464,6 +3420,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -3477,7 +3436,7 @@
           },
           "value": {
            "formatted": "2.7",
-           "value": 2.72
+           "value": 2.74
           }
          },
          {
@@ -3488,8 +3447,8 @@
            "nameSingular": "Solo Tackle"
           },
           "value": {
-           "formatted": "2.9",
-           "value": 2.94
+           "formatted": "3",
+           "value": 2.96
           }
          },
          {
@@ -3541,6 +3500,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "13.75",
+       "value": 13.75
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -3548,6 +3511,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "5",
+         "value": 5.0
         }
        },
        {
@@ -3556,6 +3523,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "6",
+         "value": 6.0
         }
        },
        {
@@ -3564,6 +3535,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -3572,13 +3546,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.51",
-       "value": 7.5099998
+       "formatted": "7.56",
+       "value": 7.56
       },
       "viewingProjectedStats": [
        {
@@ -3590,7 +3567,7 @@
         },
         "value": {
          "formatted": "2.7",
-         "value": 2.72
+         "value": 2.74
         }
        },
        {
@@ -3601,8 +3578,8 @@
          "nameSingular": "Solo Tackle"
         },
         "value": {
-         "formatted": "2.9",
-         "value": 2.94
+         "formatted": "3",
+         "value": 2.96
         }
        },
        {
@@ -3729,89 +3706,36 @@
           "location": "Detroit",
           "name": "Lions"
          },
+         "awayResult": "WIN",
+         "awayScore": 20,
          "home": {
           "abbreviation": "ATL",
           "location": "Atlanta",
           "name": "Falcons"
          },
+         "homeResult": "LOSE",
+         "homeScore": 12,
          "id": 8041,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "10.8",
+         "value": 10.8
+        },
         "pointsProjected": {
          "formatted": "4.33",
          "value": 4.33
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.3",
-             "value": 0.27272728
-            },
-            "rank": 14
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.4",
-             "value": 0.36363637
-            },
-            "rank": 29,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3.2",
-           "value": 3.2105262
-          },
-          "rank": 31,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "S"
         },
         "stats": [
          {
@@ -3820,6 +3744,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -3828,6 +3756,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -3836,6 +3768,10 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -3844,6 +3780,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -3919,6 +3858,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "10.8",
+       "value": 10.8
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -3926,6 +3869,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -3934,6 +3881,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -3942,6 +3893,10 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -3950,6 +3905,9 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
@@ -4107,87 +4065,36 @@
           "location": "Jacksonville",
           "name": "Jaguars"
          },
+         "awayResult": "LOSE",
+         "awayScore": 9,
          "home": {
           "abbreviation": "CHI",
           "location": "Chicago",
           "name": "Bears"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8039,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "8.93",
-         "value": 8.93
+        "pointsActual": {
+         "formatted": "10",
+         "value": 10.0
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.3",
-             "value": 0.27272728
-            },
-            "rank": 31,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.4",
-             "value": 0.36363637
-            },
-            "rank": 20
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3.4",
-           "value": 3.368421
-          },
-          "rank": 26,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "8.92",
+         "value": 8.92
         },
         "stats": [
          {
@@ -4196,6 +4103,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -4204,6 +4115,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "5",
+           "value": 5.0
           }
          },
          {
@@ -4212,6 +4127,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -4220,6 +4138,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -4233,7 +4154,7 @@
           },
           "value": {
            "formatted": "3.4",
-           "value": 3.4
+           "value": 3.39
           }
          },
          {
@@ -4297,6 +4218,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "10",
+       "value": 10.0
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -4304,6 +4229,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -4312,6 +4241,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "5",
+         "value": 5.0
         }
        },
        {
@@ -4320,6 +4253,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -4328,13 +4264,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "8.93",
-       "value": 8.93
+       "formatted": "8.92",
+       "value": 8.92
       },
       "viewingProjectedStats": [
        {
@@ -4346,7 +4285,7 @@
         },
         "value": {
          "formatted": "3.4",
-         "value": 3.4
+         "value": 3.39
         }
        },
        {
@@ -4442,12 +4381,18 @@
        "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/18537.png",
        "id": 18537,
+       "injury": {
+        "description": "Concussion",
+        "severity": "OUT",
+        "typeAbbreviaition": "OUT",
+        "typeFull": "Out"
+       },
        "nameFirst": "Jeremiah",
        "nameFull": "Jeremiah Trotter",
        "nameLast": "Trotter",
        "nameShort": "J. Trotter",
        "nflByeWeek": 10,
-       "percentOwnedRatio": 0.64,
+       "percentOwnedRatio": 0.67,
        "position": "LB",
        "positionEligibility": [
         "LB",
@@ -4489,89 +4434,36 @@
           "location": "Philadelphia",
           "name": "Eagles"
          },
+         "awayResult": "LOSE",
+         "awayScore": 38,
          "home": {
           "abbreviation": "ARI",
           "location": "Arizona",
           "name": "Cardinals"
          },
+         "homeResult": "WIN",
+         "homeScore": 39,
          "id": 8043,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796591100000"
+         "startTimeEpochMilli": "1796591100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "7.86",
-         "value": 7.859999
+        "pointsActual": {
+         "formatted": "3.75",
+         "value": 3.75
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.2",
-             "value": 0.16666667
-            },
-            "rank": 16
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.4",
-             "value": 0.41666666
-            },
-            "rank": 25,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.083333336
-            },
-            "rank": 27,
-            "rating": "RATING_VERY_GOOD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3.5",
-           "value": 3.5
-          },
-          "rank": 31,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "7.87",
+         "value": 7.869999
         },
         "stats": [
          {
@@ -4580,6 +4472,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -4588,6 +4484,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -4596,6 +4496,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -4604,6 +4507,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -4617,7 +4523,7 @@
           },
           "value": {
            "formatted": "3.1",
-           "value": 3.13
+           "value": 3.15
           }
          },
          {
@@ -4680,6 +4586,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "3.75",
+       "value": 3.75
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -4687,6 +4597,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -4695,6 +4609,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -4703,6 +4621,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -4711,13 +4632,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.86",
-       "value": 7.859999
+       "formatted": "7.87",
+       "value": 7.869999
       },
       "viewingProjectedStats": [
        {
@@ -4729,7 +4653,7 @@
         },
         "value": {
          "formatted": "3.1",
-         "value": 3.13
+         "value": 3.15
         }
        },
        {
@@ -4823,6 +4747,12 @@
       "proPlayer": {
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/14850.png",
        "id": 14850,
+       "injury": {
+        "description": "Shoulder",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Andrew",
        "nameFull": "Andrew Van Ginkel",
        "nameLast": "Van Ginkel",
@@ -4870,18 +4800,23 @@
           "location": "Carolina",
           "name": "Panthers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 17,
          "home": {
           "abbreviation": "MIN",
           "location": "Minnesota",
           "name": "Vikings"
          },
+         "homeResult": "WIN",
+         "homeScore": 30,
          "id": 8046,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796592300000"
+         "startTimeEpochMilli": "1796592300000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -4889,70 +4824,12 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "—"
+        },
         "pointsProjected": {
          "formatted": "5.09",
          "value": 5.09
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "1.7",
-             "value": 1.6818181
-            },
-            "rank": 29,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.4",
-           "value": 2.4047618
-          },
-          "rank": 26,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "EDR"
         },
         "stats": [
          {
@@ -5061,6 +4938,9 @@
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -5251,89 +5131,36 @@
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 12,
          "home": {
           "abbreviation": "TB",
           "location": "Tampa Bay",
           "name": "Buccaneers"
          },
+         "homeResult": "WIN",
+         "homeScore": 20,
          "id": 8040,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "1.5",
+         "value": 1.5
+        },
         "pointsProjected": {
          "formatted": "4.13",
          "value": 4.1299996
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.09090909
-            },
-            "rank": 28,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "1.2",
-             "value": 1.1818181
-            },
-            "rank": 14
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.5",
-           "value": 2.475
-          },
-          "rank": 29,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "EDR"
         },
         "stats": [
          {
@@ -5342,6 +5169,9 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -5350,6 +5180,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -5358,6 +5192,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -5366,6 +5203,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -5443,6 +5283,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "1.5",
+       "value": 1.5
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -5450,6 +5294,9 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -5458,6 +5305,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -5466,6 +5317,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -5474,6 +5328,9 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
@@ -5632,88 +5489,36 @@
           "location": "Washington",
           "name": "Commanders"
          },
+         "awayResult": "LOSE",
+         "awayScore": 20,
          "home": {
           "abbreviation": "TEN",
           "location": "Tennessee",
           "name": "Titans"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8036,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "7.41",
-         "value": 7.410001
+        "pointsActual": {
+         "formatted": "16.5",
+         "value": 16.5
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.2",
-             "value": 0.18181819
-            },
-            "rank": 24,
-            "rating": "RATING_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3.2",
-           "value": 3.225
-          },
-          "rank": 22,
-          "rating": "RATING_GOOD"
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "7.4",
+         "value": 7.4000006
         },
         "stats": [
          {
@@ -5722,6 +5527,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "6",
+           "value": 6.0
           }
          },
          {
@@ -5730,6 +5539,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "7",
+           "value": 7.0
           }
          },
          {
@@ -5738,6 +5551,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -5746,6 +5562,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -5758,8 +5577,8 @@
            "nameSingular": "Assisted Tackle"
           },
           "value": {
-           "formatted": "3.4",
-           "value": 3.35
+           "formatted": "3.3",
+           "value": 3.34
           }
          },
          {
@@ -5823,6 +5642,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "16.5",
+       "value": 16.5
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -5830,6 +5653,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "6",
+         "value": 6.0
         }
        },
        {
@@ -5838,6 +5665,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "7",
+         "value": 7.0
         }
        },
        {
@@ -5846,6 +5677,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -5854,13 +5688,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.41",
-       "value": 7.410001
+       "formatted": "7.4",
+       "value": 7.4000006
       },
       "viewingProjectedStats": [
        {
@@ -5871,8 +5708,8 @@
          "nameSingular": "Assisted Tackle"
         },
         "value": {
-         "formatted": "3.4",
-         "value": 3.35
+         "formatted": "3.3",
+         "value": 3.34
         }
        },
        {
@@ -5979,10 +5816,16 @@
        "nameShort": "C. Brown",
        "news": [
         {
-         "contents": "Cincinnati Bengals running back Chase Brown has seemingly relinquished his hold on the RB1 job in the Bengals backfield in recent weeks. Brown rushed 12 times for 27 yards (2.3 ypc) and caught one pass for three yards in last week's 19-9 win over the New Orleans Saints. The receiving back has averaged more than 5.0 yards per carry in just one game this season and hasn't rushed for more than 60 yards since Week 3. He's made up for the lack of efficiency on the ground by being very active in the ...",
-         "timeEpochMilli": "1796415852000",
-         "title": "Chase Brown Very Difficult To Trust In Week 13",
-         "url": "https://www.rotoballer.com/player-news/chase-brown-very-difficult-to-trust-in-week-13/2012565"
+         "analysis": "Brown took a back seat to Samaje Perine in the rushing department, but managed more yards on fewer carries, more than doubling Perine's efficiency. He still has his receiving role, keeping him afloat for fantasy. He's an RB3 option at this point, and a shaky one at that.",
+         "contents": "Chase Brown ran for 26 yards on four carries and caught four of five targets for 37 yards in the Bengals' 27-10 loss to the Browns on Sunday.",
+         "timeEpochMilli": "1796598448000",
+         "title": "Chase Brown runs for 26 yards in loss to Browns"
+        },
+        {
+         "contents": "Cincinnati Bengals running back Chase Brown leaned on his receiving work to salvage a quiet day in Sunday's 27-10 loss to the Cleveland Browns. He caught four passes for 37 yards and ran for 26 yards on a season-low four carries without scoring. Cincinnati spent much of Sunday trailing and had half as many rushing attempts as last week against the New Orleans Saints, when Brown carried 12 times. Samaje Perine led Cincinnati with seven carries and scored its only touchdown. Tahj Brooks also ...",
+         "timeEpochMilli": "1796597258000",
+         "title": "Chase Brown Disappoints Outside Full PPR",
+         "url": "https://www.rotoballer.com/player-news/chase-brown-disappoints-outside-full-ppr/2014470"
         }
        ],
        "nflByeWeek": 6,
@@ -6026,71 +5869,36 @@
           "location": "Cincinnati",
           "name": "Bengals"
          },
+         "awayResult": "LOSE",
+         "awayScore": 10,
          "home": {
           "abbreviation": "CLE",
           "location": "Cleveland",
           "name": "Browns"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8042,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "9.63",
-         "value": 9.629999
+        "pointsActual": {
+         "formatted": "6.7",
+         "value": 6.7
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "129.1",
-             "value": 129.09091
-            },
-            "rank": 18
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.6",
-             "value": 0.6363636
-            },
-            "rank": 4,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "13.3",
-           "value": 13.254545
-          },
-          "rank": 16
-         },
-         "position": "RB"
+        "pointsProjected": {
+         "formatted": "9.82",
+         "value": 9.82
         },
         "stats": [
          {
@@ -6099,6 +5907,10 @@
            "id": 22,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "26",
+           "value": 26.0
           }
          },
          {
@@ -6107,6 +5919,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "4/5",
+           "value": 80.0
           }
          },
          {
@@ -6115,6 +5931,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "37",
+           "value": 37.0
           }
          },
          {
@@ -6123,6 +5943,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -6135,8 +5958,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "49.3",
-           "value": 49.26
+           "formatted": "52.2",
+           "value": 52.24
           }
          },
          {
@@ -6159,8 +5982,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "22",
-           "value": 22.0
+           "formatted": "21.2",
+           "value": 21.23
           }
          },
          {
@@ -6199,6 +6022,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "6.7",
+       "value": 6.7
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -6206,6 +6033,10 @@
          "id": 22,
          "namePlural": "Rushing Yards",
          "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "26",
+         "value": 26.0
         }
        },
        {
@@ -6214,6 +6045,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "4/5",
+         "value": 80.0
         }
        },
        {
@@ -6222,6 +6057,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "37",
+         "value": 37.0
         }
        },
        {
@@ -6230,13 +6069,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "9.63",
-       "value": 9.629999
+       "formatted": "9.82",
+       "value": 9.82
       },
       "viewingProjectedStats": [
        {
@@ -6247,8 +6089,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "49.3",
-         "value": 49.26
+         "formatted": "52.2",
+         "value": 52.24
         }
        },
        {
@@ -6271,8 +6113,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "22",
-         "value": 22.0
+         "formatted": "21.2",
+         "value": 21.23
         }
        },
        {
@@ -6340,14 +6182,20 @@
        "nameShort": "S. Perine",
        "news": [
         {
-         "contents": "Across 11 games in 2026, Cincinnati Bengals running back Samaje Perine has recorded 449 yards from scrimmage and three touchdowns on 88 touches. Perine opened the year as the clear backup to fellow Bengals back Chase Brown. However, Perine has begun to take on a larger role in recent weeks, recording double-digit touches in four straight games. Perine has been a more efficient rusher than Brown this season, and he's outgained him in scrimmage yards in back-to-back weeks. In their Week 13 ...",
-         "timeEpochMilli": "1796482817000",
-         "title": "Samaje Perine a Priority Late-Week Waiver Wire Add",
-         "url": "https://www.rotoballer.com/player-news/samaje-perine-a-priority-late-week-waiver-wire-add/2013299"
+         "analysis": "Perine punched in the Bengals' only touchdown of the day, as the team got manhandled by the Browns on Sunday. After what looked like a promising role developing for Perine, he garnered just seven carries and didn't receive a single target. It was a struggle for any Bengal outside of Ja'Marr Chase, so Perine's plight wasn't lonely.",
+         "contents": "Samaje Perine ran seven times for 17 yards and a touchdown in the Bengals' 27-10 loss to the Browns. He also lost a fumble.",
+         "timeEpochMilli": "1796597345000",
+         "title": "Samaje Perine punches in touchdown in win"
+        },
+        {
+         "contents": "Somehow, it's already Week 13, and many fantasy managers need a win or two over the next two weeks to punch their ticket to the fantasy playoffs. We're here to help you nail your start-sit calls with ourWeek 13 fantasy football projections.Below, see how key players like Carnell Tate, Samaje Perine, Joe Milton III, Josh Jacobs, Mike Evans, Tony Pollard, and more are expected to perform.Our overall fantasy football projections for Week 13 are put together by Nick Mariano. Along with these ...",
+         "timeEpochMilli": "1796571452000",
+         "title": "Updated Week 13 Fantasy Football Projections (Half PPR): RB, WR, TE, QB, D/ST, K",
+         "url": "https://www.rotoballer.com/updated-fantasy-football-projections-for-week-13-rb-wr-te-qb-d-st-k-2026/2014086"
         }
        ],
        "nflByeWeek": 6,
-       "percentOwnedRatio": 0.52,
+       "percentOwnedRatio": 0.53,
        "position": "RB",
        "positionEligibility": [
         "RB"
@@ -6388,71 +6236,36 @@
           "location": "Cincinnati",
           "name": "Bengals"
          },
+         "awayResult": "LOSE",
+         "awayScore": 10,
          "home": {
           "abbreviation": "CLE",
           "location": "Cleveland",
           "name": "Browns"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8042,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "6.65",
-         "value": 6.6499996
+        "pointsActual": {
+         "formatted": "5.7",
+         "value": 5.7
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "129.1",
-             "value": 129.09091
-            },
-            "rank": 18
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.6",
-             "value": 0.6363636
-            },
-            "rank": 4,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "13.3",
-           "value": 13.254545
-          },
-          "rank": 16
-         },
-         "position": "RB"
+        "pointsProjected": {
+         "formatted": "6.99",
+         "value": 6.99
         },
         "stats": [
          {
@@ -6461,6 +6274,10 @@
            "id": 22,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "17",
+           "value": 17.0
           }
          },
          {
@@ -6469,6 +6286,9 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "0/0"
           }
          },
          {
@@ -6477,6 +6297,9 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -6485,6 +6308,10 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          }
         ],
@@ -6498,7 +6325,7 @@
           },
           "value": {
            "formatted": "36.8",
-           "value": 36.82
+           "value": 36.75
           }
          },
          {
@@ -6521,8 +6348,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "9.9",
-           "value": 9.93
+           "formatted": "12.9",
+           "value": 12.9
           }
          },
          {
@@ -6534,7 +6361,7 @@
           },
           "value": {
            "formatted": "0.3",
-           "value": 0.32
+           "value": 0.33
           }
          }
         ]
@@ -6561,6 +6388,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "5.7",
+       "value": 5.7
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -6568,6 +6399,10 @@
          "id": 22,
          "namePlural": "Rushing Yards",
          "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "17",
+         "value": 17.0
         }
        },
        {
@@ -6576,6 +6411,9 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "0/0"
         }
        },
        {
@@ -6584,6 +6422,9 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -6592,13 +6433,17 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.65",
-       "value": 6.6499996
+       "formatted": "6.99",
+       "value": 6.99
       },
       "viewingProjectedStats": [
        {
@@ -6610,7 +6455,7 @@
         },
         "value": {
          "formatted": "36.8",
-         "value": 36.82
+         "value": 36.75
         }
        },
        {
@@ -6633,8 +6478,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "9.9",
-         "value": 9.93
+         "formatted": "12.9",
+         "value": 12.9
         }
        },
        {
@@ -6646,7 +6491,7 @@
         },
         "value": {
          "formatted": "0.3",
-         "value": 0.32
+         "value": 0.33
         }
        }
       ],
@@ -6702,10 +6547,16 @@
        "nameShort": "J. Coker",
        "news": [
         {
-         "contents": "Who Should I Start? Who Should I Sit? Some of the most common Week 13 fantasy football lineup decisions involve players like Jaylen Waddle, Caleb Douglas, Rhamondre Stevenson, Jalen Coker, DeVonta Smith, Khalil Shakir, Aaron Jones Sr., Courtland Sutton, and Makai Lemon. However, don't worry; we are here to help you make these decisions and build winning lineups in Week 13. Set your optimal fantasy football lineups for Week 13 of the 2026 NFL season. Our free Who Should I Start? tool will help ...",
-         "timeEpochMilli": "1796523810000",
-         "title": "Who Should I Start for Week 13? Jaylen Waddle, Caleb Douglas, Rhamondre Stevenson, Jalen Coker, DeVonta Smith, Khalil Shakir, Aaron Jones Sr., Courtland Sutton, Makai Lemon",
-         "url": "https://www.rotoballer.com/who-should-i-start-for-week-13-jaylen-waddle-caleb-douglas-rhamondre-stevenson-jalen-coker-devonta-smith-khalil-shakir-aaron-jones-sr-courtland-sutton-makai-lemon/2"
+         "analysis": "Coker was unable to follow up his huge performance from last week. He remains a very volatile WR3/WR4 for fantasy managers.",
+         "contents": "Jalen Coker caught 1-of-5 targets for 10 yards in the Panthers 30-17 loss against the Vikings.",
+         "timeEpochMilli": "1796624978000",
+         "title": "Jalen Coker quiet Sunday"
+        },
+        {
+         "contents": "Carolina Panthers wide receiver Jalen Coker had a disappointing day in a 30-17 loss to the Minnesota Vikings in Week 13. He caught just one out of five targets for 10 yards and did not record a touchdown. It was fellow Carolina wide receiver Tetairoa McMillan who was much more involved on Sunday, as he recorded five receptions (on 10 targets) for 94 yards (18.8 yards per catch) and a touchdown. Through 11 games in 2026, Coker has amassed 42 receptions (on 72 targets) for 612 yards (14.6 yards ...",
+         "timeEpochMilli": "1796613491000",
+         "title": "Jalen Coker Disappears in Loss to Vikings",
+         "url": "https://www.rotoballer.com/player-news/jalen-coker-disappears-in-loss-to-vikings/2014668"
         }
        ],
        "nflByeWeek": 5,
@@ -6749,73 +6600,36 @@
           "location": "Carolina",
           "name": "Panthers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 17,
          "home": {
           "abbreviation": "MIN",
           "location": "Minnesota",
           "name": "Vikings"
          },
+         "homeResult": "WIN",
+         "homeScore": 30,
          "id": 8046,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796592300000"
+         "startTimeEpochMilli": "1796592300000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "1.1",
+         "value": 1.1
+        },
         "pointsProjected": {
          "formatted": "7.51",
          "value": 7.51
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "130",
-             "value": 130.0
-            },
-            "rank": 5,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.5",
-             "value": 0.54545456
-            },
-            "rank": 4,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "7.4",
-           "value": 7.359091
-          },
-          "rank": 4,
-          "rating": "RATING_BAD"
-         },
-         "position": "WR"
         },
         "stats": [
          {
@@ -6824,6 +6638,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "1/5",
+           "value": 20.0
           }
          },
          {
@@ -6832,6 +6650,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "10",
+           "value": 10.0
           }
          },
          {
@@ -6841,6 +6663,9 @@
            "lowerIsBetter": true,
            "namePlural": "Fumbles",
            "nameSingular": "Fumble"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -6849,6 +6674,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -6874,7 +6702,7 @@
           },
           "value": {
            "formatted": "55.3",
-           "value": 55.3
+           "value": 55.27
           }
          },
          {
@@ -6927,6 +6755,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "1.1",
+       "value": 1.1
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -6934,6 +6766,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "1/5",
+         "value": 20.0
         }
        },
        {
@@ -6942,6 +6778,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "10",
+         "value": 10.0
         }
        },
        {
@@ -6951,6 +6791,9 @@
          "lowerIsBetter": true,
          "namePlural": "Fumbles",
          "nameSingular": "Fumble"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -6959,6 +6802,9 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
@@ -6989,7 +6835,7 @@
         },
         "value": {
          "formatted": "55.3",
-         "value": 55.3
+         "value": 55.27
         }
        },
        {
@@ -7118,71 +6964,36 @@
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 12,
          "home": {
           "abbreviation": "TB",
           "location": "Tampa Bay",
           "name": "Buccaneers"
          },
+         "homeResult": "WIN",
+         "homeScore": 20,
          "id": 8040,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "4.54",
-         "value": 4.5399995
+        "pointsActual": {
+         "formatted": "2.1",
+         "value": 2.1
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "147.8",
-             "value": 147.81818
-            },
-            "rank": 15
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "1",
-             "value": 1.0
-            },
-            "rank": 19
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "10.2",
-           "value": 10.168181
-          },
-          "rank": 26,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "WR"
+        "pointsProjected": {
+         "formatted": "4.72",
+         "value": 4.7199993
         },
         "stats": [
          {
@@ -7191,6 +7002,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "2/4",
+           "value": 50.0
           }
          },
          {
@@ -7199,6 +7014,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "19",
+           "value": 19.0
           }
          },
          {
@@ -7208,6 +7027,9 @@
            "lowerIsBetter": true,
            "namePlural": "Fumbles",
            "nameSingular": "Fumble"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -7216,6 +7038,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -7240,8 +7065,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "31.7",
-           "value": 31.68
+           "formatted": "32.8",
+           "value": 32.8
           }
          },
          {
@@ -7266,7 +7091,7 @@
           },
           "value": {
            "formatted": "0.2",
-           "value": 0.18
+           "value": 0.19
           }
          }
         ]
@@ -7294,6 +7119,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "2.1",
+       "value": 2.1
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -7301,6 +7130,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "2/4",
+         "value": 50.0
         }
        },
        {
@@ -7309,6 +7142,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "19",
+         "value": 19.0
         }
        },
        {
@@ -7318,6 +7155,9 @@
          "lowerIsBetter": true,
          "namePlural": "Fumbles",
          "nameSingular": "Fumble"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -7326,13 +7166,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.54",
-       "value": 4.5399995
+       "formatted": "4.72",
+       "value": 4.7199993
       },
       "viewingProjectedStats": [
        {
@@ -7355,8 +7198,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "31.7",
-         "value": 31.68
+         "formatted": "32.8",
+         "value": 32.8
         }
        },
        {
@@ -7381,7 +7224,7 @@
         },
         "value": {
          "formatted": "0.2",
-         "value": 0.18
+         "value": 0.19
         }
        }
       ],
@@ -7435,7 +7278,7 @@
        "nameLast": "Bech",
        "nameShort": "J. Bech",
        "nflByeWeek": 13,
-       "percentOwnedRatio": 0.24,
+       "percentOwnedRatio": 0.23,
        "position": "WR",
        "positionEligibility": [
         "WR"
@@ -7628,12 +7471,6 @@
        "nameShort": "C. Loveland",
        "news": [
         {
-         "analysis": "Loveland suffered a moderately serious knee issue last week, so it's not surprising that he is still unable to practice for the Bears. He will almost certainly be sidelined this week, which would leave Sam Roush as the team's top tight end for their matchup against the Jaguars.",
-         "contents": "Colston Loveland (knee) missed another practice session on Thursday.",
-         "timeEpochMilli": "1796331342000",
-         "title": "Colston Loveland (knee) misses another practice Thursday"
-        },
-        {
          "contents": "Hey RotoBallers! The remainder of Week 13 will start on Sunday, but some managers may be shorthanded at tight end. With Brock Bowers and Tyler Warren on a bye, and must-start players like Colston Loveland banged up, managers may need to look elsewhere to fill their lineup. Fortunately, our updated TE PPR rankings for Week 13 will assist in those difficult lineup calls.Our tight end fantasy football rankings for Week 13 are put together by Nick Mariano. In addition to his rankings, below you will...",
          "timeEpochMilli": "1796481128000",
          "title": "Week 13 Tight End Rankings for Fantasy Football: Weekend Updates",
@@ -7682,18 +7519,23 @@
           "location": "Jacksonville",
           "name": "Jaguars"
          },
+         "awayResult": "LOSE",
+         "awayScore": 9,
          "home": {
           "abbreviation": "CHI",
           "location": "Chicago",
           "name": "Bears"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8039,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -7701,52 +7543,8 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "1.36",
-         "value": 1.36
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "33.4",
-             "value": 33.363636
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.5",
-             "value": 0.45454547
-            },
-            "rank": 20
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "4.9",
-           "value": 4.927273
-          },
-          "rank": 8
-         },
-         "position": "TE"
+        "pointsActual": {
+         "formatted": "—"
         },
         "stats": [
          {
@@ -7782,55 +7580,6 @@
            "nameSingular": "Offensive + Special Teams TD"
           }
          }
-        ],
-        "statsProjected": [
-         {
-          "category": {
-           "abbreviation": "Rec",
-           "id": 175,
-           "namePlural": "Target % Caught",
-           "nameSingular": "Target % Caught"
-          },
-          "value": {
-           "formatted": "0/0"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 42,
-           "namePlural": "Receiving Yards",
-           "nameSingular": "Receiving Yard"
-          },
-          "value": {
-           "formatted": "9.1",
-           "value": 9.07
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Fum",
-           "id": 26,
-           "lowerIsBetter": true,
-           "namePlural": "Fumbles",
-           "nameSingular": "Fumble"
-          },
-          "value": {
-           "formatted": "0"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "TD",
-           "id": 29,
-           "namePlural": "Offensive + Special Teams TDs",
-           "nameSingular": "Offensive + Special Teams TD"
-          },
-          "value": {
-           "formatted": "0.1",
-           "value": 0.06
-          }
-         }
         ]
        }
       ],
@@ -7855,6 +7604,9 @@
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -7892,59 +7644,6 @@
        }
       ],
       "viewingFormat": "TOTAL",
-      "viewingProjectedPoints": {
-       "formatted": "1.36",
-       "value": 1.36
-      },
-      "viewingProjectedStats": [
-       {
-        "category": {
-         "abbreviation": "Rec",
-         "id": 175,
-         "namePlural": "Target % Caught",
-         "nameSingular": "Target % Caught"
-        },
-        "value": {
-         "formatted": "0/0"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 42,
-         "namePlural": "Receiving Yards",
-         "nameSingular": "Receiving Yard"
-        },
-        "value": {
-         "formatted": "9.1",
-         "value": 9.07
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Fum",
-         "id": 26,
-         "lowerIsBetter": true,
-         "namePlural": "Fumbles",
-         "nameSingular": "Fumble"
-        },
-        "value": {
-         "formatted": "0"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "TD",
-         "id": 29,
-         "namePlural": "Offensive + Special Teams TDs",
-         "nameSingular": "Offensive + Special Teams TD"
-        },
-        "value": {
-         "formatted": "0.1",
-         "value": 0.06
-        }
-       }
-      ],
       "viewingRange": {
        "low": 13
       }
@@ -8001,12 +7700,6 @@
          "contents": "Tyler Higbee caught 2-of-3 targets for 33 yards in Thursday night's 17-10 loss to the Kansas City Chiefs.",
          "timeEpochMilli": "1796405973000",
          "title": "Tyler Higbee racks up 33 yards in loss Thursday"
-        },
-        {
-         "contents": "Who Should I Start? Who Should I Sit? Some of the most common Week 13 fantasy football lineup decisions involve players like Josh Downs, Blake Corum, Xavier Worthy, Emmett Johnson, Konata Mumpfield, Travis Kelce, Kyren Williams, Rashee Rice, Kenneth Walker III, and Tyler Higbee. However, don't worry; we are here to help you make these decisions and build winning lineups in Week 13. Set your optimal fantasy football lineups for Week 13 of the 2026 NFL season. Our free Who Should I Start? tool ...",
-         "timeEpochMilli": "1796306888000",
-         "title": "Who Should I Start for Week 13? Josh Downs, Blake Corum, Xavier Worthy, Emmett Johnson, Konata Mumpfield, Travis Kelce, Kyren Williams, Rashee Rice, Kenneth Walker III, Tyler Higbee",
-         "url": "https://www.rotoballer.com/who-should-i-start-for-week-13-josh-downs-blake-corum-xavier-worthy-emmett-johnson-konata-mumpfield-travis-kelce-kyren-williams-rashee-rice-kenneth-walker-iii-tyler"
         }
        ],
        "nflByeWeek": 11,
@@ -8154,7 +7847,7 @@
           },
           "value": {
            "formatted": "34.6",
-           "value": 34.64
+           "value": 34.62
           }
          },
          {
@@ -8287,7 +7980,7 @@
         },
         "value": {
          "formatted": "34.6",
-         "value": 34.64
+         "value": 34.62
         }
        },
        {
@@ -8367,7 +8060,7 @@
        "nameLast": "Chinn",
        "nameShort": "J. Chinn",
        "nflByeWeek": 13,
-       "percentOwnedRatio": 0.85,
+       "percentOwnedRatio": 0.84,
        "position": "S",
        "positionEligibility": [
         "S"
@@ -8592,18 +8285,23 @@
           "location": "San Francisco",
           "name": "49ers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NYG",
           "location": "New York",
           "name": "Giants"
          },
+         "homeResult": "LOSE",
+         "homeScore": 23,
          "id": 8038,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -8611,70 +8309,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "12",
+         "value": 12.0
+        },
         "pointsProjected": {
          "formatted": "5.92",
          "value": 5.92
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.3",
-             "value": 0.27272728
-            },
-            "rank": 14
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.5",
-           "value": 2.5135136
-          },
-          "rank": 7,
-          "rating": "RATING_BAD"
-         },
-         "position": "S"
         },
         "stats": [
          {
@@ -8683,6 +8324,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -8691,6 +8336,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "6",
+           "value": 6.0
           }
          },
          {
@@ -8699,6 +8348,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -8707,6 +8359,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -8784,6 +8439,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "12",
+       "value": 12.0
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -8791,6 +8450,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -8799,6 +8462,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "6",
+         "value": 6.0
         }
        },
        {
@@ -8807,6 +8474,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -8815,6 +8485,9 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
@@ -8970,18 +8643,23 @@
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 12,
          "home": {
           "abbreviation": "TB",
           "location": "Tampa Bay",
           "name": "Buccaneers"
          },
+         "homeResult": "WIN",
+         "homeScore": 20,
          "id": 8040,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -8989,66 +8667,8 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.3",
-             "value": 0.27272728
-            },
-            "rank": 14
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.4",
-             "value": 0.36363637
-            },
-            "rank": 29,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.9",
-           "value": 2.902439
-          },
-          "rank": 20
-         },
-         "position": "S"
+        "pointsActual": {
+         "formatted": "—"
         },
         "stats": [
          {
@@ -9107,6 +8727,9 @@
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -9193,7 +8816,7 @@
        "nameLast": "Hines-Allen",
        "nameShort": "J. Hines-Allen",
        "nflByeWeek": 7,
-       "percentOwnedRatio": 0.72,
+       "percentOwnedRatio": 0.73,
        "position": "EDR",
        "positionEligibility": [
         "EDR",
@@ -9235,87 +8858,36 @@
           "location": "Jacksonville",
           "name": "Jaguars"
          },
+         "awayResult": "LOSE",
+         "awayScore": 9,
          "home": {
           "abbreviation": "CHI",
           "location": "Chicago",
           "name": "Bears"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8039,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "3.95",
-         "value": 3.95
+        "pointsActual": {
+         "formatted": "3.75",
+         "value": 3.75
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.8",
-             "value": 0.77272725
-            },
-            "rank": 6,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2",
-           "value": 1.9767442
-          },
-          "rank": 14
-         },
-         "position": "EDR"
+        "pointsProjected": {
+         "formatted": "3.94",
+         "value": 3.94
         },
         "stats": [
          {
@@ -9324,6 +8896,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          },
          {
@@ -9332,6 +8908,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -9340,6 +8920,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -9348,6 +8931,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -9361,7 +8947,7 @@
           },
           "value": {
            "formatted": "1.2",
-           "value": 1.24
+           "value": 1.23
           }
          },
          {
@@ -9425,6 +9011,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "3.75",
+       "value": 3.75
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -9432,6 +9022,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        },
        {
@@ -9440,6 +9034,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -9448,6 +9046,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -9456,13 +9057,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "3.95",
-       "value": 3.95
+       "formatted": "3.94",
+       "value": 3.94
       },
       "viewingProjectedStats": [
        {
@@ -9474,7 +9078,7 @@
         },
         "value": {
          "formatted": "1.2",
-         "value": 1.24
+         "value": 1.23
         }
        },
        {
@@ -9606,86 +9210,36 @@
           "location": "Miami",
           "name": "Dolphins"
          },
+         "awayResult": "LOSE",
+         "awayScore": 10,
          "home": {
           "abbreviation": "DEN",
           "location": "Denver",
           "name": "Broncos"
          },
+         "homeResult": "WIN",
+         "homeScore": 41,
          "id": 8044,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796591100000"
+         "startTimeEpochMilli": "1796591100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "7.69",
-         "value": 7.6899996
+        "pointsActual": {
+         "formatted": "9.75",
+         "value": 9.75
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.3",
-             "value": 0.27272728
-            },
-            "rank": 15
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.7",
-           "value": 2.7380953
-          },
-          "rank": 9
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "7.7",
+         "value": 7.7
         },
         "stats": [
          {
@@ -9694,6 +9248,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "5",
+           "value": 5.0
           }
          },
          {
@@ -9702,6 +9260,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          },
          {
@@ -9710,6 +9272,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -9718,6 +9283,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -9731,7 +9299,7 @@
           },
           "value": {
            "formatted": "3.9",
-           "value": 3.86
+           "value": 3.88
           }
          },
          {
@@ -9742,8 +9310,8 @@
            "nameSingular": "Solo Tackle"
           },
           "value": {
-           "formatted": "2.9",
-           "value": 2.85
+           "formatted": "2.8",
+           "value": 2.84
           }
          },
          {
@@ -9795,6 +9363,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "9.75",
+       "value": 9.75
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -9802,6 +9374,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "5",
+         "value": 5.0
         }
        },
        {
@@ -9810,6 +9386,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        },
        {
@@ -9818,6 +9398,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -9826,13 +9409,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.69",
-       "value": 7.6899996
+       "formatted": "7.7",
+       "value": 7.7
       },
       "viewingProjectedStats": [
        {
@@ -9844,7 +9430,7 @@
         },
         "value": {
          "formatted": "3.9",
-         "value": 3.86
+         "value": 3.88
         }
        },
        {
@@ -9855,8 +9441,8 @@
          "nameSingular": "Solo Tackle"
         },
         "value": {
-         "formatted": "2.9",
-         "value": 2.85
+         "formatted": "2.8",
+         "value": 2.84
         }
        },
        {
@@ -9977,18 +9563,23 @@
           "location": "Green Bay",
           "name": "Packers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NO",
           "location": "New Orleans",
           "name": "Saints"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8037,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -9996,69 +9587,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "4.78",
-         "value": 4.7799997
+        "pointsActual": {
+         "formatted": "5.25",
+         "value": 5.25
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.09090909
-            },
-            "rank": 8
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.13636364
-            },
-            "rank": 4,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.7",
-           "value": 2.725
-          },
-          "rank": 8
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "4.79",
+         "value": 4.7899995
         },
         "stats": [
          {
@@ -10067,6 +9602,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          },
          {
@@ -10075,6 +9614,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -10083,6 +9626,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -10091,6 +9637,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -10104,7 +9653,7 @@
           },
           "value": {
            "formatted": "2.5",
-           "value": 2.49
+           "value": 2.5
           }
          },
          {
@@ -10167,6 +9716,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "5.25",
+       "value": 5.25
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -10174,6 +9727,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        },
        {
@@ -10182,6 +9739,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -10190,6 +9751,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -10198,13 +9762,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.78",
-       "value": 4.7799997
+       "formatted": "4.79",
+       "value": 4.7899995
       },
       "viewingProjectedStats": [
        {
@@ -10216,7 +9783,7 @@
         },
         "value": {
          "formatted": "2.5",
-         "value": 2.49
+         "value": 2.5
         }
        },
        {
@@ -10317,12 +9884,6 @@
        "nameShort": "T. Shough",
        "news": [
         {
-         "analysis": "Shough is expected to avoid being placed on injured reserve. His return timetable could be dependent on the Saints record. Shough told reporters \"he does not know if he is going to be able to play this season.\"",
-         "contents": "Saints head coach Kellen Moore said Tyler Shough will be out \"a few weeks.\"",
-         "timeEpochMilli": "1796317926000",
-         "title": "Tyler Shough (shoulder) to miss at least a few weeks"
-        },
-        {
          "contents": "New Orleans Saints quarterback Tyler Shough (shoulder) was fined $50,000 by the NFL for taking a knee before leaving the field in last Sunday's loss to the Cincinnati Bengals, according to Mike Garafolo. Garafolo reported that the league deemed the delay unnecessary and that Shough acted on the advice of a team staffer. Shough is expected to appeal. He injured the AC joint in his right shoulder, briefly left the game and returned to finish 20 of 38 for 238 yards, one touchdown and one ...",
          "timeEpochMilli": "1796503097000",
          "title": "Tyler Shough Reportedly Fined $50,000 by NFL",
@@ -10330,7 +9891,7 @@
         }
        ],
        "nflByeWeek": 8,
-       "percentOwnedRatio": 0.73,
+       "percentOwnedRatio": 0.72,
        "position": "QB",
        "positionEligibility": [
         "QB"
@@ -10371,18 +9932,23 @@
           "location": "Green Bay",
           "name": "Packers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NO",
           "location": "New Orleans",
           "name": "Saints"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8037,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -10390,49 +9956,8 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 3,
-            "namePlural": "Passing Yards",
-            "nameSingular": "Passing Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "221.3",
-             "value": 221.27272
-            },
-            "rank": 8
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 5,
-            "namePlural": "Passing TDs",
-            "nameSingular": "Passing TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "1.4",
-             "value": 1.3636364
-            },
-            "rank": 12
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "14.8",
-           "value": 14.813636
-          },
-          "rank": 4,
-          "rating": "RATING_BAD"
-         },
-         "position": "QB"
+        "pointsActual": {
+         "formatted": "—"
         },
         "stats": [
          {
@@ -10493,6 +10018,9 @@
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -10668,18 +10196,23 @@
           "location": "San Francisco",
           "name": "49ers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NYG",
           "location": "New York",
           "name": "Giants"
          },
+         "homeResult": "LOSE",
+         "homeScore": 23,
          "id": 8038,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -10687,54 +10220,11 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "—"
+        },
         "pointsProjected": {
          "formatted": "0"
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "108.1",
-             "value": 108.09091
-            },
-            "rank": 4,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.5",
-             "value": 0.45454547
-            },
-            "rank": 2,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "9.8",
-           "value": 9.827272
-          },
-          "rank": 3,
-          "rating": "RATING_BAD"
-         },
-         "position": "RB"
         },
         "stats": [
          {
@@ -10839,6 +10329,9 @@
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -11225,7 +10718,7 @@
        "nameLast": "Goedert",
        "nameShort": "D. Goedert",
        "nflByeWeek": 10,
-       "percentOwnedRatio": 0.77,
+       "percentOwnedRatio": 0.76,
        "position": "TE",
        "positionEligibility": [
         "TE"
@@ -11266,67 +10759,31 @@
           "location": "Philadelphia",
           "name": "Eagles"
          },
+         "awayResult": "LOSE",
+         "awayScore": 38,
          "home": {
           "abbreviation": "ARI",
           "location": "Arizona",
           "name": "Cardinals"
          },
+         "homeResult": "WIN",
+         "homeScore": 39,
          "id": 8043,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796591100000"
+         "startTimeEpochMilli": "1796591100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "52.2",
-             "value": 52.166668
-            },
-            "rank": 17
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "1.1",
-             "value": 1.0833334
-            },
-            "rank": 32,
-            "rating": "RATING_VERY_GOOD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "9.4",
-           "value": 9.433333
-          },
-          "rank": 31,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "TE"
+        "pointsActual": {
+         "formatted": "—"
         },
         "stats": [
          {
@@ -11386,6 +10843,9 @@
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -11893,72 +11353,36 @@
           "location": "Miami",
           "name": "Dolphins"
          },
+         "awayResult": "LOSE",
+         "awayScore": 10,
          "home": {
           "abbreviation": "DEN",
           "location": "Denver",
           "name": "Broncos"
          },
+         "homeResult": "WIN",
+         "homeScore": 41,
          "id": 8044,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796591100000"
+         "startTimeEpochMilli": "1796591100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "0.41",
-         "value": 0.41
+        "pointsActual": {
+         "formatted": "2.2",
+         "value": 2.1999998
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "145.5",
-             "value": 145.45454
-            },
-            "rank": 31,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.7",
-             "value": 0.72727275
-            },
-            "rank": 8
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "14.9",
-           "value": 14.927273
-          },
-          "rank": 22,
-          "rating": "RATING_GOOD"
-         },
-         "position": "RB"
+        "pointsProjected": {
+         "formatted": "0.47",
+         "value": 0.47
         },
         "stats": [
          {
@@ -11967,6 +11391,10 @@
            "id": 22,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "20",
+           "value": 20.0
           }
          },
          {
@@ -11975,6 +11403,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "1/1",
+           "value": 100.0
           }
          },
          {
@@ -11983,6 +11415,10 @@
            "id": 42,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -11991,6 +11427,9 @@
            "id": 29,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -12004,7 +11443,7 @@
           },
           "value": {
            "formatted": "3.3",
-           "value": 3.28
+           "value": 3.34
           }
          },
          {
@@ -12027,7 +11466,7 @@
           },
           "value": {
            "formatted": "0.7",
-           "value": 0.73
+           "value": 0.74
           }
          },
          {
@@ -12038,7 +11477,8 @@
            "nameSingular": "Offensive + Special Teams TD"
           },
           "value": {
-           "formatted": "0"
+           "formatted": "0",
+           "value": 0.01
           }
          }
         ]
@@ -12066,6 +11506,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "2.2",
+       "value": 2.1999998
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -12073,6 +11517,10 @@
          "id": 22,
          "namePlural": "Rushing Yards",
          "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "20",
+         "value": 20.0
         }
        },
        {
@@ -12081,6 +11529,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "1/1",
+         "value": 100.0
         }
        },
        {
@@ -12089,6 +11541,10 @@
          "id": 42,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -12097,13 +11553,16 @@
          "id": 29,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "0.41",
-       "value": 0.41
+       "formatted": "0.47",
+       "value": 0.47
       },
       "viewingProjectedStats": [
        {
@@ -12115,7 +11574,7 @@
         },
         "value": {
          "formatted": "3.3",
-         "value": 3.28
+         "value": 3.34
         }
        },
        {
@@ -12138,7 +11597,7 @@
         },
         "value": {
          "formatted": "0.7",
-         "value": 0.73
+         "value": 0.74
         }
        },
        {
@@ -12149,7 +11608,8 @@
          "nameSingular": "Offensive + Special Teams TD"
         },
         "value": {
-         "formatted": "0"
+         "formatted": "0",
+         "value": 0.01
         }
        }
       ],
@@ -12273,18 +11733,23 @@
           "location": "Washington",
           "name": "Commanders"
          },
+         "awayResult": "LOSE",
+         "awayScore": 20,
          "home": {
           "abbreviation": "TEN",
           "location": "Tennessee",
           "name": "Titans"
          },
+         "homeResult": "WIN",
+         "homeScore": 27,
          "id": 8036,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -12292,68 +11757,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "1.82",
-         "value": 1.82
+        "pointsActual": {
+         "formatted": "9.5",
+         "value": 9.5
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "1.1",
-             "value": 1.1363636
-            },
-            "rank": 11
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2",
-           "value": 2.0
-          },
-          "rank": 15
-         },
-         "position": "EDR"
+        "pointsProjected": {
+         "formatted": "1.84",
+         "value": 1.84
         },
         "stats": [
          {
@@ -12362,6 +11772,9 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -12370,6 +11783,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          },
          {
@@ -12378,6 +11795,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -12386,6 +11806,10 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          }
         ],
@@ -12433,8 +11857,8 @@
            "nameSingular": "Sack"
           },
           "value": {
-           "formatted": "0.1",
-           "value": 0.15
+           "formatted": "0.2",
+           "value": 0.16
           }
          }
         ]
@@ -12462,6 +11886,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "9.5",
+       "value": 9.5
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -12469,6 +11897,9 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -12477,6 +11908,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        },
        {
@@ -12485,6 +11920,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -12493,13 +11931,17 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "1.82",
-       "value": 1.82
+       "formatted": "1.84",
+       "value": 1.84
       },
       "viewingProjectedStats": [
        {
@@ -12545,8 +11987,8 @@
          "nameSingular": "Sack"
         },
         "value": {
-         "formatted": "0.1",
-         "value": 0.15
+         "formatted": "0.2",
+         "value": 0.16
         }
        }
       ],
@@ -12668,18 +12110,23 @@
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "awayResult": "LOSE",
+         "awayScore": 12,
          "home": {
           "abbreviation": "TB",
           "location": "Tampa Bay",
           "name": "Buccaneers"
          },
+         "homeResult": "WIN",
+         "homeScore": 20,
          "id": 8040,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -12687,70 +12134,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
+        "pointsActual": {
+         "formatted": "3.25",
+         "value": 3.25
+        },
         "pointsProjected": {
          "formatted": "2.35",
          "value": 2.35
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "2",
-             "value": 1.9545455
-            },
-            "rank": 31,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3",
-           "value": 2.95
-          },
-          "rank": 32,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "EDR"
         },
         "stats": [
          {
@@ -12759,6 +12149,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -12767,6 +12161,9 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -12775,6 +12172,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -12783,6 +12183,10 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0.5",
+           "value": 0.5
           }
          }
         ],
@@ -12860,6 +12264,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "3.25",
+       "value": 3.25
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -12867,6 +12275,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -12875,6 +12287,9 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -12883,6 +12298,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -12891,6 +12309,10 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0.5",
+         "value": 0.5
         }
        }
       ],
@@ -13066,18 +12488,23 @@
           "location": "Green Bay",
           "name": "Packers"
          },
+         "awayResult": "WIN",
+         "awayScore": 33,
          "home": {
           "abbreviation": "NO",
           "location": "New Orleans",
           "name": "Saints"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8037,
          "period": {
           "isNow": true,
           "ordinal": 13,
           "startEpochMilli": "1796122800000"
          },
-         "startTimeEpochMilli": "1796580000000"
+         "startTimeEpochMilli": "1796580000000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -13085,69 +12512,13 @@
          "ordinal": 13,
          "startEpochMilli": "1796122800000"
         },
-        "pointsProjected": {
-         "formatted": "2.17",
-         "value": 2.1699998
+        "pointsActual": {
+         "formatted": "4.5",
+         "value": 4.5
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.09090909
-            },
-            "rank": 8
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.13636364
-            },
-            "rank": 4,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "2.7",
-           "value": 2.725
-          },
-          "rank": 8
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "2.15",
+         "value": 2.1499999
         },
         "stats": [
          {
@@ -13156,6 +12527,10 @@
            "id": 82,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "2",
+           "value": 2.0
           }
          },
          {
@@ -13164,6 +12539,10 @@
            "id": 83,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -13172,6 +12551,9 @@
            "id": 84,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -13180,6 +12562,9 @@
            "id": 85,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -13192,8 +12577,8 @@
            "nameSingular": "Assisted Tackle"
           },
           "value": {
-           "formatted": "1.7",
-           "value": 1.74
+           "formatted": "1.8",
+           "value": 1.75
           }
          },
          {
@@ -13228,8 +12613,8 @@
            "nameSingular": "Sack"
           },
           "value": {
-           "formatted": "0.1",
-           "value": 0.05
+           "formatted": "0",
+           "value": 0.04
           }
          }
         ]
@@ -13256,6 +12641,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "4.5",
+       "value": 4.5
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -13263,6 +12652,10 @@
          "id": 82,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "2",
+         "value": 2.0
         }
        },
        {
@@ -13271,6 +12664,10 @@
          "id": 83,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -13279,6 +12676,9 @@
          "id": 84,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -13287,13 +12687,16 @@
          "id": 85,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "2.17",
-       "value": 2.1699998
+       "formatted": "2.15",
+       "value": 2.1499999
       },
       "viewingProjectedStats": [
        {
@@ -13304,8 +12707,8 @@
          "nameSingular": "Assisted Tackle"
         },
         "value": {
-         "formatted": "1.7",
-         "value": 1.74
+         "formatted": "1.8",
+         "value": 1.75
         }
        },
        {
@@ -13340,8 +12743,8 @@
          "nameSingular": "Sack"
         },
         "value": {
-         "formatted": "0.1",
-         "value": 0.05
+         "formatted": "0",
+         "value": 0.04
         }
        }
       ],
