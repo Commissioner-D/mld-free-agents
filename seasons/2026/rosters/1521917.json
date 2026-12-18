@@ -349,10 +349,10 @@
        "nameShort": "B. Purdy",
        "news": [
         {
-         "contents": "Adam Pfeifer power ranks all 32 NFL teams ahead of Week 15, with the Denver Broncos and Cincinnati Bengals looking like AFC contenders. ",
-         "timeEpochMilli": "1797458729000",
-         "title": "Weekly NFL Power Rankings Week 15: Broncos, Bengals on the Rise",
-         "url": "https://www.fantasylife.com/articles/nfl/weekly-nfl-power-rankings-week-15"
+         "contents": "San Francisco 49ers quarterback Brock Purdy completed 24 of 33 passes for 327 yards, three touchdowns, and one interception in a 31-21 victory against the hosting Los Angeles Chargers. He added 15 yards on two rushes and was credited with a fumble lost. Purdy bolstered his case for his first MVP award with another stellar outing in what's been a career year. The Iowa State product was locked in from the get-go on Thursday night, orchestrating three straight touchdown drives to open the game, ...",
+         "timeEpochMilli": "1797576975000",
+         "title": "Brock Purdy Strengthens MVP Bid in Dissection of LAC",
+         "url": "https://www.rotoballer.com/player-news/brock-purdy-strengthens-mvp-bid-in-dissection-of-lac/2024561"
         }
        ],
        "nflByeWeek": 8,
@@ -397,72 +397,36 @@
           "location": "San Francisco",
           "name": "49ers"
          },
+         "awayResult": "WIN",
+         "awayScore": 31,
          "home": {
           "abbreviation": "LAC",
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "homeResult": "LOSE",
+         "homeScore": 21,
          "id": 8064,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797556500000"
+         "startTimeEpochMilli": "1797556500000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "21.09",
-         "value": 21.09
+        "pointsActual": {
+         "formatted": "22.58",
+         "value": 22.58
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 3,
-            "isAddable": true,
-            "namePlural": "Passing Yards",
-            "nameSingular": "Passing Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "237.4",
-             "value": 237.38461
-            },
-            "rank": 16
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 5,
-            "isAddable": true,
-            "namePlural": "Passing TDs",
-            "nameSingular": "Passing TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "1.5",
-             "value": 1.5384616
-            },
-            "rank": 18
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "18.7",
-           "value": 18.696154
-          },
-          "rank": 14
-         },
-         "position": "QB"
+        "pointsProjected": {
+         "formatted": "21.12",
+         "value": 21.12
         },
         "stats": [
          {
@@ -472,6 +436,10 @@
            "namePlural": "Completion Percentage",
            "nameSingular": "Completion Percentage",
            "summaryLabelIfDiffersFromAbbreviation": " "
+          },
+          "value": {
+           "formatted": "24/33",
+           "value": 72.72727
           }
          },
          {
@@ -481,6 +449,10 @@
            "isAddable": true,
            "namePlural": "Passing Yards",
            "nameSingular": "Passing Yard"
+          },
+          "value": {
+           "formatted": "327",
+           "value": 327.0
           }
          },
          {
@@ -490,6 +462,10 @@
            "isAddable": true,
            "namePlural": "Passing TDs",
            "nameSingular": "Passing TD"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          },
          {
@@ -500,6 +476,10 @@
            "lowerIsBetter": true,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          }
         ],
@@ -526,8 +506,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "283.2",
-           "value": 283.22
+           "formatted": "283.5",
+           "value": 283.49
           }
          },
          {
@@ -582,6 +562,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "22.58",
+       "value": 22.58
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -590,6 +574,10 @@
          "namePlural": "Completion Percentage",
          "nameSingular": "Completion Percentage",
          "summaryLabelIfDiffersFromAbbreviation": " "
+        },
+        "value": {
+         "formatted": "24/33",
+         "value": 72.72727
         }
        },
        {
@@ -599,6 +587,10 @@
          "isAddable": true,
          "namePlural": "Passing Yards",
          "nameSingular": "Passing Yard"
+        },
+        "value": {
+         "formatted": "327",
+         "value": 327.0
         }
        },
        {
@@ -608,6 +600,10 @@
          "isAddable": true,
          "namePlural": "Passing TDs",
          "nameSingular": "Passing TD"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        },
        {
@@ -618,13 +614,17 @@
          "lowerIsBetter": true,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "21.09",
-       "value": 21.09
+       "formatted": "21.12",
+       "value": 21.12
       },
       "viewingProjectedStats": [
        {
@@ -648,8 +648,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "283.2",
-         "value": 283.22
+         "formatted": "283.5",
+         "value": 283.49
         }
        },
        {
@@ -747,14 +747,14 @@
          "title": "Jonah Coleman scores eighth touchdown of season in Week 14"
         },
         {
-         "contents": "Denver Broncos running back Jonah Coleman has scored a rushing touchdown in consecutive games despite facing increased competition for touches from RJ Harvey. Coleman rushed 14 times for 39 yards and a touchdown in Sunday's 24-22 win over the New York Jets after rushing for 90 yards and a score against Miami in Week 13. The rookie accounted for 15 of Denver's 24 running back carries and targets against the Jets, while Harvey caught seven passes for 66 yards. Harvey's involvement in the passing...",
-         "timeEpochMilli": "1797435976000",
-         "title": "Jonah Coleman Maintaining Fantasy Value in Denver",
-         "url": "https://www.rotoballer.com/player-news/jonah-coleman-maintaining-fantasy-value-in-denver/2022780"
+         "contents": "Jorge Martin examined the players who are rising and falling in average draft position (ADP) for Week 15 in Guillotine Leagues drafts.",
+         "timeEpochMilli": "1797534950000",
+         "title": "Guillotine Leagues™️ Week 15 ADP Risers & Fallers: Jonathan Taylor Is Climbing",
+         "url": "https://www.fantasylife.com/articles/guillotine-leagues/guillotine-leagues-week-15-adp-risers-fallers"
         }
        ],
        "nflByeWeek": 10,
-       "percentOwnedRatio": 0.9,
+       "percentOwnedRatio": 0.91,
        "position": "RB",
        "positionEligibility": [
         "RB"
@@ -813,8 +813,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "14.1",
-         "value": 14.099999
+         "formatted": "14.21",
+         "value": 14.21
         },
         "ranks": {
          "categories": [
@@ -910,8 +910,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "70.8",
-           "value": 70.84
+           "formatted": "71.3",
+           "value": 71.3
           }
          },
          {
@@ -949,7 +949,7 @@
           },
           "value": {
            "formatted": "0.9",
-           "value": 0.91
+           "value": 0.92
           }
          }
         ]
@@ -1015,8 +1015,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "14.1",
-       "value": 14.099999
+       "formatted": "14.21",
+       "value": 14.21
       },
       "viewingProjectedStats": [
        {
@@ -1028,8 +1028,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "70.8",
-         "value": 70.84
+         "formatted": "71.3",
+         "value": 71.3
         }
        },
        {
@@ -1067,7 +1067,7 @@
         },
         "value": {
          "formatted": "0.9",
-         "value": 0.91
+         "value": 0.92
         }
        }
       ],
@@ -1133,10 +1133,10 @@
        "nameShort": "S. Barkley",
        "news": [
         {
-         "contents": "Dwain McFarland dishes out his favorite starts and sits for Week 15 based on matchups, recent utilization trends, injuries, and more.",
-         "timeEpochMilli": "1797498060000",
-         "title": "Start 'Em, Sit 'Em For Week 15 Fantasy Football: Start Anthony Richardson, Sit Saquon Barkley",
-         "url": "https://www.fantasylife.com/articles/fantasy/start-em-sit-em-for-week-15-fantasy-football"
+         "contents": "For the first time since Week 4, Philadelphia Eagles running back Saquon Barkley did not show up on the injury report throughout the practice week. That is a positive sign for the Eagles and Barkley, as he has dealt with neck, back and hamstring issues this season. However, Barkley is still playing at less than 100% and he has a difficult matchup in Week 15 against the Seattle Seahawks. Seattle currently allows 244.2 total yards per game (first in the NFL) and gives up 88.0 rushing yards per ...",
+         "timeEpochMilli": "1797560661000",
+         "title": "Saquon Barkley Has a Tough Matchup Against Seahawks",
+         "url": "https://www.rotoballer.com/player-news/saquon-barkley-has-a-tough-matchup-against-seahawks/2024490"
         }
        ],
        "nflByeWeek": 10,
@@ -1201,8 +1201,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "8.32",
-         "value": 8.32
+         "formatted": "8.62",
+         "value": 8.62
         },
         "ranks": {
          "categories": [
@@ -1298,8 +1298,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "55.8",
-           "value": 55.79
+           "formatted": "57.2",
+           "value": 57.23
           }
          },
          {
@@ -1323,8 +1323,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "7.4",
-           "value": 7.4
+           "formatted": "8.3",
+           "value": 8.3
           }
          },
          {
@@ -1337,7 +1337,7 @@
           },
           "value": {
            "formatted": "0.3",
-           "value": 0.34
+           "value": 0.35
           }
          }
         ]
@@ -1404,8 +1404,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "8.32",
-       "value": 8.32
+       "formatted": "8.62",
+       "value": 8.62
       },
       "viewingProjectedStats": [
        {
@@ -1417,8 +1417,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "55.8",
-         "value": 55.79
+         "formatted": "57.2",
+         "value": 57.23
         }
        },
        {
@@ -1442,8 +1442,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "7.4",
-         "value": 7.4
+         "formatted": "8.3",
+         "value": 8.3
         }
        },
        {
@@ -1456,7 +1456,7 @@
         },
         "value": {
          "formatted": "0.3",
-         "value": 0.34
+         "value": 0.35
         }
        }
       ],
@@ -1581,8 +1581,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "10.32",
-         "value": 10.320001
+         "formatted": "10.45",
+         "value": 10.450001
         },
         "ranks": {
          "categories": [
@@ -1676,8 +1676,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "63",
-           "value": 62.97
+           "formatted": "63.1",
+           "value": 63.14
           }
          },
          {
@@ -1702,7 +1702,7 @@
           },
           "value": {
            "formatted": "10.7",
-           "value": 10.7
+           "value": 10.68
           }
          },
          {
@@ -1715,7 +1715,7 @@
           },
           "value": {
            "formatted": "0.5",
-           "value": 0.51
+           "value": 0.53
           }
          }
         ]
@@ -1781,8 +1781,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "10.32",
-       "value": 10.320001
+       "formatted": "10.45",
+       "value": 10.450001
       },
       "viewingProjectedStats": [
        {
@@ -1794,8 +1794,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "63",
-         "value": 62.97
+         "formatted": "63.1",
+         "value": 63.14
         }
        },
        {
@@ -1820,7 +1820,7 @@
         },
         "value": {
          "formatted": "10.7",
-         "value": 10.7
+         "value": 10.68
         }
        },
        {
@@ -1833,7 +1833,7 @@
         },
         "value": {
          "formatted": "0.5",
-         "value": 0.51
+         "value": 0.53
         }
        }
       ],
@@ -1902,12 +1902,6 @@
        "nameShort": "S. Diggs",
        "news": [
         {
-         "analysis": "Diggs had an okay game against his former team on Sunday. He led the team with 48 receiving yards over the course of the game, but he didn't score at all, so his fantasy total wasn't all that great. He remains a fringe starter in PPR formats moving forward.",
-         "contents": "Stefon Diggs caught 4-of-5 targets for 48 yards in Sunday's 22-19 overtime win over the Houston Texans.",
-         "timeEpochMilli": "1797255339000",
-         "title": "Stefon Diggs leads team in receiving Sunday"
-        },
-        {
          "contents": "Who Should I Start? Who Should I Sit? Some of the most common Week 15 fantasy football lineup decisions involve players like Sean Tucker, Zay Flowers, Chris Olave, Nico Collins, Saquon Barkley, Stefon Diggs, Samaje Perine, Braelon Allen, J.K. Dobbins. However, don't worry; we are here to help you make these decisions and build winning lineups in Week 15. Set your optimal fantasy football lineups for Week 15 of the 2026 NFL season. Our free Who Should I Start? tool will help make your fantasy ...",
          "timeEpochMilli": "1797442810000",
          "title": "Who Should I Start for Week 15? Sean Tucker, Zay Flowers, Chris Olave, Nico Collins, Saquon Barkley, Stefon Diggs, Samaje Perine, Braelon Allen, J.K. Dobbins",
@@ -1975,8 +1969,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "8.39",
-         "value": 8.389999
+         "formatted": "12.27",
+         "value": 12.2699995
         },
         "ranks": {
          "categories": [
@@ -2070,7 +2064,7 @@
            "nameSingular": "Target % Caught"
           },
           "value": {
-           "formatted": "4/4",
+           "formatted": "5/5",
            "value": 100.0
           }
          },
@@ -2083,8 +2077,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "51.7",
-           "value": 51.68
+           "formatted": "57.6",
+           "value": 57.64
           }
          },
          {
@@ -2110,8 +2104,8 @@
            "nameSingular": "Offensive + Special Teams TD"
           },
           "value": {
-           "formatted": "0.5",
-           "value": 0.46
+           "formatted": "1",
+           "value": 1.0
           }
          }
         ]
@@ -2178,8 +2172,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "8.39",
-       "value": 8.389999
+       "formatted": "12.27",
+       "value": 12.2699995
       },
       "viewingProjectedStats": [
        {
@@ -2190,7 +2184,7 @@
          "nameSingular": "Target % Caught"
         },
         "value": {
-         "formatted": "4/4",
+         "formatted": "5/5",
          "value": 100.0
         }
        },
@@ -2203,8 +2197,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "51.7",
-         "value": 51.68
+         "formatted": "57.6",
+         "value": 57.64
         }
        },
        {
@@ -2230,8 +2224,8 @@
          "nameSingular": "Offensive + Special Teams TD"
         },
         "value": {
-         "formatted": "0.5",
-         "value": 0.46
+         "formatted": "1",
+         "value": 1.0
         }
        }
       ],
@@ -2296,16 +2290,10 @@
        "nameShort": "D. Moore",
        "news": [
         {
-         "analysis": "Moore hauled in a nine-yard touchdown pass from Josh Allen in the third quarter. The veteran wideout now has 44 catches for 614 yards and five touchdowns in 11 games for the Bills. He will be a WR2 in Week 15 against Chicago.",
-         "contents": "DJ Moore caught seven of his eight targets for 98 yards and a touchdown while losing a fumble in a 40-37 win over the Packers in Week 14.",
-         "timeEpochMilli": "1797244075000",
-         "title": "DJ Moore finds the end zone in Week 14"
-        },
-        {
-         "contents": "Buffalo Bills wide receiver DJ Moore had more catches in Sunday night's 40-37 win over the Green Bay Packers than in his previous two games combined. He caught seven of eight targets for a team-high 98 yards and a touchdown but also lost a fumble. Buffalo lined up with three wide receivers, one tight end and one running back on roughly three-quarters of its snaps. The only time the Bills used that grouping more often this season was in Week 11 against the Miami Dolphins. With tight end Dalton ...",
-         "timeEpochMilli": "1797438136000",
-         "title": "DJ Moore Back in the WR2 Mix Against His Former Team",
-         "url": "https://www.rotoballer.com/player-news/dj-moore-back-in-the-wr2-mix-against-his-former-team/2022813"
+         "contents": "Buffalo Bills wide receiver DJ Moore (knee) popped up on the injury report on Thursday and was limited in practice with a knee injury, but he has no designation for Saturday's Week 15 game and is good to go to face the visiting Chicago Bears, according to Sal Capaccio of WGR 550. In a game that could quickly turn into a shootout on Saturday, the 29-year-old Moore has plenty of upside as a WR2 this week in fantasy football. Although he fumbled early in Sunday night's 40-37 win over the Green Bay...",
+         "timeEpochMilli": "1797538399000",
+         "title": "D.J. Moore Limited Thursday, Will Play on Saturday",
+         "url": "https://www.rotoballer.com/player-news/d-j-moore-knee-limited-thursday-but-does-not-carry-game-designation/2024088"
         }
        ],
        "nflByeWeek": 7,
@@ -2370,8 +2358,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "9.99",
-         "value": 9.99
+         "formatted": "9.97",
+         "value": 9.97
         },
         "ranks": {
          "categories": [
@@ -2481,8 +2469,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "64.9",
-           "value": 64.9
+           "formatted": "64.7",
+           "value": 64.74
           }
          },
          {
@@ -2577,8 +2565,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "9.99",
-       "value": 9.99
+       "formatted": "9.97",
+       "value": 9.97
       },
       "viewingProjectedStats": [
        {
@@ -2602,8 +2590,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "64.9",
-         "value": 64.9
+         "formatted": "64.7",
+         "value": 64.74
         }
        },
        {
@@ -2686,6 +2674,7 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/17681.png",
        "id": 17681,
        "nameFirst": "Sam",
@@ -2694,10 +2683,10 @@
        "nameShort": "S. LaPorta",
        "news": [
         {
-         "contents": "Detroit Lions tight end Sam LaPorta is trending in the wrong direction heading into the fantasy playoffs. After earning 11 targets over the past two weeks, he's managed only six receptions for 51 receiving yards and no touchdowns. Since Week 7, LaPorta has had two TE1 finishes, which, for a talent like him and given his draft capital, is a difficult pill to swallow. Things won't get easier against the Vikings, who rank top 10 in fewest points allowed to tight ends this season. This season, ...",
-         "timeEpochMilli": "1797438321000",
-         "title": "Sam LaPorta Trending Down Ahead of Challenging Week 15 Matchup",
-         "url": "https://www.rotoballer.com/player-news/sam-laporta-trending-down-ahead-of-challenging-week-15-matchup/2022822"
+         "contents": "Some key names on the start-sit bubble this week include tight ends like Dalton Kincaid, Tyler Higbee, Tommy Tremble, Sam LaPorta, Cade Otton, Chig Okonkwo, and AJ Barner. Ahead of your must-win playoff matchups, we're here to help you make close start 'em, sit 'em calls with ourWeek 15 fantasy football tight end rankings.Our TE fantasy football rankings for Week 15 are put together by Nick Mariano. Below the rankings, you will also find a summary of the important fantasy football news for this ...",
+         "timeEpochMilli": "1797530700000",
+         "title": "2026 Fantasy Football TE Rankings - Week 15 Start, Sit Tight Ends",
+         "url": "https://www.rotoballer.com/2026-fantasy-football-te-rankings-week-15-start-sit-tight-ends/2023841"
         }
        ],
        "nflByeWeek": 6,
@@ -2761,8 +2750,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "6.25",
-         "value": 6.2499995
+         "formatted": "6.23",
+         "value": 6.2299995
         },
         "ranks": {
          "categories": [
@@ -2871,8 +2860,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "43.8",
-           "value": 43.75
+           "formatted": "43.7",
+           "value": 43.7
           }
          },
          {
@@ -2967,8 +2956,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.25",
-       "value": 6.2499995
+       "formatted": "6.23",
+       "value": 6.2299995
       },
       "viewingProjectedStats": [
        {
@@ -2992,8 +2981,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "43.8",
-         "value": 43.75
+         "formatted": "43.7",
+         "value": 43.7
         }
        },
        {
@@ -3090,14 +3079,20 @@
        "nameShort": "C. Boswell",
        "news": [
         {
-         "analysis": "Boswell was the only Steelers player to put any points on the board Monday night. The veteran is having yet another solid season in Pittsburgh, as he's now 29-of-34 on FG tries this season. Boswell has also been perfect on 22 PATs to this point.",
-         "contents": "Chris Boswell made all three of his field-goal attempts in Monday's 27-9 loss to the Jaguars.",
-         "timeEpochMilli": "1797341932000",
-         "title": "Chris Boswell scores all nine points for Steelers in Monday's loss"
+         "analysis": "The veteran was left limited at Thursday's practice. He's managing a back issue right now, but it seems unlikely to leave him sidelined in Week 15, meaning fantasy managers should expect him to continue to serve as the team's starter for the foreseeable future.",
+         "contents": "Chris Boswell (back) was a limited participant at practice on Thursday.",
+         "timeEpochMilli": "1797541369000",
+         "title": "Chris Boswell (back) limited participant Thursday"
+        },
+        {
+         "contents": "Pittsburgh Steelers kicker Chris Boswell (back) was a limited participant in practice on Thursday, according to Jonathan Jones of The Athletic. Given that his status for Week 15 is uncertain, the Steelers brought in kickers Michael Badgley, Lucas Havrisik, and Matthew Wright for a tryout earlier today. None of those kickers left the workout with a contract, but the Steelers would presumably sign one of the three if Boswell ends up carrying any sort of injury designation into this weekend's ...",
+         "timeEpochMilli": "1797564557000",
+         "title": "Chris Boswell Dealing with Back Injury, Steelers Hold Kicker Tryouts",
+         "url": "https://www.rotoballer.com/player-news/chris-boswell-back-dealing-with-injury-steelers-hold-kicker-tryouts-thursday/2024307"
         }
        ],
        "nflByeWeek": 9,
-       "percentOwnedRatio": 0.61,
+       "percentOwnedRatio": 0.6,
        "position": "K",
        "positionEligibility": [
         "K"
@@ -3157,8 +3152,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "10.12",
-         "value": 10.12
+         "formatted": "10.1",
+         "value": 10.1
         },
         "ranks": {
          "categories": [
@@ -3281,7 +3276,7 @@
           },
           "value": {
            "formatted": "2.1",
-           "value": 2.12
+           "value": 2.1
           }
          },
          {
@@ -3294,7 +3289,7 @@
           },
           "value": {
            "formatted": "2.1",
-           "value": 2.12
+           "value": 2.1
           }
          }
         ]
@@ -3362,8 +3357,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "10.12",
-       "value": 10.12
+       "formatted": "10.1",
+       "value": 10.1
       },
       "viewingProjectedStats": [
        {
@@ -3402,7 +3397,7 @@
         },
         "value": {
          "formatted": "2.1",
-         "value": 2.12
+         "value": 2.1
         }
        },
        {
@@ -3415,7 +3410,7 @@
         },
         "value": {
          "formatted": "2.1",
-         "value": 2.12
+         "value": 2.1
         }
        }
       ],
@@ -3483,6 +3478,14 @@
        "nameFull": "Amik Robertson",
        "nameLast": "Robertson",
        "nameShort": "A. Robertson",
+       "news": [
+        {
+         "analysis": "Robertson is managing an ankle injury. His return to practice gives him a chance to play in Sunday's game against the Falcons.",
+         "contents": "Amik Robertson was at practice on Thursday.",
+         "timeEpochMilli": "1797530321000",
+         "title": "Amik Robertson (ankle) at practice Thursday"
+        }
+       ],
        "nflByeWeek": 7,
        "percentOwnedRatio": 0.56,
        "position": "CB",
@@ -5124,91 +5127,36 @@
           "location": "San Francisco",
           "name": "49ers"
          },
+         "awayResult": "WIN",
+         "awayScore": 31,
          "home": {
           "abbreviation": "LAC",
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "homeResult": "LOSE",
+         "homeScore": 21,
          "id": 8064,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797556500000"
+         "startTimeEpochMilli": "1797556500000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "3.66",
-         "value": 3.66
+        "pointsActual": {
+         "formatted": "9.25",
+         "value": 9.25
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "isAddable": true,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "isAddable": true,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "0.9",
-             "value": 0.88461536
-            },
-            "rank": 26,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "isAddable": true,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "isRankTied": true,
-          "mean": {
-           "formatted": "1.6",
-           "value": 1.58
-          },
-          "rank": 16
-         },
-         "position": "IL"
+        "pointsProjected": {
+         "formatted": "3.63",
+         "value": 3.6299999
         },
         "stats": [
          {
@@ -5218,6 +5166,10 @@
            "isAddable": true,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -5227,6 +5179,10 @@
            "isAddable": true,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "1",
+           "value": 1.0
           }
          },
          {
@@ -5236,6 +5192,9 @@
            "isAddable": true,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -5245,6 +5204,10 @@
            "isAddable": true,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "1.5",
+           "value": 1.5
           }
          }
         ],
@@ -5259,7 +5222,7 @@
           },
           "value": {
            "formatted": "1.8",
-           "value": 1.8
+           "value": 1.79
           }
          },
          {
@@ -5297,7 +5260,7 @@
           },
           "value": {
            "formatted": "0.4",
-           "value": 0.39
+           "value": 0.38
           }
          }
         ]
@@ -5324,6 +5287,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "9.25",
+       "value": 9.25
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -5332,6 +5299,10 @@
          "isAddable": true,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -5341,6 +5312,10 @@
          "isAddable": true,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
@@ -5350,6 +5325,9 @@
          "isAddable": true,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -5359,13 +5337,17 @@
          "isAddable": true,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "1.5",
+         "value": 1.5
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "3.66",
-       "value": 3.66
+       "formatted": "3.63",
+       "value": 3.6299999
       },
       "viewingProjectedStats": [
        {
@@ -5378,7 +5360,7 @@
         },
         "value": {
          "formatted": "1.8",
-         "value": 1.8
+         "value": 1.79
         }
        },
        {
@@ -5416,7 +5398,7 @@
         },
         "value": {
          "formatted": "0.4",
-         "value": 0.39
+         "value": 0.38
         }
        }
       ],
@@ -5871,14 +5853,21 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/17741.png",
        "id": 17741,
+       "injury": {
+        "description": "Hand",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Henry",
        "nameFull": "Henry To'oTo'o",
        "nameLast": "To'oTo'o",
        "nameShort": "H. To'oTo'o",
        "nflByeWeek": 8,
-       "percentOwnedRatio": 0.33,
+       "percentOwnedRatio": 0.32,
        "position": "LB",
        "positionEligibility": [
         "LB",
@@ -5940,8 +5929,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "5.58",
-         "value": 5.58
+         "formatted": "5.57",
+         "value": 5.5699997
         },
         "ranks": {
          "categories": [
@@ -6057,7 +6046,7 @@
           },
           "value": {
            "formatted": "2.6",
-           "value": 2.59
+           "value": 2.58
           }
          },
          {
@@ -6164,8 +6153,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "5.58",
-       "value": 5.58
+       "formatted": "5.57",
+       "value": 5.5699997
       },
       "viewingProjectedStats": [
        {
@@ -6178,7 +6167,7 @@
         },
         "value": {
          "formatted": "2.6",
-         "value": 2.59
+         "value": 2.58
         }
        },
        {
@@ -6293,7 +6282,7 @@
         }
        ],
        "nflByeWeek": 5,
-       "percentOwnedRatio": 0.86,
+       "percentOwnedRatio": 0.87,
        "position": "QB",
        "positionEligibility": [
         "QB"
@@ -6353,8 +6342,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "18.91",
-         "value": 18.91
+         "formatted": "18.93",
+         "value": 18.93
         },
         "ranks": {
          "categories": [
@@ -6463,8 +6452,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "268.2",
-           "value": 268.17
+           "formatted": "267.8",
+           "value": 267.77
           }
          },
          {
@@ -6491,7 +6480,7 @@
           },
           "value": {
            "formatted": "0.7",
-           "value": 0.68
+           "value": 0.66
           }
          }
         ]
@@ -6560,8 +6549,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "18.91",
-       "value": 18.91
+       "formatted": "18.93",
+       "value": 18.93
       },
       "viewingProjectedStats": [
        {
@@ -6585,8 +6574,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "268.2",
-         "value": 268.17
+         "formatted": "267.8",
+         "value": 267.77
         }
        },
        {
@@ -6613,7 +6602,7 @@
         },
         "value": {
          "formatted": "0.7",
-         "value": 0.68
+         "value": 0.66
         }
        }
       ],
@@ -6675,16 +6664,16 @@
        "nameShort": "O. Gordon",
        "news": [
         {
-         "analysis": "Gordon missed this past Sunday's loss to the Bears due to an ankle injury. A missed practice to begin this week doesn't provide any encouragement for fantasy managers. Gordon will need to be monitored throughout the week. If he sits ogain in Week 15, Kaytron Allen and Jaylen Wright would continue to split up the carries out of the Dolphins' backfield.",
-         "contents": "Ollie Gordon II (ankle) does not practice on Wednesday.",
-         "timeEpochMilli": "1797438680000",
-         "title": "Ollie Gordon II (ankle) sitting out Wednesday's practice"
+         "analysis": "Gordon missed last week's game and Wednesday's practice with an ankle issue, but he was able to make his return to the practice field on Thursday. He only practiced in a limited capacity, however, meaning his availability for Week 15 is still uncertain at this point.",
+         "contents": "Ollie Gordon II (ankle) returned to practice as a limited participate at practice on Thursday.",
+         "timeEpochMilli": "1797553598000",
+         "title": "Ollie Gordon II (ankle) returns to practice Thursday"
         },
         {
-         "contents": "Miami Dolphins running back Ollie Gordon II (ankle) won't practice Wednesday, according to Alain Poupart of Sports Illustrated. Gordon injured his left ankle in Week 13 against the Denver Broncos. He returned to that game but missed all three practices last week and was inactive for Sunday's 29-23 loss to the Chicago Bears. In 12 games this season, Gordon has rushed for a team-high 705 yards and four touchdowns on 161 carries. Jaylen Wright started against Chicago and played 35 offensive snaps ...",
-         "timeEpochMilli": "1797439548000",
-         "title": "Ollie Gordon II Won't Practice Wednesday",
-         "url": "https://www.rotoballer.com/player-news/ollie-gordon-ankle-will-not-practice-wednesday/2022842"
+         "contents": "Miami Dolphins running back Ollie Gordon II (ankle) returned to practice on Thursday and said he plans to play on Sunday against the Green Bay Packers, according to Barry Jackson of The Miami Herald. Gordon said his ankle has improved after not playing in the Week 14 loss to the Chicago Bears. The 22-year-old injured his ankle in the Week 13 loss to the Denver Broncos, but he may end up only missing one game. In his absence last week in a near-upset win over the Bears, the Dolphins split the ...",
+         "timeEpochMilli": "1797539779000",
+         "title": "Ollie Gordon II Returns to Practice Thursday, Plans to Play on Sunday",
+         "url": "https://www.rotoballer.com/player-news/ollie-gordon-returned-to-practice-thursday-plans-to-play-sunday/2024118"
         }
        ],
        "nflByeWeek": 6,
@@ -6844,8 +6833,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "51.6",
-           "value": 51.62
+           "formatted": "52.9",
+           "value": 52.92
           }
          },
          {
@@ -6869,8 +6858,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "8.2",
-           "value": 8.2
+           "formatted": "8.7",
+           "value": 8.68
           }
          },
          {
@@ -6883,7 +6872,7 @@
           },
           "value": {
            "formatted": "0.3",
-           "value": 0.33
+           "value": 0.31
           }
          }
         ]
@@ -6962,8 +6951,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "51.6",
-         "value": 51.62
+         "formatted": "52.9",
+         "value": 52.92
         }
        },
        {
@@ -6987,8 +6976,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "8.2",
-         "value": 8.2
+         "formatted": "8.7",
+         "value": 8.68
         }
        },
        {
@@ -7001,7 +6990,7 @@
         },
         "value": {
          "formatted": "0.3",
-         "value": 0.33
+         "value": 0.31
         }
        }
       ],
@@ -7047,6 +7036,7 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/16236.png",
        "id": 16236,
        "nameFirst": "Jaylen",
@@ -7055,10 +7045,16 @@
        "nameShort": "J. Waddle",
        "news": [
         {
-         "analysis": "Waddle has caught nine passes on nine targets for 101 yards over his last two games. Meanwhile, Pat Bryant has accounted for 194 receiving yards and three touchdowns over that stretch. Waddle remains a flex option, but Bryant's emergence has limited the former's upside.",
-         "contents": "Jaylen Waddle caught all four of his targets for 57 yards in the Broncos' 24-22 win over the Jets in Week 14.",
-         "timeEpochMilli": "1797343844000",
-         "title": "Jaylen Waddle catches four passes in Week 14"
+         "analysis": "Waddle is on track to be a full-go for Sunday's game against the Raiders. He'll remain a low-end WR2 play for fantasy managers.",
+         "contents": "Jaylen Waddle was a full participant in practice on Thursday.",
+         "timeEpochMilli": "1797574959000",
+         "title": "Jaylen Waddle (ankle) practices fully Thursday"
+        },
+        {
+         "contents": "Denver Broncos wide receiver Jaylen Waddle has been more consistent in fantasy football lately, but he has also fallen behind teammate Pat Bryant in terms of overall volume. Waddle has played less than 70% of the offensive snaps since Week 2, while Bryant's usage soared to a 78% snap share last Sunday. Additionally, over the last five weeks, Waddle has 18 catches on 24 targets compared to Bryant's 23 catches on 30 targets. All in all, Waddle has maintained his appeal as a WR3/flex in fantasy ...",
+         "timeEpochMilli": "1797527356000",
+         "title": "Jaylen Waddle Falling Behind Teammate in Fantasy Football",
+         "url": "https://www.rotoballer.com/player-news/jaylen-waddle-falling-behind-teammate-in-fantasy-football/2023916"
         }
        ],
        "nflByeWeek": 10,
@@ -7122,8 +7118,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "7.48",
-         "value": 7.4799995
+         "formatted": "7.46",
+         "value": 7.46
         },
         "ranks": {
          "categories": [
@@ -7233,8 +7229,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "51.3",
-           "value": 51.34
+           "formatted": "51.5",
+           "value": 51.53
           }
          },
          {
@@ -7328,8 +7324,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.48",
-       "value": 7.4799995
+       "formatted": "7.46",
+       "value": 7.46
       },
       "viewingProjectedStats": [
        {
@@ -7353,8 +7349,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "51.3",
-         "value": 51.34
+         "formatted": "51.5",
+         "value": 51.53
         }
        },
        {
@@ -7432,9 +7428,9 @@
        "id": 19915,
        "injury": {
         "description": "Knee",
-        "severity": "QUESTIONABLE",
-        "typeAbbreviaition": "Q",
-        "typeFull": "Questionable"
+        "severity": "OUT",
+        "typeAbbreviaition": "OUT",
+        "typeFull": "Out"
        },
        "nameFirst": "Darius",
        "nameFull": "Darius Cooper",
@@ -7442,14 +7438,14 @@
        "nameShort": "D. Cooper",
        "news": [
         {
-         "analysis": "Cooper did not practice for the second straight day. His status will need to be monitored on Thursday.",
-         "contents": "Darius Cooper did not practice on Wednesday.",
-         "timeEpochMilli": "1797449656000",
-         "title": "Darius Cooper (knee) not practicing Wednesday"
+         "analysis": "Cooper wasn't able to practice this week and won't be available to play on Saturday as a result. Rookie Makai Lemon and Elijah Moore may see a bit more work as a result of his absence.",
+         "contents": "Darius Cooper (knee) is unavailable for Saturday's game against the Seattle Seahawks.",
+         "timeEpochMilli": "1797542529000",
+         "title": "Darius Cooper (knee) unavailable for Saturday"
         }
        ],
        "nflByeWeek": 10,
-       "percentOwnedRatio": 0.23,
+       "percentOwnedRatio": 0.22,
        "position": "WR",
        "positionEligibility": [
         "WR"
@@ -7510,8 +7506,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "3.91",
-         "value": 3.9099998
+         "formatted": "5.15",
+         "value": 5.15
         },
         "ranks": {
          "categories": [
@@ -7607,7 +7603,7 @@
            "nameSingular": "Target % Caught"
           },
           "value": {
-           "formatted": "1/1",
+           "formatted": "2/2",
            "value": 100.0
           }
          },
@@ -7620,8 +7616,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "26",
-           "value": 26.02
+           "formatted": "37.5",
+           "value": 37.53
           }
          },
          {
@@ -7635,7 +7631,7 @@
           },
           "value": {
            "formatted": "0",
-           "value": 0.01
+           "value": 0.02
           }
          },
          {
@@ -7648,7 +7644,7 @@
           },
           "value": {
            "formatted": "0.2",
-           "value": 0.19
+           "value": 0.2
           }
          }
         ]
@@ -7716,8 +7712,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "3.91",
-       "value": 3.9099998
+       "formatted": "5.15",
+       "value": 5.15
       },
       "viewingProjectedStats": [
        {
@@ -7728,7 +7724,7 @@
          "nameSingular": "Target % Caught"
         },
         "value": {
-         "formatted": "1/1",
+         "formatted": "2/2",
          "value": 100.0
         }
        },
@@ -7741,8 +7737,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "26",
-         "value": 26.02
+         "formatted": "37.5",
+         "value": 37.53
         }
        },
        {
@@ -7756,7 +7752,7 @@
         },
         "value": {
          "formatted": "0",
-         "value": 0.01
+         "value": 0.02
         }
        },
        {
@@ -7769,7 +7765,7 @@
         },
         "value": {
          "formatted": "0.2",
-         "value": 0.19
+         "value": 0.2
         }
        }
       ],
@@ -7824,20 +7820,14 @@
        "nameShort": "D. Schultz",
        "news": [
         {
-         "analysis": "Schultz wasn't able to put up a good stat line on Sunday, despite seeing seven targets over the course of the afternoon. He hasn't been good recently and shouldn't be started in most league formats for the foreseeable future.",
-         "contents": "Dalton Schultz caught 3-of-7 targets for 31 yards in Sunday's 22-19 overtime loss to the Washington Commanders.",
-         "timeEpochMilli": "1797254679000",
-         "title": "Dalton Schultz underwhelming in OT loss Sunday"
-        },
-        {
-         "contents": "The fantasy playoffs are here, and there is no time for second-guessing! We're looking for tight ends who can deliver when it matters most, and Isaiah Likely is riding a serious hot streak into a favorable matchup with Cleveland. Tyler Warren has the opportunity to bounce back, while Kyle Pitts Sr. is my YOLO start of the week. Sometimes you have to swing for the fences, right?On the flip side, Sam LaPorta's production is becoming tough to trust, Dalton Schultz faces one of the toughest matchups...",
-         "timeEpochMilli": "1797363021000",
-         "title": "Tight End (TE) Fantasy Football Start 'Em, Sit 'Em Picks for Week 15 (2026)",
-         "url": "https://www.rotoballer.com/tight-end-te-fantasy-football-start-em-sit-em-picks-for-week-15-2026/2021073"
+         "contents": "Who Should I Start? Who Should I Sit? Some of the most common Week 15 fantasy football lineup decisions involve players like Sam Roush, Trey McBride, Brenton Strange, Isaiah Likely, Darren Waller, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, and Harold Fannin Jr. However, don't worry; we are here to help you make these decisions and build winning lineups in Week 15. Set your optimal fantasy football lineups for Week 15 of the 2026 NFL season. Our free Who Should I Start? tool ...",
+         "timeEpochMilli": "1797525236000",
+         "title": "Who Should I Start for Week 15? Sam Roush, Trey McBride, Brenton Strange, Isaiah Likely, Darren Waller, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Harold Fannin Jr.",
+         "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-sam-roush-trey-mcbride-brenton-strange-isaiah-likely-darren-waller-greg-dulcich-kyle-pitts-sr-colby-parkinson-dalton-schultz-harold-f"
         }
        ],
        "nflByeWeek": 8,
-       "percentOwnedRatio": 0.54,
+       "percentOwnedRatio": 0.53,
        "position": "TE",
        "positionEligibility": [
         "TE"
@@ -7897,8 +7887,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "4.21",
-         "value": 4.2099996
+         "formatted": "4.16",
+         "value": 4.1599994
         },
         "ranks": {
          "categories": [
@@ -8007,8 +7997,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "29.6",
-           "value": 29.61
+           "formatted": "29.1",
+           "value": 29.11
           }
          },
          {
@@ -8103,8 +8093,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.21",
-       "value": 4.2099996
+       "formatted": "4.16",
+       "value": 4.1599994
       },
       "viewingProjectedStats": [
        {
@@ -8128,8 +8118,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "29.6",
-         "value": 29.61
+         "formatted": "29.1",
+         "value": 29.11
         }
        },
        {
@@ -8214,6 +8204,20 @@
        "nameFull": "Greg Dulcich",
        "nameLast": "Dulcich",
        "nameShort": "G. Dulcich",
+       "news": [
+        {
+         "analysis": "Dulcich was a limited participant at another practice on Thursday, as he's still recovering from a nagging ankle issue of some kind. Miami's offense will take a considerable hit if the veteran is limited or sidelined in Week 15 as a result of his injury.",
+         "contents": "Greg Dulcich (ankle) was listed as a limited participant at practice on Thursday.",
+         "timeEpochMilli": "1797553399000",
+         "title": "Greg Dulcich (ankle) listed as limited Thursday"
+        },
+        {
+         "contents": "Who Should I Start? Who Should I Sit? Some of the most common Week 15 fantasy football lineup decisions involve players like Sam Roush, Trey McBride, Brenton Strange, Isaiah Likely, Darren Waller, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, and Harold Fannin Jr. However, don't worry; we are here to help you make these decisions and build winning lineups in Week 15. Set your optimal fantasy football lineups for Week 15 of the 2026 NFL season. Our free Who Should I Start? tool ...",
+         "timeEpochMilli": "1797525236000",
+         "title": "Who Should I Start for Week 15? Sam Roush, Trey McBride, Brenton Strange, Isaiah Likely, Darren Waller, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Harold Fannin Jr.",
+         "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-sam-roush-trey-mcbride-brenton-strange-isaiah-likely-darren-waller-greg-dulcich-kyle-pitts-sr-colby-parkinson-dalton-schultz-harold-f"
+        }
+       ],
        "nflByeWeek": 6,
        "percentOwnedRatio": 0.26,
        "position": "TE",
@@ -8275,8 +8279,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "3.76",
-         "value": 3.76
+         "formatted": "3.79",
+         "value": 3.79
         },
         "ranks": {
          "categories": [
@@ -8385,8 +8389,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "27.7",
-           "value": 27.72
+           "formatted": "27.9",
+           "value": 27.88
           }
          },
          {
@@ -8481,8 +8485,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "3.76",
-       "value": 3.76
+       "formatted": "3.79",
+       "value": 3.79
       },
       "viewingProjectedStats": [
        {
@@ -8506,8 +8510,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "27.7",
-         "value": 27.72
+         "formatted": "27.9",
+         "value": 27.88
         }
        },
        {
@@ -8581,6 +8585,7 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/18436.png",
        "id": 18436,
        "nameFirst": "Kool-Aid",
@@ -9039,8 +9044,8 @@
          "startEpochMilli": "1797332400000"
         },
         "pointsProjected": {
-         "formatted": "4.37",
-         "value": 4.37
+         "formatted": "4.38",
+         "value": 4.3799996
         },
         "ranks": {
          "categories": [
@@ -9169,7 +9174,7 @@
           },
           "value": {
            "formatted": "2.3",
-           "value": 2.32
+           "value": 2.33
           }
          },
          {
@@ -9262,8 +9267,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.37",
-       "value": 4.37
+       "formatted": "4.38",
+       "value": 4.3799996
       },
       "viewingProjectedStats": [
        {
@@ -9289,7 +9294,7 @@
         },
         "value": {
          "formatted": "2.3",
-         "value": 2.32
+         "value": 2.33
         }
        },
        {
@@ -9767,7 +9772,7 @@
        "nameLast": "Redmond",
        "nameShort": "J. Redmond",
        "nflByeWeek": 6,
-       "percentOwnedRatio": 0.59,
+       "percentOwnedRatio": 0.6,
        "position": "IL",
        "positionEligibility": [
         "DE",
@@ -10540,6 +10545,7 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/15103.png",
        "id": 15103,
        "nameFirst": "Del'Shawn",
@@ -10589,18 +10595,23 @@
           "location": "San Francisco",
           "name": "49ers"
          },
+         "awayResult": "WIN",
+         "awayScore": 31,
          "home": {
           "abbreviation": "LAC",
           "location": "Los Angeles",
           "name": "Chargers"
          },
+         "homeResult": "LOSE",
+         "homeScore": 21,
          "id": 8064,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797556500000"
+         "startTimeEpochMilli": "1797556500000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -10608,74 +10619,13 @@
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "3.25",
-         "value": 3.25
+        "pointsActual": {
+         "formatted": "8.25",
+         "value": 8.25
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "INT",
-            "id": 84,
-            "isAddable": true,
-            "namePlural": "Interceptions",
-            "nameSingular": "Interception"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.1",
-             "value": 0.07692308
-            },
-            "rank": 6,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "Sack",
-            "id": 85,
-            "isAddable": true,
-            "namePlural": "Sacks",
-            "nameSingular": "Sack"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.2",
-             "value": 0.23076923
-            },
-            "rank": 7,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 89,
-            "isAddable": true,
-            "namePlural": "Defensive TDs",
-            "nameSingular": "Defensive TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0"
-            },
-            "rank": 1,
-            "rating": "RATING_VERY_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "3",
-           "value": 2.9574468
-          },
-          "rank": 16
-         },
-         "position": "LB"
+        "pointsProjected": {
+         "formatted": "4.36",
+         "value": 4.36
         },
         "stats": [
          {
@@ -10685,6 +10635,10 @@
            "isAddable": true,
            "namePlural": "Assisted Tackles",
            "nameSingular": "Assisted Tackle"
+          },
+          "value": {
+           "formatted": "5",
+           "value": 5.0
           }
          },
          {
@@ -10694,6 +10648,10 @@
            "isAddable": true,
            "namePlural": "Solo Tackles",
            "nameSingular": "Solo Tackle"
+          },
+          "value": {
+           "formatted": "3",
+           "value": 3.0
           }
          },
          {
@@ -10703,6 +10661,9 @@
            "isAddable": true,
            "namePlural": "Interceptions",
            "nameSingular": "Interception"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -10712,6 +10673,9 @@
            "isAddable": true,
            "namePlural": "Sacks",
            "nameSingular": "Sack"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -10725,8 +10689,8 @@
            "nameSingular": "Assisted Tackle"
           },
           "value": {
-           "formatted": "2.1",
-           "value": 2.15
+           "formatted": "2.5",
+           "value": 2.54
           }
          },
          {
@@ -10738,8 +10702,8 @@
            "nameSingular": "Solo Tackle"
           },
           "value": {
-           "formatted": "0.9",
-           "value": 0.89
+           "formatted": "1.4",
+           "value": 1.36
           }
          },
          {
@@ -10751,8 +10715,8 @@
            "nameSingular": "Interception"
           },
           "value": {
-           "formatted": "0",
-           "value": 0.04
+           "formatted": "0.1",
+           "value": 0.05
           }
          },
          {
@@ -10765,7 +10729,7 @@
           },
           "value": {
            "formatted": "0.1",
-           "value": 0.05
+           "value": 0.06
           }
          }
         ]
@@ -10792,6 +10756,10 @@
        "isLineupStatusLocked": true,
        "locked": {}
       },
+      "viewingActualPoints": {
+       "formatted": "8.25",
+       "value": 8.25
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -10800,6 +10768,10 @@
          "isAddable": true,
          "namePlural": "Assisted Tackles",
          "nameSingular": "Assisted Tackle"
+        },
+        "value": {
+         "formatted": "5",
+         "value": 5.0
         }
        },
        {
@@ -10809,6 +10781,10 @@
          "isAddable": true,
          "namePlural": "Solo Tackles",
          "nameSingular": "Solo Tackle"
+        },
+        "value": {
+         "formatted": "3",
+         "value": 3.0
         }
        },
        {
@@ -10818,6 +10794,9 @@
          "isAddable": true,
          "namePlural": "Interceptions",
          "nameSingular": "Interception"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -10827,13 +10806,16 @@
          "isAddable": true,
          "namePlural": "Sacks",
          "nameSingular": "Sack"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "3.25",
-       "value": 3.25
+       "formatted": "4.36",
+       "value": 4.36
       },
       "viewingProjectedStats": [
        {
@@ -10845,8 +10827,8 @@
          "nameSingular": "Assisted Tackle"
         },
         "value": {
-         "formatted": "2.1",
-         "value": 2.15
+         "formatted": "2.5",
+         "value": 2.54
         }
        },
        {
@@ -10858,8 +10840,8 @@
          "nameSingular": "Solo Tackle"
         },
         "value": {
-         "formatted": "0.9",
-         "value": 0.89
+         "formatted": "1.4",
+         "value": 1.36
         }
        },
        {
@@ -10871,8 +10853,8 @@
          "nameSingular": "Interception"
         },
         "value": {
-         "formatted": "0",
-         "value": 0.04
+         "formatted": "0.1",
+         "value": 0.05
         }
        },
        {
@@ -10885,7 +10867,7 @@
         },
         "value": {
          "formatted": "0.1",
-         "value": 0.05
+         "value": 0.06
         }
        }
       ],
@@ -10933,6 +10915,7 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/16372.png",
        "id": 16372,
        "nameFirst": "Derrick",
@@ -10940,7 +10923,7 @@
        "nameLast": "Barnes",
        "nameShort": "D. Barnes",
        "nflByeWeek": 6,
-       "percentOwnedRatio": 0.38,
+       "percentOwnedRatio": 0.37,
        "position": "LB",
        "positionEligibility": [
         "LB",
@@ -11339,14 +11322,6 @@
        "nameFull": "Lamar Jackson",
        "nameLast": "Jackson",
        "nameShort": "L. Jackson",
-       "news": [
-        {
-         "contents": "Baltimore Ravens head coach Jesse Minter is not ruling out quarterback Lamar Jackson (thumb) returning again this season, according to Jamison Hensley of ESPN.com. \"I wouldn't say anything's ruled out, but he's just doing a good job right now attacking what he's able to do rehab-wise,\" Minter said. \"He brings a great presence anytime he's in the building right now, and there's just such a positive vibe when Lamar's around. And I love the spirit that he brings to the sideline. I know it ...",
-         "timeEpochMilli": "1797288015000",
-         "title": "Lamar Jackson's Return This Season Not Ruled Out",
-         "url": "https://www.rotoballer.com/player-news/lamar-jacksons-return-not-ruled-out-per-hc-minter/2021443"
-        }
-       ],
        "nflByeWeek": 13,
        "percentOwnedRatio": 0.83,
        "position": "QB",
@@ -12670,14 +12645,6 @@
        "nameFull": "Chris Johnson",
        "nameLast": "Johnson",
        "nameShort": "C. Johnson",
-       "news": [
-        {
-         "analysis": "Johnson suffered a season-ending shoulder injury.",
-         "contents": "Chris Johnson underwent surgery on his shoulder.",
-         "timeEpochMilli": "1797314846000",
-         "title": "Chris Johnson (shoulder) undergoes surgery"
-        }
-       ],
        "nflByeWeek": 6,
        "percentOwnedRatio": 0.41,
        "position": "CB",
@@ -13085,6 +13052,7 @@
        "name": "Gries Goats"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/20100.png",
        "id": 20100,
        "isRookie": true,
