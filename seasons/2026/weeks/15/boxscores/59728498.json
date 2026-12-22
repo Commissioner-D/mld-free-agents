@@ -55,9 +55,10 @@
    }
   },
   "awayScore": {
-   "alreadyPlayed": 14,
+   "alreadyPlayed": 15,
    "alreadyPlayedPositions": [
     "QB",
+    "RB",
     "RB",
     "FLEX",
     "WR",
@@ -74,18 +75,14 @@
    ],
    "isWinProbabilitySet": true,
    "projected": {
-    "formatted": "91.91",
-    "value": 91.91
+    "formatted": "91.95",
+    "value": 91.95
    },
    "score": {
-    "formatted": "110.54",
-    "value": 110.54
+    "formatted": "113.74",
+    "value": 113.74
    },
-   "winProbability": 0.07128885,
-   "yetToPlay": 1,
-   "yetToPlayPositions": [
-    "RB"
-   ]
+   "winProbability": 1.0
   },
   "home": {
    "id": 1526019,
@@ -140,11 +137,12 @@
    }
   },
   "homeScore": {
-   "alreadyPlayed": 14,
+   "alreadyPlayed": 15,
    "alreadyPlayedPositions": [
     "QB",
     "RB",
     "RB",
+    "WR",
     "WR",
     "FLEX",
     "TE",
@@ -159,18 +157,13 @@
    ],
    "isWinProbabilitySet": true,
    "projected": {
-    "formatted": "97.1",
-    "value": 97.09999
+    "formatted": "97.01",
+    "value": 97.009995
    },
    "score": {
-    "formatted": "109.86",
-    "value": 109.86
-   },
-   "winProbability": 0.9287112,
-   "yetToPlay": 1,
-   "yetToPlayPositions": [
-    "WR"
-   ]
+    "formatted": "110.92",
+    "value": 110.920006
+   }
   },
   "id": "59728498",
   "isConsolation": true,
@@ -222,7 +215,7 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 122,
+       "ordinal": 132,
        "positions": [
         {
          "formatted": "QB21",
@@ -474,11 +467,11 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankDraft": {
-       "ordinal": 115,
+       "ordinal": 114,
        "positions": [
         {
-         "formatted": "QB19",
-         "ordinal": 19,
+         "formatted": "QB17",
+         "ordinal": 17,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -592,8 +585,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "230.8",
-           "value": 230.77
+           "formatted": "231",
+           "value": 230.97
           }
          },
          {
@@ -664,8 +657,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "230.8",
-         "value": 230.77
+         "formatted": "231",
+         "value": 230.97
         }
        },
        {
@@ -744,11 +737,11 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankDraft": {
-       "ordinal": 266,
+       "ordinal": 260,
        "positions": [
         {
-         "formatted": "RB77",
-         "ordinal": 77,
+         "formatted": "RB71",
+         "ordinal": 71,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -1087,11 +1080,11 @@
        "proTeamAbbreviation": "LAC"
       },
       "rankDraft": {
-       "ordinal": 243,
+       "ordinal": 262,
        "positions": [
         {
-         "formatted": "RB73",
-         "ordinal": 73,
+         "formatted": "RB72",
+         "ordinal": 72,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -1108,7 +1101,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 394,
+       "ordinal": 396,
        "positions": [
         {
          "formatted": "67",
@@ -1256,7 +1249,7 @@
           },
           "value": {
            "formatted": "7.6",
-           "value": 7.64
+           "value": 7.62
           }
          },
          {
@@ -1377,7 +1370,7 @@
         },
         "value": {
          "formatted": "7.6",
-         "value": 7.64
+         "value": 7.62
         }
        },
        {
@@ -1456,11 +1449,11 @@
        "proTeamAbbreviation": "NE"
       },
       "rankDraft": {
-       "ordinal": 221,
+       "ordinal": 278,
        "positions": [
         {
-         "formatted": "RB63",
-         "ordinal": 63,
+         "formatted": "RB74",
+         "ordinal": 74,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -1477,11 +1470,11 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 362,
+       "ordinal": 340,
        "positions": [
         {
-         "formatted": "63",
-         "ordinal": 63,
+         "formatted": "62",
+         "ordinal": 62,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -1505,74 +1498,36 @@
           "location": "New England",
           "name": "Patriots"
          },
+         "awayResult": "WIN",
+         "awayScore": 23,
          "home": {
           "abbreviation": "KC",
           "location": "Kansas City",
           "name": "Chiefs"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8079,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797902100000"
+         "startTimeEpochMilli": "1797902100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "2.58",
-         "value": 2.5800002
+        "pointsActual": {
+         "formatted": "3.2",
+         "value": 3.2
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "isAddable": true,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "112.6",
-             "value": 112.61539
-            },
-            "rank": 7,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "isAddable": true,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.6",
-             "value": 0.61538464
-            },
-            "rank": 6,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "12.8",
-           "value": 12.823077
-          },
-          "rank": 14
-         },
-         "position": "RB"
+        "pointsProjected": {
+         "formatted": "2.65",
+         "value": 2.65
         },
         "stats": [
          {
@@ -1582,47 +1537,10 @@
            "isAddable": true,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Rec",
-           "id": 175,
-           "namePlural": "Target % Caught",
-           "nameSingular": "Target % Caught"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 42,
-           "isAddable": true,
-           "namePlural": "Receiving Yards",
-           "nameSingular": "Receiving Yard"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "TD",
-           "id": 29,
-           "isAddable": true,
-           "namePlural": "Offensive + Special Teams TDs",
-           "nameSingular": "Offensive + Special Teams TD"
-          }
-         }
-        ],
-        "statsProjected": [
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 22,
-           "isAddable": true,
-           "namePlural": "Rushing Yards",
-           "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "20",
-           "value": 20.0
+           "formatted": "22",
+           "value": 22.0
           }
          },
          {
@@ -1645,8 +1563,58 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "1.4",
-           "value": 1.37
+           "formatted": "0"
+          }
+         },
+         {
+          "category": {
+           "abbreviation": "TD",
+           "id": 29,
+           "isAddable": true,
+           "namePlural": "Offensive + Special Teams TDs",
+           "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
+          }
+         }
+        ],
+        "statsProjected": [
+         {
+          "category": {
+           "abbreviation": "Yd",
+           "id": 22,
+           "isAddable": true,
+           "namePlural": "Rushing Yards",
+           "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "20.8",
+           "value": 20.82
+          }
+         },
+         {
+          "category": {
+           "abbreviation": "Rec",
+           "id": 175,
+           "namePlural": "Target % Caught",
+           "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "0/0"
+          }
+         },
+         {
+          "category": {
+           "abbreviation": "Yd",
+           "id": 42,
+           "isAddable": true,
+           "namePlural": "Receiving Yards",
+           "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "1.3",
+           "value": 1.34
           }
          },
          {
@@ -1670,49 +1638,11 @@
        "ordinal": 15,
        "startEpochMilli": "1797332400000"
       },
-      "viewingActualStats": [
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 22,
-         "isAddable": true,
-         "namePlural": "Rushing Yards",
-         "nameSingular": "Rushing Yard"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Rec",
-         "id": 175,
-         "namePlural": "Target % Caught",
-         "nameSingular": "Target % Caught"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 42,
-         "isAddable": true,
-         "namePlural": "Receiving Yards",
-         "nameSingular": "Receiving Yard"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "TD",
-         "id": 29,
-         "isAddable": true,
-         "namePlural": "Offensive + Special Teams TDs",
-         "nameSingular": "Offensive + Special Teams TD"
-        }
-       }
-      ],
-      "viewingFormat": "TOTAL",
-      "viewingProjectedPoints": {
-       "formatted": "2.58",
-       "value": 2.5800002
+      "viewingActualPoints": {
+       "formatted": "3.2",
+       "value": 3.2
       },
-      "viewingProjectedStats": [
+      "viewingActualStats": [
        {
         "category": {
          "abbreviation": "Yd",
@@ -1722,8 +1652,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "20",
-         "value": 20.0
+         "formatted": "22",
+         "value": 22.0
         }
        },
        {
@@ -1746,8 +1676,63 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "1.4",
-         "value": 1.37
+         "formatted": "0"
+        }
+       },
+       {
+        "category": {
+         "abbreviation": "TD",
+         "id": 29,
+         "isAddable": true,
+         "namePlural": "Offensive + Special Teams TDs",
+         "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
+        }
+       }
+      ],
+      "viewingFormat": "TOTAL",
+      "viewingProjectedPoints": {
+       "formatted": "2.65",
+       "value": 2.65
+      },
+      "viewingProjectedStats": [
+       {
+        "category": {
+         "abbreviation": "Yd",
+         "id": 22,
+         "isAddable": true,
+         "namePlural": "Rushing Yards",
+         "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "20.8",
+         "value": 20.82
+        }
+       },
+       {
+        "category": {
+         "abbreviation": "Rec",
+         "id": 175,
+         "namePlural": "Target % Caught",
+         "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "0/0"
+        }
+       },
+       {
+        "category": {
+         "abbreviation": "Yd",
+         "id": 42,
+         "isAddable": true,
+         "namePlural": "Receiving Yards",
+         "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "1.3",
+         "value": 1.34
         }
        },
        {
@@ -2156,11 +2141,11 @@
        "proTeamAbbreviation": "CLE"
       },
       "rankDraft": {
-       "ordinal": 205,
+       "ordinal": 148,
        "positions": [
         {
-         "formatted": "RB58",
-         "ordinal": 58,
+         "formatted": "RB49",
+         "ordinal": 49,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -2508,11 +2493,11 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankDraft": {
-       "ordinal": 75,
+       "ordinal": 58,
        "positions": [
         {
-         "formatted": "WR35",
-         "ordinal": 35,
+         "formatted": "WR27",
+         "ordinal": 27,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -2522,8 +2507,7 @@
           ],
           "group": "START",
           "label": "WR"
-         },
-         "rating": "RATING_BAD"
+         }
         }
        ],
        "season": 2026
@@ -2585,8 +2569,8 @@
          "value": 15.1
         },
         "pointsProjected": {
-         "formatted": "7.75",
-         "value": 7.7499995
+         "formatted": "7.74",
+         "value": 7.74
         },
         "stats": [
          {
@@ -2675,8 +2659,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "48.9",
-           "value": 48.86
+           "formatted": "48.8",
+           "value": 48.78
           }
          },
          {
@@ -2758,8 +2742,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.75",
-       "value": 7.7499995
+       "formatted": "7.74",
+       "value": 7.74
       },
       "viewingProjectedStats": [
        {
@@ -2796,8 +2780,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "48.9",
-         "value": 48.86
+         "formatted": "48.8",
+         "value": 48.78
         }
        },
        {
@@ -2881,11 +2865,11 @@
        "proTeamAbbreviation": "BAL"
       },
       "rankDraft": {
-       "ordinal": 186,
+       "ordinal": 212,
        "positions": [
         {
-         "formatted": "WR75",
-         "ordinal": 75,
+         "formatted": "WR84",
+         "ordinal": 84,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -2902,11 +2886,11 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 249,
+       "ordinal": 252,
        "positions": [
         {
-         "formatted": "69",
-         "ordinal": 69,
+         "formatted": "70",
+         "ordinal": 70,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -2957,8 +2941,8 @@
          "formatted": "0"
         },
         "pointsProjected": {
-         "formatted": "4.27",
-         "value": 4.2699995
+         "formatted": "4.26",
+         "value": 4.2599993
         },
         "stats": [
          {
@@ -3044,8 +3028,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "31.1",
-           "value": 31.07
+           "formatted": "31",
+           "value": 31.03
           }
          },
          {
@@ -3123,8 +3107,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.27",
-       "value": 4.2699995
+       "formatted": "4.26",
+       "value": 4.2599993
       },
       "viewingProjectedStats": [
        {
@@ -3161,8 +3145,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "31.1",
-         "value": 31.07
+         "formatted": "31",
+         "value": 31.03
         }
        },
        {
@@ -3223,11 +3207,11 @@
        "proTeamAbbreviation": "KC"
       },
       "rankDraft": {
-       "ordinal": 69,
+       "ordinal": 59,
        "positions": [
         {
-         "formatted": "WR30",
-         "ordinal": 30,
+         "formatted": "WR28",
+         "ordinal": 28,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -3237,8 +3221,7 @@
           ],
           "group": "START",
           "label": "WR"
-         },
-         "rating": "RATING_BAD"
+         }
         }
        ],
        "season": 2026
@@ -3272,18 +3255,23 @@
           "location": "New England",
           "name": "Patriots"
          },
+         "awayResult": "WIN",
+         "awayScore": 23,
          "home": {
           "abbreviation": "KC",
           "location": "Kansas City",
           "name": "Chiefs"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8079,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797902100000"
+         "startTimeEpochMilli": "1797902100000",
+         "status": "FINAL_SCORE"
         },
         "participant": "HOME",
         "period": {
@@ -3291,57 +3279,13 @@
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "6.52",
-         "value": 6.5199995
+        "pointsActual": {
+         "formatted": "1.06",
+         "value": 1.06
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 42,
-            "isAddable": true,
-            "namePlural": "Receiving Yards",
-            "nameSingular": "Receiving Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "166.4",
-             "value": 166.38461
-            },
-            "rank": 26,
-            "rating": "RATING_VERY_GOOD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "isAddable": true,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "1.2",
-             "value": 1.2307693
-            },
-            "rank": 27,
-            "rating": "RATING_VERY_GOOD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "10.8",
-           "value": 10.75
-          },
-          "rank": 28,
-          "rating": "RATING_VERY_GOOD"
-         },
-         "position": "WR"
+        "pointsProjected": {
+         "formatted": "6.43",
+         "value": 6.4299994
         },
         "stats": [
          {
@@ -3351,6 +3295,9 @@
            "isAddable": true,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "0"
           }
          },
          {
@@ -3359,6 +3306,10 @@
            "id": 175,
            "namePlural": "Target % Caught",
            "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "1/2",
+           "value": 50.0
           }
          },
          {
@@ -3368,6 +3319,10 @@
            "isAddable": true,
            "namePlural": "Receiving Yards",
            "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "6",
+           "value": 6.0
           }
          },
          {
@@ -3377,6 +3332,9 @@
            "isAddable": true,
            "namePlural": "Offensive + Special Teams TDs",
            "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
           }
          }
         ],
@@ -3415,8 +3373,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "45.4",
-           "value": 45.36
+           "formatted": "44.6",
+           "value": 44.63
           }
          },
          {
@@ -3440,6 +3398,10 @@
        "ordinal": 15,
        "startEpochMilli": "1797332400000"
       },
+      "viewingActualPoints": {
+       "formatted": "1.06",
+       "value": 1.06
+      },
       "viewingActualStats": [
        {
         "category": {
@@ -3448,6 +3410,9 @@
          "isAddable": true,
          "namePlural": "Rushing Yards",
          "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "0"
         }
        },
        {
@@ -3456,6 +3421,10 @@
          "id": 175,
          "namePlural": "Target % Caught",
          "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "1/2",
+         "value": 50.0
         }
        },
        {
@@ -3465,6 +3434,10 @@
          "isAddable": true,
          "namePlural": "Receiving Yards",
          "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "6",
+         "value": 6.0
         }
        },
        {
@@ -3474,13 +3447,16 @@
          "isAddable": true,
          "namePlural": "Offensive + Special Teams TDs",
          "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
         }
        }
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.52",
-       "value": 6.5199995
+       "formatted": "6.43",
+       "value": 6.4299994
       },
       "viewingProjectedStats": [
        {
@@ -3517,8 +3493,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "45.4",
-         "value": 45.36
+         "formatted": "44.6",
+         "value": 44.63
         }
        },
        {
@@ -3598,11 +3574,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 147,
+       "ordinal": 75,
        "positions": [
         {
-         "formatted": "WR60",
-         "ordinal": 60,
+         "formatted": "WR34",
+         "ordinal": 34,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -3613,13 +3589,13 @@
           "group": "START",
           "label": "WR"
          },
-         "rating": "RATING_VERY_BAD"
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 344,
+       "ordinal": 346,
        "positions": [
         {
          "formatted": "86",
@@ -3676,8 +3652,8 @@
          "value": 14.9
         },
         "pointsProjected": {
-         "formatted": "6.4",
-         "value": 6.4
+         "formatted": "6.39",
+         "value": 6.3900003
         },
         "stats": [
          {
@@ -3766,8 +3742,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "47.4",
-           "value": 47.36
+           "formatted": "47.3",
+           "value": 47.34
           }
          },
          {
@@ -3849,8 +3825,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.4",
-       "value": 6.4
+       "formatted": "6.39",
+       "value": 6.3900003
       },
       "viewingProjectedStats": [
        {
@@ -3887,8 +3863,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "47.4",
-         "value": 47.36
+         "formatted": "47.3",
+         "value": 47.34
         }
        },
        {
@@ -3949,11 +3925,11 @@
        "proTeamAbbreviation": "NO"
       },
       "rankDraft": {
-       "ordinal": 148,
+       "ordinal": 163,
        "positions": [
         {
-         "formatted": "WR61",
-         "ordinal": 61,
+         "formatted": "WR65",
+         "ordinal": 65,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -3970,11 +3946,11 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 139,
+       "ordinal": 140,
        "positions": [
         {
-         "formatted": "35",
-         "ordinal": 35,
+         "formatted": "36",
+         "ordinal": 36,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -3985,7 +3961,7 @@
           "group": "START",
           "label": "WR"
          },
-         "rating": "RATING_BAD"
+         "rating": "RATING_VERY_BAD"
         }
        ],
        "season": 2026
@@ -4026,8 +4002,8 @@
          "value": 1.5
         },
         "pointsProjected": {
-         "formatted": "5.58",
-         "value": 5.5799994
+         "formatted": "5.59",
+         "value": 5.5899997
         },
         "stats": [
          {
@@ -4114,7 +4090,7 @@
           },
           "value": {
            "formatted": "36.4",
-           "value": 36.38
+           "value": 36.44
           }
          },
          {
@@ -4193,8 +4169,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "5.58",
-       "value": 5.5799994
+       "formatted": "5.59",
+       "value": 5.5899997
       },
       "viewingProjectedStats": [
        {
@@ -4232,7 +4208,7 @@
         },
         "value": {
          "formatted": "36.4",
-         "value": 36.38
+         "value": 36.44
         }
        },
        {
@@ -4312,11 +4288,11 @@
        "proTeamAbbreviation": "WAS"
       },
       "rankDraft": {
-       "ordinal": 126,
+       "ordinal": 146,
        "positions": [
         {
-         "formatted": "TE12",
-         "ordinal": 12,
+         "formatted": "TE14",
+         "ordinal": 14,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -4332,7 +4308,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 368,
+       "ordinal": 369,
        "positions": [
         {
          "formatted": "38",
@@ -4389,8 +4365,8 @@
          "value": 1.0
         },
         "pointsProjected": {
-         "formatted": "5.72",
-         "value": 5.7200003
+         "formatted": "5.71",
+         "value": 5.71
         },
         "stats": [
          {
@@ -4477,8 +4453,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "39.1",
-           "value": 39.08
+           "formatted": "39",
+           "value": 39.04
           }
          },
          {
@@ -4559,8 +4535,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "5.72",
-       "value": 5.7200003
+       "formatted": "5.71",
+       "value": 5.71
       },
       "viewingProjectedStats": [
        {
@@ -4596,8 +4572,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "39.1",
-         "value": 39.08
+         "formatted": "39",
+         "value": 39.04
         }
        },
        {
@@ -4658,11 +4634,11 @@
        "proTeamAbbreviation": "IND"
       },
       "rankDraft": {
-       "ordinal": 102,
+       "ordinal": 117,
        "positions": [
         {
-         "formatted": "TE8",
-         "ordinal": 8,
+         "formatted": "TE10",
+         "ordinal": 10,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -4672,18 +4648,17 @@
           ],
           "group": "START",
           "label": "TE"
-         },
-         "rating": "RATING_GOOD"
+         }
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 195,
+       "ordinal": 198,
        "positions": [
         {
-         "formatted": "17",
-         "ordinal": 17,
+         "formatted": "18",
+         "ordinal": 18,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -5021,7 +4996,7 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankDraft": {
-       "ordinal": 192,
+       "ordinal": 201,
        "positions": [
         {
          "formatted": "K5",
@@ -5041,7 +5016,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 60,
+       "ordinal": 61,
        "positions": [
         {
          "formatted": "8",
@@ -5271,27 +5246,6 @@
        },
        "proTeamAbbreviation": "NYG"
       },
-      "rankDraft": {
-       "ordinal": 297,
-       "positions": [
-        {
-         "formatted": "K23",
-         "ordinal": 23,
-         "position": {
-          "colors": [
-           "DRAFT_BOARD_GRAY"
-          ],
-          "eligibility": [
-           "K"
-          ],
-          "group": "START",
-          "label": "K"
-         },
-         "rating": "RATING_VERY_BAD"
-        }
-       ],
-       "season": 2026
-      },
       "rankFantasy": {
        "ordinal": 84,
        "positions": [
@@ -5443,6 +5397,12 @@
       "proPlayer": {
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/17299.png",
        "id": 17299,
+       "injury": {
+        "description": "Elbow",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Reed",
        "nameFull": "Reed Blankenship",
        "nameLast": "Blankenship",
@@ -5776,7 +5736,7 @@
        "nameLast": "Hickman",
        "nameShort": "R. Hickman",
        "nflByeWeek": 11,
-       "percentOwnedRatio": 0.25,
+       "percentOwnedRatio": 0.24,
        "position": "S",
        "positionEligibility": [
         "S"
@@ -5789,11 +5749,11 @@
        "proTeamAbbreviation": "CLE"
       },
       "rankFantasy": {
-       "ordinal": 323,
+       "ordinal": 327,
        "positions": [
         {
-         "formatted": "42",
-         "ordinal": 42,
+         "formatted": "44",
+         "ordinal": 44,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -6133,7 +6093,7 @@
        "proTeamAbbreviation": "SF"
       },
       "rankFantasy": {
-       "ordinal": 198,
+       "ordinal": 200,
        "positions": [
         {
          "formatted": "9",
@@ -6461,7 +6421,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 269,
+       "ordinal": 270,
        "positions": [
         {
          "formatted": "17",
@@ -6819,11 +6779,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 318,
+       "ordinal": 320,
        "positions": [
         {
-         "formatted": "40",
-         "ordinal": 40,
+         "formatted": "41",
+         "ordinal": 41,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -7130,6 +7090,12 @@
       "proPlayer": {
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/19256.png",
        "id": 19256,
+       "injury": {
+        "description": "Hip",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Jihaad",
        "nameFull": "Jihaad Campbell",
        "nameLast": "Campbell",
@@ -7149,7 +7115,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 244,
+       "ordinal": 247,
        "positions": [
         {
          "formatted": "27",
@@ -7498,11 +7464,11 @@
        "proTeamAbbreviation": "DET"
       },
       "rankFantasy": {
-       "ordinal": 416,
+       "ordinal": 417,
        "positions": [
         {
-         "formatted": "36",
-         "ordinal": 36,
+         "formatted": "37",
+         "ordinal": 37,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -7826,7 +7792,7 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankFantasy": {
-       "ordinal": 329,
+       "ordinal": 331,
        "positions": [
         {
          "formatted": "18",
@@ -8171,7 +8137,7 @@
        "proTeamAbbreviation": "LAR"
       },
       "rankFantasy": {
-       "ordinal": 338,
+       "ordinal": 341,
        "positions": [
         {
          "formatted": "19",
@@ -8495,7 +8461,7 @@
        "proTeamAbbreviation": "BAL"
       },
       "rankFantasy": {
-       "ordinal": 256,
+       "ordinal": 257,
        "positions": [
         {
          "formatted": "5",
@@ -8841,7 +8807,7 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 350,
+       "ordinal": 352,
        "positions": [
         {
          "formatted": "57",
@@ -9169,7 +9135,7 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankFantasy": {
-       "ordinal": 244,
+       "ordinal": 247,
        "positions": [
         {
          "formatted": "27",
@@ -10196,11 +10162,11 @@
        "proTeamAbbreviation": "WAS"
       },
       "rankDraft": {
-       "ordinal": 93,
+       "ordinal": 123,
        "positions": [
         {
-         "formatted": "QB13",
-         "ordinal": 13,
+         "formatted": "QB20",
+         "ordinal": 20,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -10217,7 +10183,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 26,
+       "ordinal": 27,
        "positions": [
         {
          "formatted": "20",
@@ -10315,8 +10281,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "206.3",
-           "value": 206.33
+           "formatted": "206.1",
+           "value": 206.13
           }
          },
          {
@@ -10387,8 +10353,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "206.3",
-         "value": 206.33
+         "formatted": "206.1",
+         "value": 206.13
         }
        },
        {
@@ -10449,11 +10415,11 @@
        "proTeamAbbreviation": "TEN"
       },
       "rankDraft": {
-       "ordinal": 82,
+       "ordinal": 72,
        "positions": [
         {
-         "formatted": "QB11",
-         "ordinal": 11,
+         "formatted": "QB9",
+         "ordinal": 9,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -10463,8 +10429,7 @@
           ],
           "group": "START",
           "label": "QB"
-         },
-         "rating": "RATING_BAD"
+         }
         }
        ],
        "season": 2026
@@ -10568,8 +10533,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "232.1",
-           "value": 232.14
+           "formatted": "232.3",
+           "value": 232.34
           }
          },
          {
@@ -10640,8 +10605,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "232.1",
-         "value": 232.14
+         "formatted": "232.3",
+         "value": 232.34
         }
        },
        {
@@ -10708,11 +10673,11 @@
        "proTeamAbbreviation": "NYG"
       },
       "rankDraft": {
-       "ordinal": 130,
+       "ordinal": 118,
        "positions": [
         {
-         "formatted": "QB22",
-         "ordinal": 22,
+         "formatted": "QB18",
+         "ordinal": 18,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -10961,11 +10926,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankDraft": {
-       "ordinal": 272,
+       "ordinal": 210,
        "positions": [
         {
-         "formatted": "WR108",
-         "ordinal": 108,
+         "formatted": "WR83",
+         "ordinal": 83,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -10982,7 +10947,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 185,
+       "ordinal": 188,
        "positions": [
         {
          "formatted": "53",
@@ -11129,7 +11094,7 @@
           },
           "value": {
            "formatted": "34.1",
-           "value": 34.1
+           "value": 34.06
           }
          },
          {
@@ -11250,7 +11215,7 @@
         },
         "value": {
          "formatted": "34.1",
-         "value": 34.1
+         "value": 34.06
         }
        },
        {
@@ -11323,11 +11288,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 298,
+       "ordinal": 280,
        "positions": [
         {
-         "formatted": "QB35",
-         "ordinal": 35,
+         "formatted": "QB36",
+         "ordinal": 36,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -11344,7 +11309,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 328,
+       "ordinal": 330,
        "positions": [
         {
          "formatted": "46",
@@ -11574,11 +11539,11 @@
        "proTeamAbbreviation": "JAC"
       },
       "rankDraft": {
-       "ordinal": 217,
+       "ordinal": 247,
        "positions": [
         {
-         "formatted": "WR86",
-         "ordinal": 86,
+         "formatted": "WR97",
+         "ordinal": 97,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -11595,11 +11560,11 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 380,
+       "ordinal": 382,
        "positions": [
         {
-         "formatted": "93",
-         "ordinal": 93,
+         "formatted": "94",
+         "ordinal": 94,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -11738,7 +11703,7 @@
           },
           "value": {
            "formatted": "15.8",
-           "value": 15.79
+           "value": 15.82
           }
          },
          {
@@ -11855,7 +11820,7 @@
         },
         "value": {
          "formatted": "15.8",
-         "value": 15.79
+         "value": 15.82
         }
        },
        {
@@ -11928,11 +11893,11 @@
        "proTeamAbbreviation": "LAC"
       },
       "rankDraft": {
-       "ordinal": 241,
+       "ordinal": 294,
        "positions": [
         {
-         "formatted": "RB72",
-         "ordinal": 72,
+         "formatted": "RB78",
+         "ordinal": 78,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -12133,11 +12098,11 @@
        "proTeamAbbreviation": "NYJ"
       },
       "rankDraft": {
-       "ordinal": 113,
+       "ordinal": 125,
        "positions": [
         {
-         "formatted": "WR47",
-         "ordinal": 47,
+         "formatted": "WR53",
+         "ordinal": 53,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -12154,7 +12119,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 190,
+       "ordinal": 192,
        "positions": [
         {
          "formatted": "55",
@@ -12494,11 +12459,11 @@
        "proTeamAbbreviation": "HOU"
       },
       "rankDraft": {
-       "ordinal": 210,
+       "ordinal": 217,
        "positions": [
         {
-         "formatted": "WR83",
-         "ordinal": 83,
+         "formatted": "WR86",
+         "ordinal": 86,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -12515,11 +12480,11 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 241,
+       "ordinal": 244,
        "positions": [
         {
-         "formatted": "67",
-         "ordinal": 67,
+         "formatted": "68",
+         "ordinal": 68,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -12699,11 +12664,11 @@
        "proTeamAbbreviation": "IND"
       },
       "rankDraft": {
-       "ordinal": 222,
+       "ordinal": 199,
        "positions": [
         {
-         "formatted": "WR88",
-         "ordinal": 88,
+         "formatted": "WR79",
+         "ordinal": 79,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -12720,7 +12685,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 468,
+       "ordinal": 472,
        "positions": [
         {
          "formatted": "111",
@@ -13055,11 +13020,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 320,
+       "ordinal": 290,
        "positions": [
         {
-         "formatted": "WR116",
-         "ordinal": 116,
+         "formatted": "WR106",
+         "ordinal": 106,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -13076,7 +13041,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 528,
+       "ordinal": 529,
        "positions": [
         {
          "formatted": "123",
@@ -13401,11 +13366,11 @@
        "proTeamAbbreviation": "LAR"
       },
       "rankDraft": {
-       "ordinal": 80,
+       "ordinal": 94,
        "positions": [
         {
-         "formatted": "WR37",
-         "ordinal": 37,
+         "formatted": "WR45",
+         "ordinal": 45,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -13422,7 +13387,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 225,
+       "ordinal": 227,
        "positions": [
         {
          "formatted": "66",
@@ -13758,11 +13723,11 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankDraft": {
-       "ordinal": 260,
+       "ordinal": 270,
        "positions": [
         {
-         "formatted": "WR102",
-         "ordinal": 102,
+         "formatted": "WR103",
+         "ordinal": 103,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -13779,7 +13744,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 364,
+       "ordinal": 365,
        "positions": [
         {
          "formatted": "90",
@@ -14104,11 +14069,11 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankDraft": {
-       "ordinal": 189,
+       "ordinal": 192,
        "positions": [
         {
-         "formatted": "TE27",
-         "ordinal": 27,
+         "formatted": "TE29",
+         "ordinal": 29,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -14459,11 +14424,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 146,
+       "ordinal": 167,
        "positions": [
         {
-         "formatted": "TE16",
-         "ordinal": 16,
+         "formatted": "TE23",
+         "ordinal": 23,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -14473,17 +14438,18 @@
           ],
           "group": "START",
           "label": "TE"
-         }
+         },
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 196,
+       "ordinal": 199,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "19",
+         "ordinal": 19,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -14805,11 +14771,11 @@
        "proTeamAbbreviation": "TEN"
       },
       "rankDraft": {
-       "ordinal": 190,
+       "ordinal": 215,
        "positions": [
         {
-         "formatted": "TE28",
-         "ordinal": 28,
+         "formatted": "TE33",
+         "ordinal": 33,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -14973,7 +14939,7 @@
           },
           "value": {
            "formatted": "28.1",
-           "value": 28.1
+           "value": 28.12
           }
          },
          {
@@ -15093,7 +15059,7 @@
         },
         "value": {
          "formatted": "28.1",
-         "value": 28.1
+         "value": 28.12
         }
        },
        {
@@ -15486,7 +15452,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 259,
+       "ordinal": 260,
        "positions": [
         {
          "formatted": "19",
@@ -16476,7 +16442,7 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 318,
+       "ordinal": 320,
        "positions": [
         {
          "formatted": "47",
@@ -16804,11 +16770,11 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 427,
+       "ordinal": 428,
        "positions": [
         {
-         "formatted": "38",
-         "ordinal": 38,
+         "formatted": "40",
+         "ordinal": 40,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -17138,7 +17104,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 532,
+       "ordinal": 533,
        "positions": [
         {
          "formatted": "86",
@@ -17435,11 +17401,11 @@
        "proTeamAbbreviation": "NYJ"
       },
       "rankFantasy": {
-       "ordinal": 211,
+       "ordinal": 213,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "19",
+         "ordinal": 19,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -17768,7 +17734,7 @@
        "proTeamAbbreviation": "GB"
       },
       "rankFantasy": {
-       "ordinal": 318,
+       "ordinal": 320,
        "positions": [
         {
          "formatted": "47",
@@ -18108,11 +18074,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankDraft": {
-       "ordinal": 237,
+       "ordinal": 147,
        "positions": [
         {
-         "formatted": "RB71",
-         "ordinal": 71,
+         "formatted": "RB48",
+         "ordinal": 48,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -18129,7 +18095,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 258,
+       "ordinal": 259,
        "positions": [
         {
          "formatted": "52",
@@ -18250,8 +18216,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "20",
-           "value": 19.99
+           "formatted": "20.1",
+           "value": 20.05
           }
          },
          {
@@ -18275,7 +18241,7 @@
           },
           "value": {
            "formatted": "4.4",
-           "value": 4.39
+           "value": 4.37
           }
          },
          {
@@ -18370,8 +18336,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "20",
-         "value": 19.99
+         "formatted": "20.1",
+         "value": 20.05
         }
        },
        {
@@ -18395,7 +18361,7 @@
         },
         "value": {
          "formatted": "4.4",
-         "value": 4.39
+         "value": 4.37
         }
        },
        {
@@ -18462,11 +18428,11 @@
        "proTeamAbbreviation": "TEN"
       },
       "rankDraft": {
-       "ordinal": 288,
+       "ordinal": 310,
        "positions": [
         {
-         "formatted": "RB80",
-         "ordinal": 80,
+         "formatted": "RB83",
+         "ordinal": 83,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -18713,7 +18679,7 @@
        "proTeamAbbreviation": "MIA"
       },
       "rankFantasy": {
-       "ordinal": 223,
+       "ordinal": 225,
        "positions": [
         {
          "formatted": "65",
@@ -18902,11 +18868,11 @@
        "proTeamAbbreviation": "NE"
       },
       "rankDraft": {
-       "ordinal": 228,
+       "ordinal": 205,
        "positions": [
         {
-         "formatted": "RB64",
-         "ordinal": 64,
+         "formatted": "RB59",
+         "ordinal": 59,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -18923,7 +18889,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 446,
+       "ordinal": 449,
        "positions": [
         {
          "formatted": "73",
@@ -18951,74 +18917,31 @@
           "location": "New England",
           "name": "Patriots"
          },
+         "awayResult": "WIN",
+         "awayScore": 23,
          "home": {
           "abbreviation": "KC",
           "location": "Kansas City",
           "name": "Chiefs"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8079,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797902100000"
+         "startTimeEpochMilli": "1797902100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "1.44",
-         "value": 1.44
-        },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "isAddable": true,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "112.6",
-             "value": 112.61539
-            },
-            "rank": 7,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "isAddable": true,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.6",
-             "value": 0.61538464
-            },
-            "rank": 6,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "12.8",
-           "value": 12.823077
-          },
-          "rank": 14
-         },
-         "position": "RB"
+        "pointsActual": {
+         "formatted": "—"
         },
         "stats": [
          {
@@ -19056,58 +18979,6 @@
            "nameSingular": "Offensive + Special Teams TD"
           }
          }
-        ],
-        "statsProjected": [
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 22,
-           "isAddable": true,
-           "namePlural": "Rushing Yards",
-           "nameSingular": "Rushing Yard"
-          },
-          "value": {
-           "formatted": "9.2",
-           "value": 9.25
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Rec",
-           "id": 175,
-           "namePlural": "Target % Caught",
-           "nameSingular": "Target % Caught"
-          },
-          "value": {
-           "formatted": "0/0"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 42,
-           "isAddable": true,
-           "namePlural": "Receiving Yards",
-           "nameSingular": "Receiving Yard"
-          },
-          "value": {
-           "formatted": "2.6",
-           "value": 2.65
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "TD",
-           "id": 29,
-           "isAddable": true,
-           "namePlural": "Offensive + Special Teams TDs",
-           "nameSingular": "Offensive + Special Teams TD"
-          },
-          "value": {
-           "formatted": "0.1",
-           "value": 0.05
-          }
-         }
         ]
        }
       ],
@@ -19115,6 +18986,9 @@
        "isNow": true,
        "ordinal": 15,
        "startEpochMilli": "1797332400000"
+      },
+      "viewingActualPoints": {
+       "formatted": "—"
       },
       "viewingActualStats": [
        {
@@ -19154,62 +19028,6 @@
        }
       ],
       "viewingFormat": "TOTAL",
-      "viewingProjectedPoints": {
-       "formatted": "1.44",
-       "value": 1.44
-      },
-      "viewingProjectedStats": [
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 22,
-         "isAddable": true,
-         "namePlural": "Rushing Yards",
-         "nameSingular": "Rushing Yard"
-        },
-        "value": {
-         "formatted": "9.2",
-         "value": 9.25
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Rec",
-         "id": 175,
-         "namePlural": "Target % Caught",
-         "nameSingular": "Target % Caught"
-        },
-        "value": {
-         "formatted": "0/0"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 42,
-         "isAddable": true,
-         "namePlural": "Receiving Yards",
-         "nameSingular": "Receiving Yard"
-        },
-        "value": {
-         "formatted": "2.6",
-         "value": 2.65
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "TD",
-         "id": 29,
-         "isAddable": true,
-         "namePlural": "Offensive + Special Teams TDs",
-         "nameSingular": "Offensive + Special Teams TD"
-        },
-        "value": {
-         "formatted": "0.1",
-         "value": 0.05
-        }
-       }
-      ],
       "viewingRange": {
        "low": 15
       }
@@ -19301,11 +19119,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 87,
+       "ordinal": 85,
        "positions": [
         {
-         "formatted": "RB33",
-         "ordinal": 33,
+         "formatted": "RB30",
+         "ordinal": 30,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -19322,7 +19140,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 321,
+       "ordinal": 325,
        "positions": [
         {
          "formatted": "61",
@@ -19656,11 +19474,11 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankDraft": {
-       "ordinal": 253,
+       "ordinal": 293,
        "positions": [
         {
-         "formatted": "WR98",
-         "ordinal": 98,
+         "formatted": "WR107",
+         "ordinal": 107,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -19677,11 +19495,11 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 387,
+       "ordinal": 389,
        "positions": [
         {
-         "formatted": "95",
-         "ordinal": 95,
+         "formatted": "97",
+         "ordinal": 97,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -20419,11 +20237,11 @@
        "proTeamAbbreviation": "LV"
       },
       "rankDraft": {
-       "ordinal": 141,
+       "ordinal": 160,
        "positions": [
         {
-         "formatted": "RB46",
-         "ordinal": 46,
+         "formatted": "RB53",
+         "ordinal": 53,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -20440,7 +20258,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 247,
+       "ordinal": 250,
        "positions": [
         {
          "formatted": "51",
@@ -20561,7 +20379,7 @@
           },
           "value": {
            "formatted": "29.5",
-           "value": 29.54
+           "value": 29.52
           }
          },
          {
@@ -20679,7 +20497,7 @@
         },
         "value": {
          "formatted": "29.5",
-         "value": 29.54
+         "value": 29.52
         }
        },
        {
@@ -20765,11 +20583,11 @@
        "proTeamAbbreviation": "MIA"
       },
       "rankDraft": {
-       "ordinal": 270,
+       "ordinal": 252,
        "positions": [
         {
-         "formatted": "WR107",
-         "ordinal": 107,
+         "formatted": "WR99",
+         "ordinal": 99,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -20786,7 +20604,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 320,
+       "ordinal": 324,
        "positions": [
         {
          "formatted": "83",
@@ -21156,11 +20974,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 247,
+       "ordinal": 214,
        "positions": [
         {
-         "formatted": "WR93",
-         "ordinal": 93,
+         "formatted": "WR85",
+         "ordinal": 85,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -21325,7 +21143,7 @@
           },
           "value": {
            "formatted": "34",
-           "value": 34.0
+           "value": 34.04
           }
          },
          {
@@ -21446,7 +21264,7 @@
         },
         "value": {
          "formatted": "34",
-         "value": 34.0
+         "value": 34.04
         }
        },
        {
@@ -21507,7 +21325,7 @@
        "proTeamAbbreviation": "BAL"
       },
       "rankDraft": {
-       "ordinal": 342,
+       "ordinal": 320,
        "positions": [
         {
          "formatted": "TE54",
@@ -21528,7 +21346,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 357,
+       "ordinal": 359,
        "positions": [
         {
          "formatted": "37",
@@ -21671,7 +21489,7 @@
           },
           "value": {
            "formatted": "17",
-           "value": 16.98
+           "value": 16.96
           }
          },
          {
@@ -21788,7 +21606,7 @@
         },
         "value": {
          "formatted": "17",
-         "value": 16.98
+         "value": 16.96
         }
        },
        {
@@ -21890,7 +21708,7 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankFantasy": {
-       "ordinal": 236,
+       "ordinal": 239,
        "positions": [
         {
          "formatted": "9",
@@ -22219,7 +22037,7 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 211,
+       "ordinal": 213,
        "positions": [
         {
          "formatted": "11",
@@ -22586,11 +22404,11 @@
        "proTeamAbbreviation": "MIN"
       },
       "rankFantasy": {
-       "ordinal": 636,
+       "ordinal": 637,
        "positions": [
         {
-         "formatted": "112",
-         "ordinal": 112,
+         "formatted": "113",
+         "ordinal": 113,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -22887,11 +22705,11 @@
        "proTeamAbbreviation": "LV"
       },
       "rankFantasy": {
-       "ordinal": 338,
+       "ordinal": 341,
        "positions": [
         {
-         "formatted": "48",
-         "ordinal": 48,
+         "formatted": "50",
+         "ordinal": 50,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -23267,7 +23085,7 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 122,
+       "ordinal": 132,
        "positions": [
         {
          "formatted": "QB21",
@@ -23535,11 +23353,11 @@
        "proTeamAbbreviation": "LV"
       },
       "rankDraft": {
-       "ordinal": 141,
+       "ordinal": 160,
        "positions": [
         {
-         "formatted": "RB46",
-         "ordinal": 46,
+         "formatted": "RB53",
+         "ordinal": 53,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -23556,7 +23374,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 247,
+       "ordinal": 250,
        "positions": [
         {
          "formatted": "51",
@@ -23677,7 +23495,7 @@
           },
           "value": {
            "formatted": "29.5",
-           "value": 29.54
+           "value": 29.52
           }
          },
          {
@@ -23795,7 +23613,7 @@
         },
         "value": {
          "formatted": "29.5",
-         "value": 29.54
+         "value": 29.52
         }
        },
        {
@@ -23895,11 +23713,11 @@
        "proTeamAbbreviation": "CLE"
       },
       "rankDraft": {
-       "ordinal": 205,
+       "ordinal": 148,
        "positions": [
         {
-         "formatted": "RB58",
-         "ordinal": 58,
+         "formatted": "RB49",
+         "ordinal": 49,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -24263,11 +24081,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 247,
+       "ordinal": 214,
        "positions": [
         {
-         "formatted": "WR93",
-         "ordinal": 93,
+         "formatted": "WR85",
+         "ordinal": 85,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -24432,7 +24250,7 @@
           },
           "value": {
            "formatted": "34",
-           "value": 34.0
+           "value": 34.04
           }
          },
          {
@@ -24553,7 +24371,7 @@
         },
         "value": {
          "formatted": "34",
-         "value": 34.0
+         "value": 34.04
         }
        },
        {
@@ -24630,11 +24448,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 147,
+       "ordinal": 75,
        "positions": [
         {
-         "formatted": "WR60",
-         "ordinal": 60,
+         "formatted": "WR34",
+         "ordinal": 34,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -24645,13 +24463,13 @@
           "group": "START",
           "label": "WR"
          },
-         "rating": "RATING_VERY_BAD"
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 344,
+       "ordinal": 346,
        "positions": [
         {
          "formatted": "86",
@@ -24708,8 +24526,8 @@
          "value": 14.9
         },
         "pointsProjected": {
-         "formatted": "6.4",
-         "value": 6.4
+         "formatted": "6.39",
+         "value": 6.3900003
         },
         "stats": [
          {
@@ -24798,8 +24616,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "47.4",
-           "value": 47.36
+           "formatted": "47.3",
+           "value": 47.34
           }
          },
          {
@@ -24881,8 +24699,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.4",
-       "value": 6.4
+       "formatted": "6.39",
+       "value": 6.3900003
       },
       "viewingProjectedStats": [
        {
@@ -24919,8 +24737,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "47.4",
-         "value": 47.36
+         "formatted": "47.3",
+         "value": 47.34
         }
        },
        {
@@ -24997,11 +24815,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 146,
+       "ordinal": 167,
        "positions": [
         {
-         "formatted": "TE16",
-         "ordinal": 16,
+         "formatted": "TE23",
+         "ordinal": 23,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -25011,17 +24829,18 @@
           ],
           "group": "START",
           "label": "TE"
-         }
+         },
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 196,
+       "ordinal": 199,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "19",
+         "ordinal": 19,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -25359,11 +25178,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankDraft": {
-       "ordinal": 237,
+       "ordinal": 147,
        "positions": [
         {
-         "formatted": "RB71",
-         "ordinal": 71,
+         "formatted": "RB48",
+         "ordinal": 48,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -25380,7 +25199,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 258,
+       "ordinal": 259,
        "positions": [
         {
          "formatted": "52",
@@ -25501,8 +25320,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "20",
-           "value": 19.99
+           "formatted": "20.1",
+           "value": 20.05
           }
          },
          {
@@ -25526,7 +25345,7 @@
           },
           "value": {
            "formatted": "4.4",
-           "value": 4.39
+           "value": 4.37
           }
          },
          {
@@ -25621,8 +25440,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "20",
-         "value": 19.99
+         "formatted": "20.1",
+         "value": 20.05
         }
        },
        {
@@ -25646,7 +25465,7 @@
         },
         "value": {
          "formatted": "4.4",
-         "value": 4.39
+         "value": 4.37
         }
        },
        {
@@ -25724,7 +25543,7 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankDraft": {
-       "ordinal": 192,
+       "ordinal": 201,
        "positions": [
         {
          "formatted": "K5",
@@ -25744,7 +25563,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 60,
+       "ordinal": 61,
        "positions": [
         {
          "formatted": "8",
@@ -25989,7 +25808,7 @@
        "proTeamAbbreviation": "SF"
       },
       "rankFantasy": {
-       "ordinal": 198,
+       "ordinal": 200,
        "positions": [
         {
          "formatted": "9",
@@ -26673,7 +26492,7 @@
        "proTeamAbbreviation": "LAR"
       },
       "rankFantasy": {
-       "ordinal": 338,
+       "ordinal": 341,
        "positions": [
         {
          "formatted": "19",
@@ -27012,11 +26831,11 @@
        "proTeamAbbreviation": "DET"
       },
       "rankFantasy": {
-       "ordinal": 416,
+       "ordinal": 417,
        "positions": [
         {
-         "formatted": "36",
-         "ordinal": 36,
+         "formatted": "37",
+         "ordinal": 37,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -27698,7 +27517,7 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 318,
+       "ordinal": 320,
        "positions": [
         {
          "formatted": "47",
@@ -28041,7 +27860,7 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankFantasy": {
-       "ordinal": 236,
+       "ordinal": 239,
        "positions": [
         {
          "formatted": "9",
@@ -28347,12 +28166,12 @@
     }
    ],
    "projected": {
-    "formatted": "91.91",
-    "value": 91.91
+    "formatted": "91.95",
+    "value": 91.95
    },
    "value": {
-    "formatted": "110.54",
-    "value": 110.54
+    "formatted": "113.74",
+    "value": 113.74
    }
   },
   "total": {
@@ -28403,7 +28222,7 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 122,
+       "ordinal": 132,
        "positions": [
         {
          "formatted": "QB21",
@@ -28671,11 +28490,11 @@
        "proTeamAbbreviation": "LV"
       },
       "rankDraft": {
-       "ordinal": 141,
+       "ordinal": 160,
        "positions": [
         {
-         "formatted": "RB46",
-         "ordinal": 46,
+         "formatted": "RB53",
+         "ordinal": 53,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -28692,7 +28511,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 247,
+       "ordinal": 250,
        "positions": [
         {
          "formatted": "51",
@@ -28813,7 +28632,7 @@
           },
           "value": {
            "formatted": "29.5",
-           "value": 29.54
+           "value": 29.52
           }
          },
          {
@@ -28931,7 +28750,7 @@
         },
         "value": {
          "formatted": "29.5",
-         "value": 29.54
+         "value": 29.52
         }
        },
        {
@@ -29031,11 +28850,11 @@
        "proTeamAbbreviation": "CLE"
       },
       "rankDraft": {
-       "ordinal": 205,
+       "ordinal": 148,
        "positions": [
         {
-         "formatted": "RB58",
-         "ordinal": 58,
+         "formatted": "RB49",
+         "ordinal": 49,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -29399,11 +29218,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 247,
+       "ordinal": 214,
        "positions": [
         {
-         "formatted": "WR93",
-         "ordinal": 93,
+         "formatted": "WR85",
+         "ordinal": 85,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -29568,7 +29387,7 @@
           },
           "value": {
            "formatted": "34",
-           "value": 34.0
+           "value": 34.04
           }
          },
          {
@@ -29689,7 +29508,7 @@
         },
         "value": {
          "formatted": "34",
-         "value": 34.0
+         "value": 34.04
         }
        },
        {
@@ -29766,11 +29585,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankDraft": {
-       "ordinal": 147,
+       "ordinal": 75,
        "positions": [
         {
-         "formatted": "WR60",
-         "ordinal": 60,
+         "formatted": "WR34",
+         "ordinal": 34,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -29781,13 +29600,13 @@
           "group": "START",
           "label": "WR"
          },
-         "rating": "RATING_VERY_BAD"
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 344,
+       "ordinal": 346,
        "positions": [
         {
          "formatted": "86",
@@ -29844,8 +29663,8 @@
          "value": 14.9
         },
         "pointsProjected": {
-         "formatted": "6.4",
-         "value": 6.4
+         "formatted": "6.39",
+         "value": 6.3900003
         },
         "stats": [
          {
@@ -29934,8 +29753,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "47.4",
-           "value": 47.36
+           "formatted": "47.3",
+           "value": 47.34
           }
          },
          {
@@ -30017,8 +29836,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.4",
-       "value": 6.4
+       "formatted": "6.39",
+       "value": 6.3900003
       },
       "viewingProjectedStats": [
        {
@@ -30055,8 +29874,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "47.4",
-         "value": 47.36
+         "formatted": "47.3",
+         "value": 47.34
         }
        },
        {
@@ -30133,11 +29952,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankDraft": {
-       "ordinal": 146,
+       "ordinal": 167,
        "positions": [
         {
-         "formatted": "TE16",
-         "ordinal": 16,
+         "formatted": "TE23",
+         "ordinal": 23,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -30147,17 +29966,18 @@
           ],
           "group": "START",
           "label": "TE"
-         }
+         },
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 196,
+       "ordinal": 199,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "19",
+         "ordinal": 19,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -30495,11 +30315,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankDraft": {
-       "ordinal": 237,
+       "ordinal": 147,
        "positions": [
         {
-         "formatted": "RB71",
-         "ordinal": 71,
+         "formatted": "RB48",
+         "ordinal": 48,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -30516,7 +30336,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 258,
+       "ordinal": 259,
        "positions": [
         {
          "formatted": "52",
@@ -30637,8 +30457,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "20",
-           "value": 19.99
+           "formatted": "20.1",
+           "value": 20.05
           }
          },
          {
@@ -30662,7 +30482,7 @@
           },
           "value": {
            "formatted": "4.4",
-           "value": 4.39
+           "value": 4.37
           }
          },
          {
@@ -30757,8 +30577,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "20",
-         "value": 19.99
+         "formatted": "20.1",
+         "value": 20.05
         }
        },
        {
@@ -30782,7 +30602,7 @@
         },
         "value": {
          "formatted": "4.4",
-         "value": 4.39
+         "value": 4.37
         }
        },
        {
@@ -30860,7 +30680,7 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankDraft": {
-       "ordinal": 192,
+       "ordinal": 201,
        "positions": [
         {
          "formatted": "K5",
@@ -30880,7 +30700,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 60,
+       "ordinal": 61,
        "positions": [
         {
          "formatted": "8",
@@ -31125,7 +30945,7 @@
        "proTeamAbbreviation": "SF"
       },
       "rankFantasy": {
-       "ordinal": 198,
+       "ordinal": 200,
        "positions": [
         {
          "formatted": "9",
@@ -31809,7 +31629,7 @@
        "proTeamAbbreviation": "LAR"
       },
       "rankFantasy": {
-       "ordinal": 338,
+       "ordinal": 341,
        "positions": [
         {
          "formatted": "19",
@@ -32148,11 +31968,11 @@
        "proTeamAbbreviation": "DET"
       },
       "rankFantasy": {
-       "ordinal": 416,
+       "ordinal": 417,
        "positions": [
         {
-         "formatted": "36",
-         "ordinal": 36,
+         "formatted": "37",
+         "ordinal": 37,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -32834,7 +32654,7 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 318,
+       "ordinal": 320,
        "positions": [
         {
          "formatted": "47",
@@ -33177,7 +32997,7 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankFantasy": {
-       "ordinal": 236,
+       "ordinal": 239,
        "positions": [
         {
          "formatted": "9",
@@ -33483,15 +33303,15 @@
     }
    ],
    "projected": {
-    "formatted": "91.91",
-    "value": 91.91
+    "formatted": "91.95",
+    "value": 91.95
    },
    "value": {
-    "formatted": "110.54",
-    "value": 110.54
+    "formatted": "113.74",
+    "value": 113.74
    }
   },
-  "winProbability": 0.07128885
+  "winProbability": 1.0
  },
  "pointsHome": {
   "isWinProbabilitySet": true,
@@ -33542,11 +33362,11 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankDraft": {
-       "ordinal": 115,
+       "ordinal": 114,
        "positions": [
         {
-         "formatted": "QB19",
-         "ordinal": 19,
+         "formatted": "QB17",
+         "ordinal": 17,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -33660,8 +33480,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "230.8",
-           "value": 230.77
+           "formatted": "231",
+           "value": 230.97
           }
          },
          {
@@ -33732,8 +33552,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "230.8",
-         "value": 230.77
+         "formatted": "231",
+         "value": 230.97
         }
        },
        {
@@ -33809,11 +33629,11 @@
        "proTeamAbbreviation": "LAC"
       },
       "rankDraft": {
-       "ordinal": 243,
+       "ordinal": 262,
        "positions": [
         {
-         "formatted": "RB73",
-         "ordinal": 73,
+         "formatted": "RB72",
+         "ordinal": 72,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -33830,7 +33650,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 394,
+       "ordinal": 396,
        "positions": [
         {
          "formatted": "67",
@@ -33978,7 +33798,7 @@
           },
           "value": {
            "formatted": "7.6",
-           "value": 7.64
+           "value": 7.62
           }
          },
          {
@@ -34099,7 +33919,7 @@
         },
         "value": {
          "formatted": "7.6",
-         "value": 7.64
+         "value": 7.62
         }
        },
        {
@@ -34520,11 +34340,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankDraft": {
-       "ordinal": 272,
+       "ordinal": 210,
        "positions": [
         {
-         "formatted": "WR108",
-         "ordinal": 108,
+         "formatted": "WR83",
+         "ordinal": 83,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -34541,7 +34361,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 185,
+       "ordinal": 188,
        "positions": [
         {
          "formatted": "53",
@@ -34688,7 +34508,7 @@
           },
           "value": {
            "formatted": "34.1",
-           "value": 34.1
+           "value": 34.06
           }
          },
          {
@@ -34809,7 +34629,7 @@
         },
         "value": {
          "formatted": "34.1",
-         "value": 34.1
+         "value": 34.06
         }
        },
        {
@@ -34885,11 +34705,11 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankDraft": {
-       "ordinal": 75,
+       "ordinal": 58,
        "positions": [
         {
-         "formatted": "WR35",
-         "ordinal": 35,
+         "formatted": "WR27",
+         "ordinal": 27,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -34899,8 +34719,7 @@
           ],
           "group": "START",
           "label": "WR"
-         },
-         "rating": "RATING_BAD"
+         }
         }
        ],
        "season": 2026
@@ -34962,8 +34781,8 @@
          "value": 15.1
         },
         "pointsProjected": {
-         "formatted": "7.75",
-         "value": 7.7499995
+         "formatted": "7.74",
+         "value": 7.74
         },
         "stats": [
          {
@@ -35052,8 +34871,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "48.9",
-           "value": 48.86
+           "formatted": "48.8",
+           "value": 48.78
           }
          },
          {
@@ -35135,8 +34954,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.75",
-       "value": 7.7499995
+       "formatted": "7.74",
+       "value": 7.74
       },
       "viewingProjectedStats": [
        {
@@ -35173,8 +34992,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "48.9",
-         "value": 48.86
+         "formatted": "48.8",
+         "value": 48.78
         }
        },
        {
@@ -35250,11 +35069,11 @@
        "proTeamAbbreviation": "TEN"
       },
       "rankDraft": {
-       "ordinal": 190,
+       "ordinal": 215,
        "positions": [
         {
-         "formatted": "TE28",
-         "ordinal": 28,
+         "formatted": "TE33",
+         "ordinal": 33,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -35418,7 +35237,7 @@
           },
           "value": {
            "formatted": "28.1",
-           "value": 28.1
+           "value": 28.12
           }
          },
          {
@@ -35538,7 +35357,7 @@
         },
         "value": {
          "formatted": "28.1",
-         "value": 28.1
+         "value": 28.12
         }
        },
        {
@@ -35614,11 +35433,11 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankDraft": {
-       "ordinal": 189,
+       "ordinal": 192,
        "positions": [
         {
-         "formatted": "TE27",
-         "ordinal": 27,
+         "formatted": "TE29",
+         "ordinal": 29,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -35979,27 +35798,6 @@
        },
        "proTeamAbbreviation": "NYG"
       },
-      "rankDraft": {
-       "ordinal": 297,
-       "positions": [
-        {
-         "formatted": "K23",
-         "ordinal": 23,
-         "position": {
-          "colors": [
-           "DRAFT_BOARD_GRAY"
-          ],
-          "eligibility": [
-           "K"
-          ],
-          "group": "START",
-          "label": "K"
-         },
-         "rating": "RATING_VERY_BAD"
-        }
-       ],
-       "season": 2026
-      },
       "rankFantasy": {
        "ordinal": 84,
        "positions": [
@@ -36165,7 +35963,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 259,
+       "ordinal": 260,
        "positions": [
         {
          "formatted": "19",
@@ -36507,7 +36305,7 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 211,
+       "ordinal": 213,
        "positions": [
         {
          "formatted": "11",
@@ -36849,7 +36647,7 @@
        "proTeamAbbreviation": "BAL"
       },
       "rankFantasy": {
-       "ordinal": 256,
+       "ordinal": 257,
        "positions": [
         {
          "formatted": "5",
@@ -37191,7 +36989,7 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankFantasy": {
-       "ordinal": 329,
+       "ordinal": 331,
        "positions": [
         {
          "formatted": "18",
@@ -37532,11 +37330,11 @@
        "proTeamAbbreviation": "NYJ"
       },
       "rankFantasy": {
-       "ordinal": 211,
+       "ordinal": 213,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "19",
+         "ordinal": 19,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -38202,6 +38000,12 @@
       "proPlayer": {
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/19256.png",
        "id": 19256,
+       "injury": {
+        "description": "Hip",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Jihaad",
        "nameFull": "Jihaad Campbell",
        "nameLast": "Campbell",
@@ -38221,7 +38025,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 244,
+       "ordinal": 247,
        "positions": [
         {
          "formatted": "27",
@@ -38526,12 +38330,12 @@
     }
    ],
    "projected": {
-    "formatted": "97.1",
-    "value": 97.09999
+    "formatted": "97.01",
+    "value": 97.009995
    },
    "value": {
-    "formatted": "109.86",
-    "value": 109.86001
+    "formatted": "110.92",
+    "value": 110.920006
    }
   },
   "total": {
@@ -38581,11 +38385,11 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankDraft": {
-       "ordinal": 115,
+       "ordinal": 114,
        "positions": [
         {
-         "formatted": "QB19",
-         "ordinal": 19,
+         "formatted": "QB17",
+         "ordinal": 17,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -38699,8 +38503,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "230.8",
-           "value": 230.77
+           "formatted": "231",
+           "value": 230.97
           }
          },
          {
@@ -38771,8 +38575,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "230.8",
-         "value": 230.77
+         "formatted": "231",
+         "value": 230.97
         }
        },
        {
@@ -38848,11 +38652,11 @@
        "proTeamAbbreviation": "LAC"
       },
       "rankDraft": {
-       "ordinal": 243,
+       "ordinal": 262,
        "positions": [
         {
-         "formatted": "RB73",
-         "ordinal": 73,
+         "formatted": "RB72",
+         "ordinal": 72,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -38869,7 +38673,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 394,
+       "ordinal": 396,
        "positions": [
         {
          "formatted": "67",
@@ -39017,7 +38821,7 @@
           },
           "value": {
            "formatted": "7.6",
-           "value": 7.64
+           "value": 7.62
           }
          },
          {
@@ -39138,7 +38942,7 @@
         },
         "value": {
          "formatted": "7.6",
-         "value": 7.64
+         "value": 7.62
         }
        },
        {
@@ -39559,11 +39363,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankDraft": {
-       "ordinal": 272,
+       "ordinal": 210,
        "positions": [
         {
-         "formatted": "WR108",
-         "ordinal": 108,
+         "formatted": "WR83",
+         "ordinal": 83,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -39580,7 +39384,7 @@
        "season": 2026
       },
       "rankFantasy": {
-       "ordinal": 185,
+       "ordinal": 188,
        "positions": [
         {
          "formatted": "53",
@@ -39727,7 +39531,7 @@
           },
           "value": {
            "formatted": "34.1",
-           "value": 34.1
+           "value": 34.06
           }
          },
          {
@@ -39848,7 +39652,7 @@
         },
         "value": {
          "formatted": "34.1",
-         "value": 34.1
+         "value": 34.06
         }
        },
        {
@@ -39924,11 +39728,11 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankDraft": {
-       "ordinal": 75,
+       "ordinal": 58,
        "positions": [
         {
-         "formatted": "WR35",
-         "ordinal": 35,
+         "formatted": "WR27",
+         "ordinal": 27,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -39938,8 +39742,7 @@
           ],
           "group": "START",
           "label": "WR"
-         },
-         "rating": "RATING_BAD"
+         }
         }
        ],
        "season": 2026
@@ -40001,8 +39804,8 @@
          "value": 15.1
         },
         "pointsProjected": {
-         "formatted": "7.75",
-         "value": 7.7499995
+         "formatted": "7.74",
+         "value": 7.74
         },
         "stats": [
          {
@@ -40091,8 +39894,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "48.9",
-           "value": 48.86
+           "formatted": "48.8",
+           "value": 48.78
           }
          },
          {
@@ -40174,8 +39977,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "7.75",
-       "value": 7.7499995
+       "formatted": "7.74",
+       "value": 7.74
       },
       "viewingProjectedStats": [
        {
@@ -40212,8 +40015,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "48.9",
-         "value": 48.86
+         "formatted": "48.8",
+         "value": 48.78
         }
        },
        {
@@ -40289,11 +40092,11 @@
        "proTeamAbbreviation": "TEN"
       },
       "rankDraft": {
-       "ordinal": 190,
+       "ordinal": 215,
        "positions": [
         {
-         "formatted": "TE28",
-         "ordinal": 28,
+         "formatted": "TE33",
+         "ordinal": 33,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -40457,7 +40260,7 @@
           },
           "value": {
            "formatted": "28.1",
-           "value": 28.1
+           "value": 28.12
           }
          },
          {
@@ -40577,7 +40380,7 @@
         },
         "value": {
          "formatted": "28.1",
-         "value": 28.1
+         "value": 28.12
         }
        },
        {
@@ -40653,11 +40456,11 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankDraft": {
-       "ordinal": 189,
+       "ordinal": 192,
        "positions": [
         {
-         "formatted": "TE27",
-         "ordinal": 27,
+         "formatted": "TE29",
+         "ordinal": 29,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -41018,27 +40821,6 @@
        },
        "proTeamAbbreviation": "NYG"
       },
-      "rankDraft": {
-       "ordinal": 297,
-       "positions": [
-        {
-         "formatted": "K23",
-         "ordinal": 23,
-         "position": {
-          "colors": [
-           "DRAFT_BOARD_GRAY"
-          ],
-          "eligibility": [
-           "K"
-          ],
-          "group": "START",
-          "label": "K"
-         },
-         "rating": "RATING_VERY_BAD"
-        }
-       ],
-       "season": 2026
-      },
       "rankFantasy": {
        "ordinal": 84,
        "positions": [
@@ -41204,7 +40986,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 259,
+       "ordinal": 260,
        "positions": [
         {
          "formatted": "19",
@@ -41546,7 +41328,7 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 211,
+       "ordinal": 213,
        "positions": [
         {
          "formatted": "11",
@@ -41888,7 +41670,7 @@
        "proTeamAbbreviation": "BAL"
       },
       "rankFantasy": {
-       "ordinal": 256,
+       "ordinal": 257,
        "positions": [
         {
          "formatted": "5",
@@ -42230,7 +42012,7 @@
        "proTeamAbbreviation": "DEN"
       },
       "rankFantasy": {
-       "ordinal": 329,
+       "ordinal": 331,
        "positions": [
         {
          "formatted": "18",
@@ -42571,11 +42353,11 @@
        "proTeamAbbreviation": "NYJ"
       },
       "rankFantasy": {
-       "ordinal": 211,
+       "ordinal": 213,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "19",
+         "ordinal": 19,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -43241,6 +43023,12 @@
       "proPlayer": {
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/19256.png",
        "id": 19256,
+       "injury": {
+        "description": "Hip",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Jihaad",
        "nameFull": "Jihaad Campbell",
        "nameLast": "Campbell",
@@ -43260,7 +43048,7 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 244,
+       "ordinal": 247,
        "positions": [
         {
          "formatted": "27",
@@ -43565,15 +43353,14 @@
     }
    ],
    "projected": {
-    "formatted": "97.1",
-    "value": 97.09999
+    "formatted": "97.01",
+    "value": 97.009995
    },
    "value": {
-    "formatted": "109.86",
-    "value": 109.86
+    "formatted": "110.92",
+    "value": 110.920006
    }
-  },
-  "winProbability": 0.9287112
+  }
  },
  "scoringPeriod": {
   "isNow": true,

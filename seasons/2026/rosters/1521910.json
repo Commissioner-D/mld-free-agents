@@ -284,24 +284,23 @@
       "lastX": [
        {
         "duration": 1,
-        "overPerforming": true,
         "value": {
-         "formatted": "29.36",
-         "value": 29.36
+         "formatted": "16.74",
+         "value": 16.74
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "17.39",
-         "value": 17.39
+         "formatted": "17.46",
+         "value": 17.46
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "16.74",
-         "value": 16.74
+         "formatted": "17.29",
+         "value": 17.29
         }
        }
       ],
@@ -312,7 +311,6 @@
        "name": "Vienna Seahawks"
       },
       "proPlayer": {
-       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/13770.png",
        "id": 13770,
        "nameFirst": "Sam",
@@ -347,11 +345,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 58,
+       "ordinal": 48,
        "positions": [
         {
-         "formatted": "24",
-         "ordinal": 24,
+         "formatted": "22",
+         "ordinal": 22,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -523,16 +521,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "14.45",
-       "value": 14.45
+       "formatted": "14.66",
+       "value": 14.658182
       },
       "seasonTotal": {
-       "formatted": "144.5",
-       "value": 144.5
+       "formatted": "161.24",
+       "value": 161.24
       },
       "seasonsStandartDeviation": {
-       "formatted": "8.5",
-       "value": 8.499908
+       "formatted": "8.13",
+       "value": 8.131038
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -681,23 +679,23 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "1.94",
-         "value": 1.94
+         "formatted": "3.2",
+         "value": 3.2
         }
        },
        {
         "duration": 3,
         "underPerforming": true,
         "value": {
-         "formatted": "3.15",
-         "value": 3.15
+         "formatted": "2.58",
+         "value": 2.58
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "7.21",
-         "value": 7.21
+         "formatted": "3.76",
+         "value": 3.76
         }
        }
       ],
@@ -728,11 +726,11 @@
        "proTeamAbbreviation": "NE"
       },
       "rankFantasy": {
-       "ordinal": 308,
+       "ordinal": 328,
        "positions": [
         {
-         "formatted": "46",
-         "ordinal": 46,
+         "formatted": "49",
+         "ordinal": 49,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -756,74 +754,36 @@
           "location": "New England",
           "name": "Patriots"
          },
+         "awayResult": "WIN",
+         "awayScore": 23,
          "home": {
           "abbreviation": "KC",
           "location": "Kansas City",
           "name": "Chiefs"
          },
+         "homeResult": "LOSE",
+         "homeScore": 20,
          "id": 8079,
          "period": {
           "isNow": true,
           "ordinal": 15,
           "startEpochMilli": "1797332400000"
          },
-         "startTimeEpochMilli": "1797902100000"
+         "startTimeEpochMilli": "1797902100000",
+         "status": "FINAL_SCORE"
         },
         "period": {
          "isNow": true,
          "ordinal": 15,
          "startEpochMilli": "1797332400000"
         },
-        "pointsProjected": {
-         "formatted": "2.58",
-         "value": 2.5800002
+        "pointsActual": {
+         "formatted": "3.2",
+         "value": 3.2
         },
-        "ranks": {
-         "categories": [
-          {
-           "category": {
-            "abbreviation": "Yd",
-            "id": 28,
-            "isAddable": true,
-            "namePlural": "Scrimmage Yards",
-            "nameSingular": "Scrimmage Yard"
-           },
-           "rank": {
-            "mean": {
-             "formatted": "112.6",
-             "value": 112.61539
-            },
-            "rank": 7,
-            "rating": "RATING_BAD"
-           }
-          },
-          {
-           "category": {
-            "abbreviation": "TD",
-            "id": 29,
-            "isAddable": true,
-            "namePlural": "Offensive + Special Teams TDs",
-            "nameSingular": "Offensive + Special Teams TD"
-           },
-           "rank": {
-            "isRankTied": true,
-            "mean": {
-             "formatted": "0.6",
-             "value": 0.61538464
-            },
-            "rank": 6,
-            "rating": "RATING_BAD"
-           }
-          }
-         ],
-         "defaultPoints": {
-          "mean": {
-           "formatted": "12.8",
-           "value": 12.823077
-          },
-          "rank": 14
-         },
-         "position": "RB"
+        "pointsProjected": {
+         "formatted": "2.65",
+         "value": 2.65
         },
         "stats": [
          {
@@ -833,47 +793,10 @@
            "isAddable": true,
            "namePlural": "Rushing Yards",
            "nameSingular": "Rushing Yard"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Rec",
-           "id": 175,
-           "namePlural": "Target % Caught",
-           "nameSingular": "Target % Caught"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 42,
-           "isAddable": true,
-           "namePlural": "Receiving Yards",
-           "nameSingular": "Receiving Yard"
-          }
-         },
-         {
-          "category": {
-           "abbreviation": "TD",
-           "id": 29,
-           "isAddable": true,
-           "namePlural": "Offensive + Special Teams TDs",
-           "nameSingular": "Offensive + Special Teams TD"
-          }
-         }
-        ],
-        "statsProjected": [
-         {
-          "category": {
-           "abbreviation": "Yd",
-           "id": 22,
-           "isAddable": true,
-           "namePlural": "Rushing Yards",
-           "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "20",
-           "value": 20.0
+           "formatted": "22",
+           "value": 22.0
           }
          },
          {
@@ -896,8 +819,58 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "1.4",
-           "value": 1.37
+           "formatted": "0"
+          }
+         },
+         {
+          "category": {
+           "abbreviation": "TD",
+           "id": 29,
+           "isAddable": true,
+           "namePlural": "Offensive + Special Teams TDs",
+           "nameSingular": "Offensive + Special Teams TD"
+          },
+          "value": {
+           "formatted": "0"
+          }
+         }
+        ],
+        "statsProjected": [
+         {
+          "category": {
+           "abbreviation": "Yd",
+           "id": 22,
+           "isAddable": true,
+           "namePlural": "Rushing Yards",
+           "nameSingular": "Rushing Yard"
+          },
+          "value": {
+           "formatted": "20.8",
+           "value": 20.82
+          }
+         },
+         {
+          "category": {
+           "abbreviation": "Rec",
+           "id": 175,
+           "namePlural": "Target % Caught",
+           "nameSingular": "Target % Caught"
+          },
+          "value": {
+           "formatted": "0/0"
+          }
+         },
+         {
+          "category": {
+           "abbreviation": "Yd",
+           "id": 42,
+           "isAddable": true,
+           "namePlural": "Receiving Yards",
+           "nameSingular": "Receiving Yard"
+          },
+          "value": {
+           "formatted": "1.3",
+           "value": 1.34
           }
          },
          {
@@ -922,21 +895,25 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "5.12",
-       "value": 5.123846
+       "formatted": "4.99",
+       "value": 4.9864283
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
-       "formatted": "66.61",
-       "value": 66.61
+       "formatted": "69.81",
+       "value": 69.81
       },
       "seasonsStandartDeviation": {
-       "formatted": "5.12",
-       "value": 5.115045
+       "formatted": "4.95",
+       "value": 4.9538207
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
        "locked": {}
+      },
+      "viewingActualPoints": {
+       "formatted": "3.2",
+       "value": 3.2
       },
       "viewingActualStats": [
        {
@@ -946,52 +923,10 @@
          "isAddable": true,
          "namePlural": "Rushing Yards",
          "nameSingular": "Rushing Yard"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Rec",
-         "id": 175,
-         "namePlural": "Target % Caught",
-         "nameSingular": "Target % Caught"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 42,
-         "isAddable": true,
-         "namePlural": "Receiving Yards",
-         "nameSingular": "Receiving Yard"
-        }
-       },
-       {
-        "category": {
-         "abbreviation": "TD",
-         "id": 29,
-         "isAddable": true,
-         "namePlural": "Offensive + Special Teams TDs",
-         "nameSingular": "Offensive + Special Teams TD"
-        }
-       }
-      ],
-      "viewingFormat": "TOTAL",
-      "viewingProjectedPoints": {
-       "formatted": "2.58",
-       "value": 2.5800002
-      },
-      "viewingProjectedStats": [
-       {
-        "category": {
-         "abbreviation": "Yd",
-         "id": 22,
-         "isAddable": true,
-         "namePlural": "Rushing Yards",
-         "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "20",
-         "value": 20.0
+         "formatted": "22",
+         "value": 22.0
         }
        },
        {
@@ -1014,8 +949,63 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "1.4",
-         "value": 1.37
+         "formatted": "0"
+        }
+       },
+       {
+        "category": {
+         "abbreviation": "TD",
+         "id": 29,
+         "isAddable": true,
+         "namePlural": "Offensive + Special Teams TDs",
+         "nameSingular": "Offensive + Special Teams TD"
+        },
+        "value": {
+         "formatted": "0"
+        }
+       }
+      ],
+      "viewingFormat": "TOTAL",
+      "viewingProjectedPoints": {
+       "formatted": "2.65",
+       "value": 2.65
+      },
+      "viewingProjectedStats": [
+       {
+        "category": {
+         "abbreviation": "Yd",
+         "id": 22,
+         "isAddable": true,
+         "namePlural": "Rushing Yards",
+         "nameSingular": "Rushing Yard"
+        },
+        "value": {
+         "formatted": "20.8",
+         "value": 20.82
+        }
+       },
+       {
+        "category": {
+         "abbreviation": "Rec",
+         "id": 175,
+         "namePlural": "Target % Caught",
+         "nameSingular": "Target % Caught"
+        },
+        "value": {
+         "formatted": "0/0"
+        }
+       },
+       {
+        "category": {
+         "abbreviation": "Yd",
+         "id": 42,
+         "isAddable": true,
+         "namePlural": "Receiving Yards",
+         "nameSingular": "Receiving Yard"
+        },
+        "value": {
+         "formatted": "1.3",
+         "value": 1.34
         }
        },
        {
@@ -1058,22 +1048,23 @@
         "duration": 1,
         "overPerforming": true,
         "value": {
-         "formatted": "4.68",
-         "value": 4.68
+         "formatted": "4.94",
+         "value": 4.94
         }
        },
        {
         "duration": 3,
+        "overPerforming": true,
         "value": {
-         "formatted": "3.5",
-         "value": 3.5
+         "formatted": "5.39",
+         "value": 5.39
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "3.78",
-         "value": 3.78
+         "formatted": "4.18",
+         "value": 4.18
         }
        }
       ],
@@ -1104,11 +1095,11 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankFantasy": {
-       "ordinal": 565,
+       "ordinal": 544,
        "positions": [
         {
-         "formatted": "87",
-         "ordinal": 87,
+         "formatted": "83",
+         "ordinal": 83,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -1273,17 +1264,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "3.24",
-       "value": 3.2355556
+       "formatted": "3.41",
+       "value": 3.4060001
       },
-      "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "29.12",
-       "value": 29.12
+       "formatted": "34.06",
+       "value": 34.06
       },
       "seasonsStandartDeviation": {
-       "formatted": "2.39",
-       "value": 2.3892496
+       "formatted": "2.32",
+       "value": 2.3236012
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -1426,22 +1416,22 @@
         "duration": 1,
         "overPerforming": true,
         "value": {
-         "formatted": "22.7",
-         "value": 22.7
+         "formatted": "10.4",
+         "value": 10.4
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "7.67",
-         "value": 7.67
+         "formatted": "11.47",
+         "value": 11.47
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "5.08",
-         "value": 5.08
+         "formatted": "6.68",
+         "value": 6.68
         }
        }
       ],
@@ -1466,10 +1456,10 @@
          "title": "Raheim Sanders punches in touchdown in loss to Giants"
         },
         {
-         "contents": "Cleveland Browns running back Raheim Sanders could serve as the team's primary ball-carrier for the second week in a row on Sunday. The 24-year-old stepped into a larger role last week with Quinshon Judkins (concussion) sidelined, totaling 24 carries, 107 rushing yards, and two rushing touchdowns. Although Dylan Sampson logged a respectable 16 touches in the win, he had more of a receiving role while Sanders operated as the Browns' dependable, early-down option in the run game. With Judkins ...",
-         "timeEpochMilli": "1797777198000",
-         "title": "Raheim Sanders Could Lead Browns' Backfield Against Mid-Tier Run Defense",
-         "url": "https://www.rotoballer.com/player-news/raheim-sanders-could-lead-browns-backfield-against-mid-tier-run-defense/2026686"
+         "contents": "Cleveland Browns running back Raheim Sanders outcarried Dylan Sampson 24 to 10 in the Week 14 win over the Atlanta Falcons. In Sunday's 21-13 loss to the New York Giants, Sanders had 11 carries to Sampson's nine. Sampson led Cleveland with 48 rushing yards. Sanders ran for 28 yards and a touchdown and caught two passes for 14 yards. It was his third rushing touchdown in two games without Quinshon Judkins (concussion). The Browns ruled Judkins out Friday after he missed all three practices ...",
+         "timeEpochMilli": "1797870136000",
+         "title": "Raheim Sanders Still Worth a Waiver Claim Despite a Lighter Workload",
+         "url": "https://www.rotoballer.com/player-news/raheim-sanders-still-worth-a-waiver-claim-despite-a-lighter-workload/2027689"
         }
        ],
        "nflByeWeek": 11,
@@ -1486,7 +1476,7 @@
        "proTeamAbbreviation": "CLE"
       },
       "rankFantasy": {
-       "ordinal": 409,
+       "ordinal": 375,
        "positions": [
         {
          "formatted": "59",
@@ -1659,17 +1649,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "5.39",
-       "value": 5.3911114
+       "formatted": "5.89",
+       "value": 5.8919997
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
-       "formatted": "48.52",
-       "value": 48.52
+       "formatted": "58.92",
+       "value": 58.92
       },
       "seasonsStandartDeviation": {
-       "formatted": "6.77",
-       "value": 6.767499
+       "formatted": "6.59",
+       "value": 6.59372
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -1825,15 +1815,15 @@
        {
         "duration": 3,
         "value": {
-         "formatted": "5.8",
-         "value": 5.8
+         "formatted": "4.3",
+         "value": 4.3
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "4.08",
-         "value": 4.08
+         "formatted": "3.62",
+         "value": 3.62
         }
        }
       ],
@@ -1858,10 +1848,10 @@
          "title": "Rashod Bateman does not catch pass in Week 15"
         },
         {
-         "contents": "Baltimore Ravens wide receiver Rashod Bateman (illness) is off the injury report and will play in his team's Week 15 matchup against the Pittsburgh Steelers. Bateman missed Baltimore's Week 14 loss to the Tampa Bay Buccaneers with an illness, but he returned to full practice participation this week. Across 12 games (nine starts) in 2026, Bateman has recorded 25 catches for 403 yards and two touchdowns on 43 targets. The 27-year-old remains a big-play threat averaging over 16 yards per ...",
-         "timeEpochMilli": "1797628403000",
-         "title": "Rashod Bateman Good to Go for Week 15",
-         "url": "https://www.rotoballer.com/player-news/rashod-bateman-good-to-go-for-week-15/2025293"
+         "contents": "Baltimore Ravens wide receiver Rashod Bateman was indicted on Friday by a Georgia grand jury in a domestic-violence case involving the mother of his child, according to Jamison Hensley of ESPN.com. Bateman was indicted on charges of criminal property damage, reckless conduct, battery, and family violence, according to court records. He will now be scheduled for an arraignment, where he will enter a plea. \"We are aware of the indictment in the Rashod Bateman case and continue to be in contact ...",
+         "timeEpochMilli": "1797898039000",
+         "title": "Rashod Bateman Indicted in Domestic-Violence Case",
+         "url": "https://www.rotoballer.com/player-news/rashod-bateman-indicted-in-domestic-violence-case/2028068"
         }
        ],
        "nflByeWeek": 13,
@@ -1878,11 +1868,11 @@
        "proTeamAbbreviation": "BAL"
       },
       "rankFantasy": {
-       "ordinal": 361,
+       "ordinal": 392,
        "positions": [
         {
-         "formatted": "70",
-         "ordinal": 70,
+         "formatted": "79",
+         "ordinal": 79,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -1933,8 +1923,8 @@
          "formatted": "0"
         },
         "pointsProjected": {
-         "formatted": "4.27",
-         "value": 4.2699995
+         "formatted": "4.26",
+         "value": 4.2599993
         },
         "stats": [
          {
@@ -2008,8 +1998,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "31.1",
-           "value": 31.07
+           "formatted": "31",
+           "value": 31.03
           }
          },
          {
@@ -2048,8 +2038,8 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "4.69",
-       "value": 4.691666
+       "formatted": "4.33",
+       "value": 4.330769
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
@@ -2057,8 +2047,8 @@
        "value": 56.299995
       },
       "seasonsStandartDeviation": {
-       "formatted": "5.1",
-       "value": 5.104648
+       "formatted": "5.06",
+       "value": 5.061223
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -2119,8 +2109,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "4.27",
-       "value": 4.2699995
+       "formatted": "4.26",
+       "value": 4.2599993
       },
       "viewingProjectedStats": [
        {
@@ -2144,8 +2134,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "31.1",
-         "value": 31.07
+         "formatted": "31",
+         "value": 31.03
         }
        },
        {
@@ -2202,22 +2192,22 @@
         "duration": 1,
         "overPerforming": true,
         "value": {
-         "formatted": "13.4",
-         "value": 13.4
+         "formatted": "14.9",
+         "value": 14.9
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "7.99",
-         "value": 7.99
+         "formatted": "10.93",
+         "value": 10.93
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "6.43",
-         "value": 6.43
+         "formatted": "8.13",
+         "value": 8.13
         }
        }
       ],
@@ -2238,10 +2228,16 @@
        "nameShort": "H. Wallace",
        "news": [
         {
-         "contents": "Alex Cupps identified the early waiver wire pickup options for Week 16 in fantasy football, including Emanuel Wilson, Brian Robinson & more.",
-         "timeEpochMilli": "1797830102000",
-         "title": "Early Fantasy Football Waiver Wire For Week 16: Emanuel Wilson, Justin Herbert & More",
-         "url": "https://www.fantasylife.com/articles/fantasy/early-fantasy-football-waiver-wire-for-week-16"
+         "analysis": "Wallace III has been impactful in the Arizona offense of late, recording five or more receptions and over 80 receiving yards in each of the last two games. The wideout offers fantasy managers one of the few reliable pass-catching options in an inconsistent Arizona passing attack entering a Week 16 matchup against the New Orleans Saints.",
+         "contents": "Harrison Wallace III hauled in five of his 10 targets for a team-leading 84 yards and one touchdown in the Cardinals' 35-14 Week 15 loss to the Jets.",
+         "timeEpochMilli": "1797905599000",
+         "title": "Harrison Wallace III finds end zone in Week 15 loss to Jets"
+        },
+        {
+         "contents": "Alex Cupps released the premium version of the Week 16 waiver wire pickups and FAAB advice, including backup RB Emanuel Wilson.",
+         "timeEpochMilli": "1797915608000",
+         "title": "Waiver Wire Pickups & FAAB Advice For Week 16: Emanuel Wilson Leads Backup RBs To Target",
+         "url": "https://www.fantasylife.com/articles/fantasy/waiver-wire-pickups-faab-advice-for-week-16"
         }
        ],
        "nflByeWeek": 14,
@@ -2258,11 +2254,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankFantasy": {
-       "ordinal": 596,
+       "ordinal": 499,
        "positions": [
         {
-         "formatted": "140",
-         "ordinal": 140,
+         "formatted": "111",
+         "ordinal": 111,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -2315,8 +2311,8 @@
          "value": 14.9
         },
         "pointsProjected": {
-         "formatted": "6.4",
-         "value": 6.4
+         "formatted": "6.39",
+         "value": 6.3900003
         },
         "stats": [
          {
@@ -2393,8 +2389,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "47.4",
-           "value": 47.36
+           "formatted": "47.3",
+           "value": 47.34
           }
          },
          {
@@ -2433,16 +2429,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "6.43",
-       "value": 6.435
+       "formatted": "8.13",
+       "value": 8.128
       },
       "seasonTotal": {
-       "formatted": "25.74",
-       "value": 25.74
+       "formatted": "40.64",
+       "value": 40.64
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.31",
-       "value": 4.309904
+       "formatted": "5.13",
+       "value": 5.1308107
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -2507,8 +2503,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "6.4",
-       "value": 6.4
+       "formatted": "6.39",
+       "value": 6.3900003
       },
       "viewingProjectedStats": [
        {
@@ -2532,8 +2528,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "47.4",
-         "value": 47.36
+         "formatted": "47.3",
+         "value": 47.34
         }
        },
        {
@@ -2591,23 +2587,23 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "1.5",
-         "value": 1.5
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
         "duration": 3,
         "underPerforming": true,
         "value": {
-         "formatted": "2.03",
-         "value": 2.03
+         "formatted": "1.3",
+         "value": 1.3
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "3.48",
-         "value": 3.48
+         "formatted": "2.82",
+         "value": 2.82
         }
        }
       ],
@@ -2653,11 +2649,11 @@
        "proTeamAbbreviation": "WAS"
       },
       "rankFantasy": {
-       "ordinal": 475,
+       "ordinal": 490,
        "positions": [
         {
-         "formatted": "37",
-         "ordinal": 37,
+         "formatted": "39",
+         "ordinal": 39,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -2710,8 +2706,8 @@
          "value": 1.0
         },
         "pointsProjected": {
-         "formatted": "5.72",
-         "value": 5.7200003
+         "formatted": "5.71",
+         "value": 5.71
         },
         "stats": [
          {
@@ -2787,8 +2783,8 @@
            "nameSingular": "Receiving Yard"
           },
           "value": {
-           "formatted": "39.1",
-           "value": 39.08
+           "formatted": "39",
+           "value": 39.04
           }
          },
          {
@@ -2827,16 +2823,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "3.69",
-       "value": 3.6909094
+       "formatted": "3.47",
+       "value": 3.466667
       },
+      "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "40.6",
-       "value": 40.600002
+       "formatted": "41.6",
+       "value": 41.600002
       },
       "seasonsStandartDeviation": {
-       "formatted": "2.42",
-       "value": 2.4231663
+       "formatted": "2.44",
+       "value": 2.4362996
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -2900,8 +2897,8 @@
       ],
       "viewingFormat": "TOTAL",
       "viewingProjectedPoints": {
-       "formatted": "5.72",
-       "value": 5.7200003
+       "formatted": "5.71",
+       "value": 5.71
       },
       "viewingProjectedStats": [
        {
@@ -2925,8 +2922,8 @@
          "nameSingular": "Receiving Yard"
         },
         "value": {
-         "formatted": "39.1",
-         "value": 39.08
+         "formatted": "39",
+         "value": 39.04
         }
        },
        {
@@ -2981,24 +2978,23 @@
       "lastX": [
        {
         "duration": 1,
-        "overPerforming": true,
         "value": {
-         "formatted": "16",
-         "value": 16.0
+         "formatted": "10",
+         "value": 10.0
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "9.67",
-         "value": 9.67
+         "formatted": "10",
+         "value": 10.0
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "9.4",
-         "value": 9.4
+         "formatted": "9.8",
+         "value": 9.8
         }
        }
       ],
@@ -3017,10 +3013,10 @@
        "nameShort": "E. McPherson",
        "news": [
         {
-         "contents": "Cincinnati Bengals kicker Evan McPherson continued his impressive season with three more made field goals and three extra point attempts converted in last week's win against the Kansas City Chiefs. In a game where the Bengals scored 30 points, McPherson accounted for 12 points. McPherson could be counted on again as the Bengals travel to Carolina to face the Panthers. The Panthers' defense is weak and their offense is formidable, which could lead to a ton of points scored in this week's ...",
-         "timeEpochMilli": "1797628532000",
-         "title": "Evan McPherson Looking To Remain Involved In Week 15",
-         "url": "https://www.rotoballer.com/player-news/evan-mcpherson-looking-to-remain-involved-in-week-15/2025303"
+         "analysis": "The Bengals were beaten by 25 points on the road on Sunday, but McPherson can't get much blame for that. He made all four of his attempted kicks and was responsible for eight of Cincinnati's 20 total points over the course of the afternoon. He should continue to be a pretty good fantasy option at the position for the remainder of the regular season.",
+         "contents": "Evan McPherson made both of his field-goal attempts and both of his extra-point attempts in Sunday's 45-20 loss to the Carolina Panthers.",
+         "timeEpochMilli": "1797869471000",
+         "title": "Evan McPherson perfect in blowout loss Sunday"
         }
        ],
        "nflByeWeek": 6,
@@ -3037,11 +3033,11 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankFantasy": {
-       "ordinal": 86,
+       "ordinal": 81,
        "positions": [
         {
-         "formatted": "10",
-         "ordinal": 10,
+         "formatted": "8",
+         "ordinal": 8,
          "position": {
           "colors": [
            "DRAFT_BOARD_GRAY"
@@ -3051,8 +3047,7 @@
           ],
           "group": "START",
           "label": "K"
-         },
-         "rating": "RATING_BAD"
+         }
         }
        ],
        "season": 2026
@@ -3212,17 +3207,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "9.88",
-       "value": 9.884615
+       "formatted": "9.89",
+       "value": 9.892858
       },
       "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "128.5",
-       "value": 128.5
+       "formatted": "138.5",
+       "value": 138.5
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.52",
-       "value": 4.519845
+       "formatted": "4.36",
+       "value": 4.3555317
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -3369,25 +3364,25 @@
       "lastX": [
        {
         "duration": 1,
-        "overPerforming": true,
         "value": {
-         "formatted": "15.25",
-         "value": 15.25
+         "formatted": "10.81",
+         "value": 10.81
         }
        },
        {
         "duration": 3,
         "overPerforming": true,
         "value": {
-         "formatted": "15.75",
-         "value": 15.75
+         "formatted": "15.02",
+         "value": 15.02
         }
        },
        {
         "duration": 5,
+        "overPerforming": true,
         "value": {
-         "formatted": "14.51",
-         "value": 14.51
+         "formatted": "15.32",
+         "value": 15.32
         }
        }
       ],
@@ -3419,11 +3414,11 @@
        "proTeamAbbreviation": "SF"
       },
       "rankFantasy": {
-       "ordinal": 84,
+       "ordinal": 75,
        "positions": [
         {
-         "formatted": "13",
-         "ordinal": 13,
+         "formatted": "9",
+         "ordinal": 9,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -3434,7 +3429,7 @@
           "group": "START",
           "label": "S"
          },
-         "rating": "RATING_GOOD"
+         "rating": "RATING_VERY_GOOD"
         }
        ],
        "season": 2026
@@ -3592,16 +3587,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "10.04",
-       "value": 10.042308
+       "formatted": "10.1",
+       "value": 10.097143
       },
+      "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "130.55",
-       "value": 130.55
+       "formatted": "141.36",
+       "value": 141.36
       },
       "seasonsStandartDeviation": {
-       "formatted": "5.17",
-       "value": 5.1744885
+       "formatted": "4.99",
+       "value": 4.990179
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -3745,24 +3741,23 @@
       "lastX": [
        {
         "duration": 1,
-        "overPerforming": true,
         "value": {
-         "formatted": "14.5",
-         "value": 14.5
+         "formatted": "8.25",
+         "value": 8.25
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "11",
-         "value": 11.0
+         "formatted": "9.42",
+         "value": 9.42
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "7.95",
-         "value": 7.95
+         "formatted": "9.15",
+         "value": 9.15
         }
        }
       ],
@@ -3776,6 +3771,12 @@
        "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/17299.png",
        "id": 17299,
+       "injury": {
+        "description": "Elbow",
+        "severity": "QUESTIONABLE",
+        "typeAbbreviaition": "Q",
+        "typeFull": "Questionable"
+       },
        "nameFirst": "Reed",
        "nameFull": "Reed Blankenship",
        "nameLast": "Blankenship",
@@ -3794,11 +3795,11 @@
        "proTeamAbbreviation": "HOU"
       },
       "rankFantasy": {
-       "ordinal": 153,
+       "ordinal": 159,
        "positions": [
         {
-         "formatted": "28",
-         "ordinal": 28,
+         "formatted": "30",
+         "ordinal": 30,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -3808,7 +3809,8 @@
           ],
           "group": "START",
           "label": "S"
-         }
+         },
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
@@ -3967,17 +3969,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "9.25",
-       "value": 9.25
+       "formatted": "9.17",
+       "value": 9.166667
       },
       "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "101.75",
-       "value": 101.75
+       "formatted": "110",
+       "value": 110.0
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.61",
-       "value": 4.612237
+       "formatted": "4.42",
+       "value": 4.42452
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -4121,24 +4123,24 @@
       "lastX": [
        {
         "duration": 1,
+        "overPerforming": true,
         "value": {
-         "formatted": "6",
-         "value": 6.0
+         "formatted": "10.75",
+         "value": 10.75
         }
        },
        {
         "duration": 3,
-        "underPerforming": true,
         "value": {
-         "formatted": "5.33",
-         "value": 5.33
+         "formatted": "7.33",
+         "value": 7.33
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "6.25",
-         "value": 6.25
+         "formatted": "7.65",
+         "value": 7.65
         }
        }
       ],
@@ -4169,11 +4171,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 220,
+       "ordinal": 198,
        "positions": [
         {
-         "formatted": "51",
-         "ordinal": 51,
+         "formatted": "41",
+         "ordinal": 41,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -4343,17 +4345,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "7.12",
-       "value": 7.125
+       "formatted": "7.4",
+       "value": 7.4038463
       },
       "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "85.5",
-       "value": 85.5
+       "formatted": "96.25",
+       "value": 96.25
       },
       "seasonsStandartDeviation": {
-       "formatted": "5.32",
-       "value": 5.3224173
+       "formatted": "5.2",
+       "value": 5.2040467
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -4501,23 +4503,24 @@
       "lastX": [
        {
         "duration": 1,
+        "underPerforming": true,
         "value": {
-         "formatted": "6",
-         "value": 6.0
+         "formatted": "3.75",
+         "value": 3.75
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "9.63",
-         "value": 9.63
+         "formatted": "9.67",
+         "value": 9.67
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "11.28",
-         "value": 11.28
+         "formatted": "9.38",
+         "value": 9.38
         }
        }
       ],
@@ -4550,11 +4553,11 @@
        "proTeamAbbreviation": "DET"
       },
       "rankFantasy": {
-       "ordinal": 333,
+       "ordinal": 340,
        "positions": [
         {
-         "formatted": "43",
-         "ordinal": 43,
+         "formatted": "44",
+         "ordinal": 44,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -4723,17 +4726,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "6.24",
-       "value": 6.238
+       "formatted": "6.01",
+       "value": 6.0118184
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
-       "formatted": "62.38",
-       "value": 62.38
+       "formatted": "66.13",
+       "value": 66.130005
       },
       "seasonsStandartDeviation": {
-       "formatted": "6.49",
-       "value": 6.4931726
+       "formatted": "6.23",
+       "value": 6.232177
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -4878,25 +4881,23 @@
       "lastX": [
        {
         "duration": 1,
-        "overPerforming": true,
         "value": {
-         "formatted": "11.5",
-         "value": 11.5
+         "formatted": "9.25",
+         "value": 9.25
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "10.08",
-         "value": 10.08
+         "formatted": "9.92",
+         "value": 9.92
         }
        },
        {
         "duration": 5,
-        "overPerforming": true,
         "value": {
-         "formatted": "12.5",
-         "value": 12.5
+         "formatted": "9.7",
+         "value": 9.7
         }
        }
       ],
@@ -4927,7 +4928,7 @@
        "proTeamAbbreviation": "TEN"
       },
       "rankFantasy": {
-       "ordinal": 141,
+       "ordinal": 137,
        "positions": [
         {
          "formatted": "40",
@@ -5101,16 +5102,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "8.9",
-       "value": 8.895833
+       "formatted": "8.92",
+       "value": 8.923077
       },
       "seasonTotal": {
-       "formatted": "106.75",
-       "value": 106.75
+       "formatted": "116",
+       "value": 116.0
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.81",
-       "value": 4.8147554
+       "formatted": "4.63",
+       "value": 4.626829
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -5257,24 +5258,22 @@
        {
         "duration": 1,
         "value": {
+         "formatted": "9",
+         "value": 9.0
+        }
+       },
+       {
+        "duration": 3,
+        "value": {
          "formatted": "6.75",
          "value": 6.75
         }
        },
        {
-        "duration": 3,
-        "underPerforming": true,
-        "value": {
-         "formatted": "5",
-         "value": 5.0
-        }
-       },
-       {
         "duration": 5,
-        "underPerforming": true,
         "value": {
-         "formatted": "5.25",
-         "value": 5.25
+         "formatted": "6.3",
+         "value": 6.3
         }
        }
       ],
@@ -5306,11 +5305,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 206,
+       "ordinal": 193,
        "positions": [
         {
-         "formatted": "53",
-         "ordinal": 53,
+         "formatted": "52",
+         "ordinal": 52,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -5479,17 +5478,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "8.05",
-       "value": 8.045455
+       "formatted": "8.12",
+       "value": 8.125
       },
       "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "88.5",
-       "value": 88.5
+       "formatted": "97.5",
+       "value": 97.5
       },
       "seasonsStandartDeviation": {
-       "formatted": "3.33",
-       "value": 3.328283
+       "formatted": "3.2",
+       "value": 3.1974928
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -5637,22 +5636,23 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "4.5",
-         "value": 4.5
+         "formatted": "0.75",
+         "value": 0.75
         }
        },
        {
         "duration": 3,
+        "underPerforming": true,
         "value": {
-         "formatted": "6.5",
-         "value": 6.5
+         "formatted": "3.42",
+         "value": 3.42
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "7.05",
-         "value": 7.05
+         "formatted": "5.8",
+         "value": 5.8
         }
        }
       ],
@@ -5684,11 +5684,11 @@
        "proTeamAbbreviation": "LAR"
       },
       "rankFantasy": {
-       "ordinal": 198,
+       "ordinal": 215,
        "positions": [
         {
-         "formatted": "14",
-         "ordinal": 14,
+         "formatted": "17",
+         "ordinal": 17,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -5698,8 +5698,7 @@
           ],
           "group": "START",
           "label": "EDR"
-         },
-         "rating": "RATING_GOOD"
+         }
         }
        ],
        "season": 2026
@@ -5856,17 +5855,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "7.02",
-       "value": 7.019231
+       "formatted": "6.57",
+       "value": 6.571429
       },
       "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "91.25",
-       "value": 91.25
+       "formatted": "92",
+       "value": 92.0
       },
       "seasonsStandartDeviation": {
-       "formatted": "5.26",
-       "value": 5.2591147
+       "formatted": "5.32",
+       "value": 5.318791
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -6013,23 +6012,23 @@
        {
         "duration": 1,
         "value": {
-         "formatted": "15.66",
-         "value": 15.66
+         "formatted": "13.78",
+         "value": 13.78
         }
        },
        {
         "duration": 3,
         "underPerforming": true,
         "value": {
-         "formatted": "7.72",
-         "value": 7.72
+         "formatted": "9.95",
+         "value": 9.95
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "12.2",
-         "value": 12.2
+         "formatted": "10.8",
+         "value": 10.8
         }
        }
       ],
@@ -6075,11 +6074,11 @@
        "proTeamAbbreviation": "WAS"
       },
       "rankFantasy": {
-       "ordinal": 32,
+       "ordinal": 31,
        "positions": [
         {
-         "formatted": "19",
-         "ordinal": 19,
+         "formatted": "17",
+         "ordinal": 17,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -6213,8 +6212,8 @@
            "nameSingular": "Passing Yard"
           },
           "value": {
-           "formatted": "206.3",
-           "value": 206.33
+           "formatted": "206.1",
+           "value": 206.13
           }
          },
          {
@@ -6253,17 +6252,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "15.93",
-       "value": 15.925455
+       "formatted": "15.75",
+       "value": 15.746667
       },
       "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "175.18",
-       "value": 175.18001
+       "formatted": "188.96",
+       "value": 188.96
       },
       "seasonsStandartDeviation": {
-       "formatted": "7.67",
-       "value": 7.667942
+       "formatted": "7.37",
+       "value": 7.365404
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -6355,8 +6354,8 @@
          "nameSingular": "Passing Yard"
         },
         "value": {
-         "formatted": "206.3",
-         "value": 206.33
+         "formatted": "206.1",
+         "value": 206.13
         }
        },
        {
@@ -6403,22 +6402,22 @@
        {
         "duration": 1,
         "value": {
-         "formatted": "11.14",
-         "value": 11.14
+         "formatted": "8.52",
+         "value": 8.52
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "12.59",
-         "value": 12.59
+         "formatted": "11.23",
+         "value": 11.23
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "14.12",
-         "value": 14.12
+         "formatted": "12.4",
+         "value": 12.4
         }
        }
       ],
@@ -6429,7 +6428,6 @@
        "name": "Vienna Seahawks"
       },
       "proPlayer": {
-       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/18387.png",
        "id": 18387,
        "nameFirst": "J.J.",
@@ -6464,7 +6462,7 @@
        "proTeamAbbreviation": "NYG"
       },
       "rankFantasy": {
-       "ordinal": 148,
+       "ordinal": 155,
        "positions": [
         {
          "formatted": "28",
@@ -6641,17 +6639,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "11.51",
-       "value": 11.511112
+       "formatted": "11.21",
+       "value": 11.212
       },
       "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "103.6",
-       "value": 103.600006
+       "formatted": "112.12",
+       "value": 112.12
       },
       "seasonsStandartDeviation": {
-       "formatted": "5.13",
-       "value": 5.132025
+       "formatted": "4.95",
+       "value": 4.950672
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -6789,24 +6787,24 @@
       "lastX": [
        {
         "duration": 1,
-        "overPerforming": true,
+        "underPerforming": true,
         "value": {
-         "formatted": "22.36",
-         "value": 22.36
+         "formatted": "2.68",
+         "value": 2.68
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "14.59",
-         "value": 14.59
+         "formatted": "10.62",
+         "value": 10.62
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "14.59",
-         "value": 14.59
+         "formatted": "10.62",
+         "value": 10.62
         }
        }
       ],
@@ -6817,7 +6815,6 @@
        "name": "Vienna Seahawks"
       },
       "proPlayer": {
-       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/18923.png",
        "id": 18923,
        "injury": {
@@ -6832,10 +6829,16 @@
        "nameShort": "K. Slovis",
        "news": [
         {
-         "contents": "Arizona Cardinals quarterback Kedon Slovis (abdomen) has been ruled out for the remainder of Sunday's Week 15 contest against the New York Jets, according to Zack Rosenblatt of The Athletic. Slovis exited during the third quarter and was initially listed as questionable before the team downgraded his status. He finished the game having completed just seven of 17 pass attempts for 117 passing yards, zero touchdowns, and one interception. He also took two sacks. The 25-year-old is the fifth ...",
-         "timeEpochMilli": "1797808883000",
-         "title": "Kedon Slovis Ruled Out with Abdominal Injury on Sunday",
-         "url": "https://www.rotoballer.com/player-news/kedon-slovis-out-with-abdominal-injury/2027100"
+         "analysis": "Slovis will miss practice on Wednesday and Thursday. Carson Beck was already named the starter for Week 16 for Arizona.",
+         "contents": "Cardinals coach Mike LaFleur said Kedon Slovis is day-to-day with an abdominal injury.",
+         "timeEpochMilli": "1797891596000",
+         "title": "Kedon Slovis (abdomen) day-to-day"
+        },
+        {
+         "contents": "Arizona Cardinals head coach Mike LaFleur said on Monday that quarterback Kedon Slovis (abdomen) is day-to-day but will not practice on Wednesday or Thursday, according to Darren Urban of AZCardinals.com. Slovis suffered an abdominal injury in the Week 15 loss to the New York Jets on Sunday and is now likely to be available for the Week 16 contest against the New Orleans Saints. It means that rookie QB Carson Beck is expected to make just his second career start in a meaningless game against ...",
+         "timeEpochMilli": "1797891081000",
+         "title": "Kedon Slovis Day-to-Day, Won't Practice Wednesday or Thursday",
+         "url": "https://www.rotoballer.com/player-news/kedon-slovis-day-to-day-wont-practice-wednesday-or-thursday/2027969"
         }
        ],
        "nflByeWeek": 14,
@@ -6852,11 +6855,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankFantasy": {
-       "ordinal": 564,
+       "ordinal": 567,
        "positions": [
         {
-         "formatted": "47",
-         "ordinal": 47,
+         "formatted": "48",
+         "ordinal": 48,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -7029,16 +7032,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "14.59",
-       "value": 14.59
+       "formatted": "10.62",
+       "value": 10.62
       },
+      "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "29.18",
-       "value": 29.18
+       "formatted": "31.86",
+       "value": 31.86
       },
       "seasonsStandartDeviation": {
-       "formatted": "7.77",
-       "value": 7.7700014
+       "formatted": "8.47",
+       "value": 8.471742
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -7231,11 +7235,11 @@
        "proTeamAbbreviation": "LAC"
       },
       "rankFantasy": {
-       "ordinal": 327,
+       "ordinal": 346,
        "positions": [
         {
-         "formatted": "50",
-         "ordinal": 50,
+         "formatted": "51",
+         "ordinal": 51,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -7404,22 +7408,22 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "4.8",
-         "value": 4.8
+         "formatted": "2.08",
+         "value": 2.08
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "5.57",
-         "value": 5.57
+         "formatted": "4.95",
+         "value": 4.95
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "6.75",
-         "value": 6.75
+         "formatted": "5.06",
+         "value": 5.06
         }
        }
       ],
@@ -7450,11 +7454,11 @@
        "proTeamAbbreviation": "CIN"
       },
       "rankFantasy": {
-       "ordinal": 179,
+       "ordinal": 195,
        "positions": [
         {
-         "formatted": "33",
-         "ordinal": 33,
+         "formatted": "36",
+         "ordinal": 36,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -7465,7 +7469,7 @@
           "group": "START",
           "label": "WR"
          },
-         "rating": "RATING_BAD"
+         "rating": "RATING_VERY_BAD"
         }
        ],
        "season": 2026
@@ -7621,17 +7625,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "7.3",
-       "value": 7.296923
+       "formatted": "6.92",
+       "value": 6.924286
       },
-      "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "94.86",
-       "value": 94.86
+       "formatted": "96.94",
+       "value": 96.94
       },
       "seasonsStandartDeviation": {
-       "formatted": "3.37",
-       "value": 3.3702936
+       "formatted": "3.51",
+       "value": 3.5146396
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -7808,12 +7811,6 @@
        "nameShort": "K. Boutte",
        "news": [
         {
-         "analysis": "Boutte will be available to play on Sunday after missing last week's game with a hip injury. His return may mean slightly less work for Marvin Harrison Jr. moving forward.",
-         "contents": "Kayshon Boutte (hip) is available to play in Sunday's game against the Jacksonville Jaguars.",
-         "timeEpochMilli": "1797630085000",
-         "title": "Kayshon Boutte (hip) available to play Sunday"
-        },
-        {
          "contents": "Houston Texans wide receiver Kayshon Boutte is a healthy scratch for Sunday's Week 15 game against the Jacksonville Jaguars. Boutte missed the previous three games with a hip injury, but he practiced in full Wednesday through Friday and entered the weekend without an injury designation. He has 21 catches for 359 yards and three touchdowns in 10 games this season. Houston's decision to sit Boutte even after he was cleared to play makes him expendable in most redraft leagues. Xavier Hutchinson ...",
          "timeEpochMilli": "1797785716000",
          "title": "Kayshon Boutte a Healthy Scratch in Week 15",
@@ -7834,11 +7831,11 @@
        "proTeamAbbreviation": "HOU"
       },
       "rankFantasy": {
-       "ordinal": 364,
+       "ordinal": 395,
        "positions": [
         {
-         "formatted": "71",
-         "ordinal": 71,
+         "formatted": "80",
+         "ordinal": 80,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -8011,22 +8008,23 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "0.92",
-         "value": 0.92
+         "formatted": "1",
+         "value": 1.0
         }
        },
        {
         "duration": 3,
+        "underPerforming": true,
         "value": {
-         "formatted": "2.93",
-         "value": 2.93
+         "formatted": "1.47",
+         "value": 1.47
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "2.92",
-         "value": 2.92
+         "formatted": "2.44",
+         "value": 2.44
         }
        }
       ],
@@ -8064,11 +8062,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 577,
+       "ordinal": 589,
        "positions": [
         {
-         "formatted": "135",
-         "ordinal": 135,
+         "formatted": "137",
+         "ordinal": 137,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -8235,16 +8233,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "3.94",
-       "value": 3.9371428
+       "formatted": "3.57",
+       "value": 3.57
       },
       "seasonTotal": {
-       "formatted": "27.56",
-       "value": 27.56
+       "formatted": "28.56",
+       "value": 28.56
       },
       "seasonsStandartDeviation": {
-       "formatted": "2.03",
-       "value": 2.0342617
+       "formatted": "2.14",
+       "value": 2.1364691
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -8379,24 +8377,23 @@
       "lastX": [
        {
         "duration": 1,
-        "underPerforming": true,
         "value": {
-         "formatted": "1.1",
-         "value": 1.1
+         "formatted": "5.3",
+         "value": 5.3
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "6.27",
-         "value": 6.27
+         "formatted": "7.37",
+         "value": 7.37
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "6.84",
-         "value": 6.84
+         "formatted": "5.26",
+         "value": 5.26
         }
        }
       ],
@@ -8442,11 +8439,11 @@
        "proTeamAbbreviation": "SEA"
       },
       "rankFantasy": {
-       "ordinal": 329,
+       "ordinal": 332,
        "positions": [
         {
-         "formatted": "20",
-         "ordinal": 20,
+         "formatted": "21",
+         "ordinal": 21,
          "position": {
           "colors": [
            "DRAFT_BOARD_YELLOW"
@@ -8615,17 +8612,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "4.85",
-       "value": 4.853846
+       "formatted": "4.89",
+       "value": 4.8857145
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
-       "formatted": "63.1",
-       "value": 63.1
+       "formatted": "68.4",
+       "value": 68.4
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.58",
-       "value": 4.577137
+       "formatted": "4.41",
+       "value": 4.412136
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -8761,24 +8758,24 @@
       "lastX": [
        {
         "duration": 1,
-        "underPerforming": true,
+        "overPerforming": true,
         "value": {
-         "formatted": "5.25",
-         "value": 5.25
+         "formatted": "16.9",
+         "value": 16.9
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "7",
-         "value": 7.0
+         "formatted": "10.13",
+         "value": 10.13
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "7.31",
-         "value": 7.31
+         "formatted": "8.18",
+         "value": 8.18
         }
        }
       ],
@@ -8809,11 +8806,11 @@
        "proTeamAbbreviation": "HOU"
       },
       "rankFantasy": {
-       "ordinal": 187,
+       "ordinal": 157,
        "positions": [
         {
-         "formatted": "37",
-         "ordinal": 37,
+         "formatted": "29",
+         "ordinal": 29,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -8824,7 +8821,7 @@
           "group": "START",
           "label": "S"
          },
-         "rating": "RATING_VERY_BAD"
+         "rating": "RATING_BAD"
         }
        ],
        "season": 2026
@@ -8983,16 +8980,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "7.2",
-       "value": 7.196154
+       "formatted": "7.89",
+       "value": 7.889286
       },
       "seasonTotal": {
-       "formatted": "93.55",
-       "value": 93.55
+       "formatted": "110.45",
+       "value": 110.450005
       },
       "seasonsStandartDeviation": {
-       "formatted": "3.85",
-       "value": 3.8460999
+       "formatted": "4.47",
+       "value": 4.4700665
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -9130,23 +9127,22 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "1.5",
-         "value": 1.5
+         "formatted": "0.75",
+         "value": 0.75
         }
        },
        {
         "duration": 3,
-        "underPerforming": true,
         "value": {
-         "formatted": "3.25",
-         "value": 3.25
+         "formatted": "2.25",
+         "value": 2.25
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "5.55",
-         "value": 5.55
+         "formatted": "2.4",
+         "value": 2.4
         }
        }
       ],
@@ -9176,11 +9172,11 @@
        "proTeamAbbreviation": "IND"
       },
       "rankFantasy": {
-       "ordinal": 439,
+       "ordinal": 458,
        "positions": [
         {
-         "formatted": "87",
-         "ordinal": 87,
+         "formatted": "89",
+         "ordinal": 89,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -9348,17 +9344,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "4.57",
-       "value": 4.575
+       "formatted": "4.23",
+       "value": 4.2272725
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
-       "formatted": "45.75",
-       "value": 45.75
+       "formatted": "46.5",
+       "value": 46.5
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.44",
-       "value": 4.442761
+       "formatted": "4.38",
+       "value": 4.376402
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -9493,23 +9489,25 @@
       "lastX": [
        {
         "duration": 1,
+        "overPerforming": true,
         "value": {
-         "formatted": "9",
-         "value": 9.0
+         "formatted": "10.5",
+         "value": 10.5
         }
        },
        {
         "duration": 3,
+        "overPerforming": true,
         "value": {
-         "formatted": "8.58",
-         "value": 8.58
+         "formatted": "9.83",
+         "value": 9.83
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "7.84",
-         "value": 7.84
+         "formatted": "8.3",
+         "value": 8.3
         }
        }
       ],
@@ -9541,11 +9539,11 @@
        "proTeamAbbreviation": "DAL"
       },
       "rankFantasy": {
-       "ordinal": 230,
+       "ordinal": 209,
        "positions": [
         {
-         "formatted": "58",
-         "ordinal": 58,
+         "formatted": "55",
+         "ordinal": 55,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -9714,16 +9712,16 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "7.57",
-       "value": 7.5672727
+       "formatted": "7.81",
+       "value": 7.8116665
       },
       "seasonTotal": {
-       "formatted": "83.24",
-       "value": 83.24
+       "formatted": "93.74",
+       "value": 93.74
       },
       "seasonsStandartDeviation": {
-       "formatted": "4.36",
-       "value": 4.363889
+       "formatted": "4.26",
+       "value": 4.256006
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -9910,11 +9908,11 @@
        "proTeamAbbreviation": "PHI"
       },
       "rankFantasy": {
-       "ordinal": 411,
+       "ordinal": 445,
        "positions": [
         {
-         "formatted": "82",
-         "ordinal": 82,
+         "formatted": "87",
+         "ordinal": 87,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -10210,22 +10208,23 @@
         "duration": 1,
         "underPerforming": true,
         "value": {
-         "formatted": "1.76",
-         "value": 1.76
+         "formatted": "5",
+         "value": 5.0
         }
        },
        {
         "duration": 3,
+        "underPerforming": true,
         "value": {
-         "formatted": "10.2",
-         "value": 10.2
+         "formatted": "3.6",
+         "value": 3.6
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "10.13",
-         "value": 10.13
+         "formatted": "9.75",
+         "value": 9.75
         }
        }
       ],
@@ -10236,6 +10235,7 @@
        "name": "Vienna Seahawks"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/16875.png",
        "id": 16875,
        "nameFirst": "Brian",
@@ -10250,10 +10250,10 @@
          "title": "Brian Robinson Jr. sees 11 carries in Week 15"
         },
         {
-         "contents": "Alex Cupps identified the early waiver wire pickup options for Week 16 in fantasy football, including Emanuel Wilson, Brian Robinson & more.",
-         "timeEpochMilli": "1797830102000",
-         "title": "Early Fantasy Football Waiver Wire For Week 16: Emanuel Wilson, Justin Herbert & More",
-         "url": "https://www.fantasylife.com/articles/fantasy/early-fantasy-football-waiver-wire-for-week-16"
+         "contents": "Alex Cupps released the premium version of the Week 16 waiver wire pickups and FAAB advice, including backup RB Emanuel Wilson.",
+         "timeEpochMilli": "1797915608000",
+         "title": "Waiver Wire Pickups & FAAB Advice For Week 16: Emanuel Wilson Leads Backup RBs To Target",
+         "url": "https://www.fantasylife.com/articles/fantasy/waiver-wire-pickups-faab-advice-for-week-16"
         }
        ],
        "nflByeWeek": 11,
@@ -10270,11 +10270,11 @@
        "proTeamAbbreviation": "ATL"
       },
       "rankFantasy": {
-       "ordinal": 358,
+       "ordinal": 360,
        "positions": [
         {
-         "formatted": "54",
-         "ordinal": 54,
+         "formatted": "53",
+         "ordinal": 53,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -10391,8 +10391,8 @@
            "nameSingular": "Rushing Yard"
           },
           "value": {
-           "formatted": "20",
-           "value": 19.99
+           "formatted": "20.1",
+           "value": 20.05
           }
          },
          {
@@ -10416,7 +10416,7 @@
           },
           "value": {
            "formatted": "4.4",
-           "value": 4.39
+           "value": 4.37
           }
          },
          {
@@ -10441,17 +10441,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "9.39",
-       "value": 9.386666
+       "formatted": "8.76",
+       "value": 8.76
       },
       "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "56.32",
-       "value": 56.32
+       "formatted": "61.32",
+       "value": 61.32
       },
       "seasonsStandartDeviation": {
-       "formatted": "7.73",
-       "value": 7.73125
+       "formatted": "7.32",
+       "value": 7.3204913
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -10528,8 +10528,8 @@
          "nameSingular": "Rushing Yard"
         },
         "value": {
-         "formatted": "20",
-         "value": 19.99
+         "formatted": "20.1",
+         "value": 20.05
         }
        },
        {
@@ -10553,7 +10553,7 @@
         },
         "value": {
          "formatted": "4.4",
-         "value": 4.39
+         "value": 4.37
         }
        },
        {
@@ -10665,11 +10665,11 @@
        "proTeamAbbreviation": "MIA"
       },
       "rankFantasy": {
-       "ordinal": 252,
+       "ordinal": 272,
        "positions": [
         {
-         "formatted": "49",
-         "ordinal": 49,
+         "formatted": "51",
+         "ordinal": 51,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -10870,22 +10870,22 @@
        {
         "duration": 1,
         "value": {
-         "formatted": "6.08",
-         "value": 6.08
+         "formatted": "5.68",
+         "value": 5.68
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "6.08",
-         "value": 6.08
+         "formatted": "5.88",
+         "value": 5.88
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "6.08",
-         "value": 6.08
+         "formatted": "5.88",
+         "value": 5.88
         }
        }
       ],
@@ -10903,6 +10903,14 @@
        "nameFull": "Cade Klubnik",
        "nameLast": "Klubnik",
        "nameShort": "C. Klubnik",
+       "news": [
+        {
+         "analysis": "Klubnik was called on to spell QB1 Geno Smith at one point, connecting with Garrett Wilson late in the third quarter to extend the Jets lead to 27-0. The rookie remains relegated to little more than an emergency streaming option if Smith is unable to suit up for head coach Aaron Glenn entering a Week 16 contest against the New England Patriots.",
+         "contents": "Cade Klubnik completed both of his pass attempts for 42 yards and one touchdown in the Jets' 35-14 win over the Cardinals in Week 15.",
+         "timeEpochMilli": "1797903332000",
+         "title": "Cade Klubnik throws touchdown in Week 15 win"
+        }
+       ],
        "nflByeWeek": 13,
        "percentOwnedRatio": 0.15,
        "position": "QB",
@@ -10917,11 +10925,11 @@
        "proTeamAbbreviation": "NYJ"
       },
       "rankFantasy": {
-       "ordinal": 841,
+       "ordinal": 770,
        "positions": [
         {
-         "formatted": "59",
-         "ordinal": 59,
+         "formatted": "56",
+         "ordinal": 56,
          "position": {
           "colors": [
            "DRAFT_BOARD_RED"
@@ -11091,12 +11099,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "6.08",
-       "value": 6.08
+       "formatted": "5.88",
+       "value": 5.88
       },
+      "seasonConsistency": "RATING_VERY_GOOD",
       "seasonTotal": {
-       "formatted": "6.08",
-       "value": 6.08
+       "formatted": "11.76",
+       "value": 11.76
+      },
+      "seasonsStandartDeviation": {
+       "formatted": "0.2",
+       "value": 0.19999275
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -11260,22 +11273,22 @@
         "duration": 1,
         "overPerforming": true,
         "value": {
-         "formatted": "5.8",
-         "value": 5.8
+         "formatted": "6.4",
+         "value": 6.4
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "3.97",
-         "value": 3.97
+         "formatted": "4.7",
+         "value": 4.7
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "2.88",
-         "value": 2.88
+         "formatted": "4.22",
+         "value": 4.22
         }
        }
       ],
@@ -11286,6 +11299,7 @@
        "name": "Vienna Seahawks"
       },
       "proPlayer": {
+       "hasLockedPremiumContent": true,
        "headshotUrl": "https://d26bvpybnxg29h.cloudfront.net/nfl/20153.png",
        "id": 20153,
        "isRookie": true,
@@ -11293,14 +11307,6 @@
        "nameFull": "Mike Washington",
        "nameLast": "Washington",
        "nameShort": "M. Washington",
-       "news": [
-        {
-         "contents": "Las Vegas Raiders running back Mike Washington Jr. has been consistent in his rookie season, but he doesn't quite have the workload to be a fantasy starter in the playoffs. The 23-year-old started the season challenging fellow back Ashton Jeanty for touches, but has settled into a steady backup role since Fernando Mendoza took over under center. Plus, Washington doesn't add to the receiving game, which limits his fantasy impact overall. Washington had nine carries for 42 yards when the ...",
-         "timeEpochMilli": "1797640276000",
-         "title": "Mike Washington Jr. Has Deep-League Potential in Week 15 vs. Broncos",
-         "url": "https://www.rotoballer.com/player-news/mike-washington-jr-has-deep-league-potential-in-week-15-vs-broncos/2025498"
-        }
-       ],
        "nflByeWeek": 13,
        "percentOwnedRatio": 0.51,
        "position": "RB",
@@ -11315,11 +11321,11 @@
        "proTeamAbbreviation": "LV"
       },
       "rankFantasy": {
-       "ordinal": 404,
+       "ordinal": 394,
        "positions": [
         {
-         "formatted": "57",
-         "ordinal": 57,
+         "formatted": "60",
+         "ordinal": 60,
          "position": {
           "colors": [
            "DRAFT_BOARD_GREEN"
@@ -11436,7 +11442,7 @@
           },
           "value": {
            "formatted": "29.5",
-           "value": 29.54
+           "value": 29.52
           }
          },
          {
@@ -11485,17 +11491,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "3.82",
-       "value": 3.8153849
+       "formatted": "4",
+       "value": 4.0000005
       },
       "seasonConsistency": "RATING_BAD",
       "seasonTotal": {
-       "formatted": "49.6",
-       "value": 49.600002
+       "formatted": "56",
+       "value": 56.000004
       },
       "seasonsStandartDeviation": {
-       "formatted": "3.13",
-       "value": 3.1314397
+       "formatted": "3.09",
+       "value": 3.0900753
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -11571,7 +11577,7 @@
         },
         "value": {
          "formatted": "29.5",
-         "value": 29.54
+         "value": 29.52
         }
        },
        {
@@ -11655,22 +11661,22 @@
         "duration": 1,
         "overPerforming": true,
         "value": {
-         "formatted": "23.6",
-         "value": 23.6
+         "formatted": "14.4",
+         "value": 14.4
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "8.73",
-         "value": 8.73
+         "formatted": "12.67",
+         "value": 12.67
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "5.86",
-         "value": 5.86
+         "formatted": "8.12",
+         "value": 8.12
         }
        }
       ],
@@ -11690,10 +11696,16 @@
        "nameShort": "R. Virgil",
        "news": [
         {
-         "contents": "Arizona Cardinals wide receiver Reggie Virgil caught two of his five targets for 114 yards and two touchdowns in the team's last game before their bye. Despite the depth chart opening up following the departure of Marvin Harrison Jr. via trade and season-ending injuries to Michael Wilson (neck) and Kendrick Bourne (leg), Virgil had not seen significant production until Week 13. In his previous eight games, the rookie had just three catches for 54 yards on 11 targets. Even if the team ...",
-         "timeEpochMilli": "1797662835000",
-         "title": "Reggie Virgil A Risky Bet in Week 15",
-         "url": "https://www.rotoballer.com/player-news/reggie-virgil-a-risky-bet-in-week-15/2025621"
+         "analysis": "Virgil has been explosive in the Arizona offense of late, recording over 75 receiving yards and one or more receiving touchdowns in each of his last two games. The wideout will look to remain one of the more impactful options in the Arizona offense moving forward, with a Week 16 matchup against the New Orleans Saints up next.",
+         "contents": "Reggie Virgil hauled in five of his nine targets for 79 yards and one touchdown in the Cardinals' 35-14 Week 15 loss to the Jets.",
+         "timeEpochMilli": "1797905375000",
+         "title": "Reggie Virgil reaches end zone in Week 15 loss to Jets"
+        },
+        {
+         "contents": "Arizona Cardinals rookie wide receiver Reggie Virgil has come out of nowhere for the Cardinals in his first year in the NFL to become a legitimate waiver-wire option for fantasy managers who are seeking a championship in the next two weeks. After catching just three passes for 54 yards on 11 targets in his first eight games of 2026, Virgil has suddenly come alive with more opportunities for a Cardinals team playing out the string, erupting for seven catches (14 targets) for 193 yards and three ...",
+         "timeEpochMilli": "1797914167000",
+         "title": "Reggie Virgil Emerges as Serious Waiver Target",
+         "url": "https://www.rotoballer.com/player-news/reggie-virgil-emerges-as-serious-waiver-target/2028184"
         }
        ],
        "nflByeWeek": 14,
@@ -11710,11 +11722,11 @@
        "proTeamAbbreviation": "ARI"
       },
       "rankFantasy": {
-       "ordinal": 561,
+       "ordinal": 475,
        "positions": [
         {
-         "formatted": "130",
-         "ordinal": 130,
+         "formatted": "104",
+         "ordinal": 104,
          "position": {
           "colors": [
            "DRAFT_BOARD_BLUE"
@@ -11846,7 +11858,7 @@
           },
           "value": {
            "formatted": "34",
-           "value": 34.0
+           "value": 34.04
           }
          },
          {
@@ -11885,17 +11897,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "5.86",
-       "value": 5.8599997
+       "formatted": "7.28",
+       "value": 7.283333
       },
       "seasonConsistency": "RATING_VERY_BAD",
       "seasonTotal": {
-       "formatted": "29.3",
-       "value": 29.3
+       "formatted": "43.7",
+       "value": 43.699997
       },
       "seasonsStandartDeviation": {
-       "formatted": "8.96",
-       "value": 8.962499
+       "formatted": "8.78",
+       "value": 8.77884
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -11986,7 +11998,7 @@
         },
         "value": {
          "formatted": "34",
-         "value": 34.0
+         "value": 34.04
         }
        },
        {
@@ -12058,23 +12070,24 @@
       "lastX": [
        {
         "duration": 1,
+        "overPerforming": true,
         "value": {
-         "formatted": "8.25",
-         "value": 8.25
+         "formatted": "15",
+         "value": 15.0
         }
        },
        {
         "duration": 3,
         "value": {
-         "formatted": "12.25",
-         "value": 12.25
+         "formatted": "13",
+         "value": 13.0
         }
        },
        {
         "duration": 5,
         "value": {
-         "formatted": "11.25",
-         "value": 11.25
+         "formatted": "13.05",
+         "value": 13.05
         }
        }
       ],
@@ -12106,11 +12119,11 @@
        "proTeamAbbreviation": "CAR"
       },
       "rankFantasy": {
-       "ordinal": 141,
+       "ordinal": 120,
        "positions": [
         {
-         "formatted": "18",
-         "ordinal": 18,
+         "formatted": "14",
+         "ordinal": 14,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
@@ -12120,7 +12133,8 @@
           ],
           "group": "START",
           "label": "CB"
-         }
+         },
+         "rating": "RATING_GOOD"
         }
        ],
        "season": 2026
@@ -12279,17 +12293,17 @@
        "startEpochMilli": "1797332400000"
       },
       "seasonAverage": {
-       "formatted": "9.64",
-       "value": 9.636364
+       "formatted": "10.08",
+       "value": 10.083333
       },
       "seasonConsistency": "RATING_GOOD",
       "seasonTotal": {
-       "formatted": "106",
-       "value": 106.0
+       "formatted": "121",
+       "value": 121.0
       },
       "seasonsStandartDeviation": {
-       "formatted": "3.53",
-       "value": 3.5312932
+       "formatted": "3.69",
+       "value": 3.691677
       },
       "transactionStatus": {
        "isLineupStatusLocked": true,
@@ -12500,11 +12514,11 @@
        "proTeamAbbreviation": "MIN"
       },
       "rankFantasy": {
-       "ordinal": 532,
+       "ordinal": 560,
        "positions": [
         {
-         "formatted": "101",
-         "ordinal": 101,
+         "formatted": "103",
+         "ordinal": 103,
          "position": {
           "colors": [
            "DRAFT_BOARD_PURPLE"
